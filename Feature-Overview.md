@@ -1,0 +1,4 @@
+- Simulation of ECG curves
+- Simulation of SpO2 curves
+- Simulation of etCO2 curves
+- ...
