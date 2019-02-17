@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-* [Home][usermanual]
+* [Home][home]
 * [Details][home]
 * [Upgrades][techdocs]
 
