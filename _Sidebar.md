@@ -6,6 +6,9 @@
 ## Emergency Simulator
 
 * [Home](home)
+
+### About ES
+
 * [Details](details)
 * [Updates](updates)
 
