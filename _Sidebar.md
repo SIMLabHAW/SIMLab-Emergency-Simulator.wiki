@@ -9,9 +9,11 @@
 
 ### About ES
 
-* [Background](Background)
+* [Background][background]
 * [Motivation](Motivation)
 * [Purpose](Purpose)
+
+[background]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/blob/master/WikiPages/AboutUs/Background.md
 
 ### Details 
 
