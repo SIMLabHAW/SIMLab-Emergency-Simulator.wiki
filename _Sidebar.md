@@ -9,7 +9,7 @@
 
 ### About ES
 
-* [Background](background)
+* [Background](Background)
 * [Motivation](Motivation)
 * [Purpose](Purpose)
 
