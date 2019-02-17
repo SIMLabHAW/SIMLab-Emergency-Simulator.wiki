@@ -5,39 +5,25 @@
 
 ## Emergency Simulator
 
-* [Home][home]
-* [Details][details]
+* [Home](home)
+* [Details](details)
 * [Updates](updates)
-
-[home]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki
-[details]: https://github.com/HampelAlexandre/AleTest2/wiki/Technical-documentation
-[updates]: https://github.com/myproject/wiki/User-manual
 
 ### Setup guide
 
-* [Installation][home]
-* [Usage][techdocs]
-* [Simulations][usermanual]
-* [FAQ][home]
-
-[home]: https://github.com/HampelAlexandre/AleTest2/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [Installation](installation)
+* [Usage](usage)
+* [Simulations](simulations)
+* [FAQ](faq)
 
 ### Technical
 
-* [Code documentation][techdocs]
-
-[techdocs]: https://github.com/myproject/wiki/User-manual
+* [Code documentation](newoig)
 
 ### Features
 
-* [ECG][home]
-* [SpO2][techdocs]
-* [EtCO2][usermanual]
-* [Pathologies][home]
-* [CPR][home]
-
-[home]: https://github.com/HampelAlexandre/AleTest2/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [ECG](ecg)
+* [SpO2][spo2]
+* [EtCO2][etco2]
+* [Pathologies][pathologies]
+* [CPR][cpr]
