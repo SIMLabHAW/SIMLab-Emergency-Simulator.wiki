@@ -8,5 +8,5 @@
 
 |![users]                    |![help]                          |![tools]                       |![database]              |
 |:--------------------------:|:-------------------------------:|:-----------------------------:|:-----------------------:|
-|[About ES](ES-overview)|[Version & Updates](ES-updates)|[Setup Guide](ES-setup)|[Code & Features](ES-documentation)|
-|See details about the Emergency Simulator project | About the open-source project, current version, improvements, and how to contribute | Installation procedures, requirements, how-to guides | Detailed technical documentation about ES code and features |
+|[About ES](ES-overview)|[Updates](ES-updates)|[Setup Guide](ES-setup)|[Code & Features](ES-documentation)|
+|Get introduced to the Emergency Simulator | About the open-source project, current version, improvements, and how to contribute | Installation procedures, requirements, how-to guides | Detailed technical documentation about ES code and features |
