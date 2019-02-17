@@ -1,6 +1,6 @@
 ![alt text][logo]
 
-[logo]: https://github.com/HampelAlexandre/AleTest2/blob/master/demo.PNG 
+[logo]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/blob/master/wikipictures/logoES.PNG 
 
 
 ## Emergency Simulator
