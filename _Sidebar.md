@@ -6,12 +6,12 @@
 ## Emergency Simulator
 
 * [Home][home]
-* [Details][home]
-* [Upgrades][techdocs]
+* [Details][details]
+* [Updates](updates)
 
 [home]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki
-[techdocs]: https://github.com/HampelAlexandre/AleTest2/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[details]: https://github.com/HampelAlexandre/AleTest2/wiki/Technical-documentation
+[updates]: https://github.com/myproject/wiki/User-manual
 
 ### Setup guide
 
