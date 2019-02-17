@@ -9,7 +9,7 @@
 * [Details][home]
 * [Upgrades][techdocs]
 
-[home]: https://github.com/HampelAlexandre/AleTest2/wiki
+[home]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki
 [techdocs]: https://github.com/HampelAlexandre/AleTest2/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
