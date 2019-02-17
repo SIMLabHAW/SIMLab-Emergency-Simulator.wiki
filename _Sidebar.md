@@ -18,7 +18,9 @@
 
 ### Technical
 
-* [Code documentation](newoig)
+* [Code documentation][code]
+
+[code]: https://githelge.github.io/es_doc/
 
 ### Features
 
