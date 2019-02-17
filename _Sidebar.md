@@ -1,6 +1,6 @@
 ![alt text][logo]
 
-[logo]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/blob/master/wikipictures/ESIcon.svg
+[logo]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ESIcon.svg
 
 
 ## Emergency Simulator
