@@ -9,8 +9,15 @@
 
 ### About ES
 
-* [Details](details)
-* [Updates](updates)
+* [Background](Background)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
+
+### Details 
+
+* [Current version](CurrentVersion)
+* [What's new](WhatsNew)
+* [Contribute](Contribute)
 
 ### Setup guide
 
