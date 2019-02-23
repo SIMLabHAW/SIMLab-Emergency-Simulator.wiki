@@ -1,4 +1,4 @@
-**# Welcome to the Emergency Simulator Wiki**
+*# Welcome to the Emergency Simulator Wiki*
 
 
 
