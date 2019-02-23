@@ -1,5 +1,33 @@
-# Background
+Should it be separated pages for each module ?
+Should it all be only one page ?
+See what is best.
 
-# Motivation
+## Background
 
-# Purpose
+* Explain what does 'background' mean
+* Put link to the 'Background' page
+
+* In the Background page, explain:
+
+  * In which context was this software written ?
+  * Cite previous projects that this software is based on
+  
+## Motivation
+
+* Explain what does 'motivation' mean
+* Put link to the 'Motivation' page
+
+* In the Motivation page, explain:
+
+  * Why was this software created?
+  * What problem can it solve ?
+
+## Purpose
+
+* Explain what does 'Purpose' mean
+* Put link to the 'Purpose' page
+
+* In the Purpose page, explain:
+
+  * What is meant to be achieved with this software ?
+  * How does the software help the healthcare sector ?
