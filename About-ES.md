@@ -2,6 +2,9 @@ Should it be separated pages for each module ?
 Should it all be only one page ?
 See what is best.
 
+Use this page as an introduction to the chapter 'about ES' and the sections are each page inside this chapter. So here only explain what can be found in this section and quickly talk about what it means.
+
+
 Create a sidebar for each module with the home page available
 ## Background
 
