@@ -3,7 +3,8 @@
 Welcome to the Emergency Simulator (ES) - the open-source, web-based platform for several simulations in healthcare applications.
 
 This wiki is the main source of documentation for **developers** and **users** working with (or contributing to) the Emergency Simulator.
-In case this is the first time hearing about the ES and a quick overview about the whole project is desired, we do recommended to first check out the [ES Website](ES-Websitepage).
+
+In case this is the first time hearing about the ES, we recommend checking out the [ES Website](ES-Websitepage) for a quick overview about the whole project.
 
 [users]: https://github.com/HampelAlexandre/AleTest2/blob/master/users.png 
 [help]: https://github.com/HampelAlexandre/AleTest2/blob/master/help.png 
