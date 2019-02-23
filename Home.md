@@ -6,10 +6,10 @@ This wiki is the main source of documentation for **developers** and **users** w
 
 In case this is the first time hearing about the ES, we recommend checking out the [ES Website](https://username.github.io/SIMLAB-Emergency-Simulator/.) for a quick overview about the whole project.
 
-[users]: https://github.com/HampelAlexandre/AleTest2/blob/master/users.png 
-[help]: https://github.com/HampelAlexandre/AleTest2/blob/master/help.png 
-[tools]: https://github.com/HampelAlexandre/AleTest2/blob/master/tools.png 
-[database]: https://github.com/HampelAlexandre/AleTest2/blob/master/database.png 
+[users]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/users.png
+[help]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/help.png
+[tools]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/tools.png
+[database]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/database.png 
 
 
 |![users]                    |![help]                          |![tools]                       |![database]              |
