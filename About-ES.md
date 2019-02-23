@@ -2,6 +2,7 @@ Should it be separated pages for each module ?
 Should it all be only one page ?
 See what is best.
 
+Create a sidebar for each module with the home page available
 ## Background
 
 * Explain what does 'background' mean
@@ -31,3 +32,5 @@ See what is best.
 
   * What is meant to be achieved with this software ?
   * How does the software help the healthcare sector ?
+
+* Add interesting links on the footbar of each page
