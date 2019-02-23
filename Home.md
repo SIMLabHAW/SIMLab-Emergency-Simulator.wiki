@@ -1,6 +1,6 @@
 # Emergency Simulator Wiki
 
-<div style="text-align: right">This wiki is the main source of documentation for **developers** and **users** working with (or contributing to) the Emergency Simulator.</div>
+<div style="text-align: right">This wiki is the main source of documentation for <b>developers</b> and **users** working with (or contributing to) the Emergency Simulator.</div>
 
 
 Welcome to the Emergency Simulator (ES) - the open-source, web-based platform for several simulations in healthcare applications.
