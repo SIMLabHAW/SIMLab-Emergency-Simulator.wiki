@@ -21,7 +21,7 @@ In case this is the first time hearing about the ES, we recommend checking out t
 
 ## PDF Wiki
 
-To have the Wiki as PDF file and have access to it offline, follow the instructions on [this](Convert-wiki-to-pdf) page.
+Want to have this wiki as a PDF file? Simply follow the instructions of [this](Convert-wiki-to-pdf) page.
 
 ## Team
 
