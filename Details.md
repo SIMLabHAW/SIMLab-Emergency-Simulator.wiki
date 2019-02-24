@@ -1,5 +1,5 @@
-# Current Version
+## Current Version
 
-# What's new
+## What's new
 
-# Contribute
+## Contribute
