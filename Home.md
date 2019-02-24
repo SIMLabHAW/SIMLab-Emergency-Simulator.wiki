@@ -26,4 +26,4 @@ Check out our [FAQ](faq) page or [Contact Us](contactUs).
 ## Help us grow
 We want your help to make the wiki even better! Learn how to [contribute](contribute).
 
->It takes a lot of people to make a winning team. Everybody's contribution is important. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Gary David Goldberg)
+>`It takes a lot of people to make a winning team. Everybody's contribution is important`. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Gary David Goldberg)
