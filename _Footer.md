@@ -1,1 +1,1 @@
-[[Home]] | [[About|Snowplow-overview]] | [[Project|Snowplow-project-and-community]] | [[Setup Guide|Setting-up-Snowplow]] | [[Technical Docs|Snowplow-technical-documentation]] | Copyright © 2012-2018 Snowplow Analytics Ltd. [[Documentation terms of use|Documentation-terms-and-conditions]].
+[[Home]] | [[About|About-ES]] | [[Project|Details]] | [[Setup Guide|Setup-Guide]] | [[Documentation|Documentation]] | Copyright © 2019 SIMLab HAW All Rights Reserved. [[Documentation terms of use|Documentation-terms-and-conditions]].
