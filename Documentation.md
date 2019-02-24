@@ -6,6 +6,6 @@ Similarly, do mention what kind of documentation we have for the features, what 
 
 As you see, this page would only introduce the reader to the documentation and give the necessary links. For the code documentation it would basically be the link for the documentation created by Christian and Serena. For the features, however, there would be several pages, one for each feature (or as you find better to organize).
 
-# Code documentation
+## Code documentation
 
-# Features 
+## Features 
