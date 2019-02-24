@@ -1,8 +1,6 @@
 Emergency Simulator (ES) is a web-app meant for healthcare educational and training use, developed through cooperation and continuous work of several students of the University of Applied Sciences (HAW). In this page, you can find links of pages that explain the concept of the project and all its relevance.
 
-## [Background](Background)
-
-In [this](Background) page, you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project. 
+## [Background](Background) 
 
 ## Motivation
 
