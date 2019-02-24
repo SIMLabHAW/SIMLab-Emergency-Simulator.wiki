@@ -31,8 +31,8 @@ Wiki and Website Designers:
 - Kay Dee
 
 Developers:
-- <a href="https://github.com/GitHelge" target="_blank">**Christian Bauer**</a>
-- <a href="https://github.com/HappyLychee" target="_blank">**Serena Glass**</a>
+- Christian Bauer
+- Serena Glass
 - Christine Geßner
 - Chahinez Chaouchi
 
