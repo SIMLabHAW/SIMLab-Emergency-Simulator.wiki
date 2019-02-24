@@ -24,15 +24,19 @@ Want to have this wiki as a PDF file? Simply follow the instructions of [this](C
 ## Team
 
 Designers (wiki & website):
-_- Alexandre H. Mendes_
 
+_- Alexandre H. Mendes_
 
 _- Katrin Rowe_
 
 Developers:
+
 _- Chahinez Chaouchi_
+
 _- Christian Bauer_
+
 _- Christine Geßner_
+
 _- Serena Glass_
 
 Project Leaders:
