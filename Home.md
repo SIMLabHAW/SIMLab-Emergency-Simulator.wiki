@@ -23,8 +23,7 @@ In case this is the first time hearing about the ES, we recommend checking out t
 
 Check out our [FAQ](faq) page or [Contact Us](contactUs).
 
-## Contribute
-We want your help to make the wiki even better! Learn how to [Contribute](contribute).
+## Help us grow
+We want your help to make the wiki even better! Learn how to [contribute](contribute).
 
-***
-Testing the quote
+>It takes a lot of people to make a winning team. Everybody's contribution is important. Gary David Goldberg
