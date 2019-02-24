@@ -1,7 +1,8 @@
-# Installation
+## Installation
 
-# Usage
+## Usage
 
-# Simulations
+## Simulations
 
-# FAQ
+## FAQ
+Explain what is it and put Link to the FAQ page.
