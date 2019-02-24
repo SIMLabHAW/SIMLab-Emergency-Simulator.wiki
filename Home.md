@@ -11,6 +11,8 @@ In case this is the first time hearing about the ES, we recommend checking out t
 [tools]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/tools.png
 [database]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/database.png 
 
+## Quick navigation
+
 
 |![users]                    |![help]                          |![tools]                       |![database]              |
 |:--------------------------:|:-------------------------------:|:-----------------------------:|:-----------------------:|
