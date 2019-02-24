@@ -1,3 +1,5 @@
+(See how long this goes and consider putting in the same page as About ES)
+
 Here you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project.
 
 ## Simulations in the healthcare sector
