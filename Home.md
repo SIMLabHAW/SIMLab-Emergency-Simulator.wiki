@@ -21,11 +21,11 @@ In case this is the first time hearing about the ES, we recommend checking out t
 
 ## PDF Wiki
 
-To have the Wiki as PDF file and have access to it offline, follow the instructions on [this](wiki-to-pdf) page.
+To have the Wiki as PDF file and have access to it offline, follow the instructions on [this](Convert-wiki-to-pdf) page.
 
 ## Problems or questions ? 
 
-Check out our [FAQ](faq) page or [Contact Us](contactUs).
+Check out our [FAQ](faq) page or [Contact Us](Contact-Us).
 
 ## Help us grow
 We want _your_ help to make the Emergency Simulator even better! Learn how to [contribute](contribute).
