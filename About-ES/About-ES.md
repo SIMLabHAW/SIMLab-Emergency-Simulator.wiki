@@ -2,7 +2,7 @@ Emergency Simulator (ES) is a web-app meant for healthcare educational and train
 
 ## Background
 
-In [this](Background) page, you can find information about important topics concerning the ES. That is, background information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project. 
+In [this](Background) page, you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project. 
 
 ## Motivation
 
