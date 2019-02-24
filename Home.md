@@ -28,10 +28,10 @@ Designers (wiki & website):
 - Katrin Rowe
 
 Developers:
-- Christian Bauer
-- Serena Glass
-- Christine Geßner
 - Chahinez Chaouchi
+- Christian Bauer
+- Christine Geßner
+- Serena Glass
 
 Project Lead:
 - <a href="https://www.ls.haw-hamburg.de/~SIMLab/index.php/kontakt.html" target="_blank">`Prof. Dr. Boris Tolg`</a>
