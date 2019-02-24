@@ -24,14 +24,14 @@ Want to have this wiki as a PDF file? Simply follow the instructions of [this](C
 ## Team
 
 Designers (wiki & website):
-- Alexandre H. Mendes
-- Katrin Rowe
+_- Alexandre H. Mendes_
+_- Katrin Rowe_
 
 Developers:
-- Chahinez Chaouchi
-- Christian Bauer
-- Christine Geßner
-- Serena Glass
+_- Chahinez Chaouchi_
+_- Christian Bauer_
+_- Christine Geßner_
+_- Serena Glass_
 
 Project Leaders:
 - <a href="https://www.ls.haw-hamburg.de/~SIMLab/index.php/kontakt.html" target="_blank">`Prof. Dr. Boris Tolg`</a>
