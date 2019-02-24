@@ -23,11 +23,8 @@ In case this is the first time hearing about the ES, we recommend checking out t
 
 Check out our [FAQ](faq) page or [Contact Us](contactUs).
 
-## This page should contain:
+## Contribute
+We want your help to make the wiki even better! Learn how to [Contribute](contribute).
 
-* Intro to software (brief) ?
-* Intro to project (brief) ?
-* Table of contents
-* Team (developers + wiki designers + project lead)
-* Link for github page for User overview
-* further links (on the bottom) 
+***
+Testing the quote
