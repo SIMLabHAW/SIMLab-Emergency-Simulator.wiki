@@ -26,7 +26,7 @@ To have the Wiki as PDF file and have access to it offline, follow the instructi
 
 ## Team
 
-Wiki and Website Designers:
+Designers (wiki & website):
 - Alexandre H. Mendes
 - Kay Dee
 
