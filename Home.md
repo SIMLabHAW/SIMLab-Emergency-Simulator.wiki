@@ -25,6 +25,8 @@ Want to have this wiki as a PDF file? Simply follow the instructions of [this](C
 
 Designers (wiki & website):
 _- Alexandre H. Mendes_
+
+
 _- Katrin Rowe_
 
 Developers:
