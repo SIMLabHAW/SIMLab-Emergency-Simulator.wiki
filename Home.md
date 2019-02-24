@@ -19,6 +19,10 @@ In case this is the first time hearing about the ES, we recommend checking out t
 |**[About ES](About-ES)**|**[Details](Details)**|**[Setup Guide](Setup-Guide)**|**[Code & Features](Documentation)**|
 |Emergency Simulator introduction | Learn more about the current version of the project, improvements, and how to contribute | Installation, requirements, how-to guides | Detailed technical documentation about ES code and features|
 
+## Problems or questions ? 
+
+Check out our [FAQ](faq) page or [Contact Us](contactUs).
+
 ## This page should contain:
 
 * Intro to software (brief) ?
