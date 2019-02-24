@@ -6,8 +6,6 @@ This wiki is the main source of documentation for **developers** and **users** w
 
 In case this is the first time hearing about the ES, we recommend checking out the [ES Website](https://githelge.github.io/SIMLAB-Emergency-Simulator/) for a quick overview about the whole project. 
 
-Want to have this wiki as a PDF file? Simply follow the instructions of [this](Convert-wiki-to-pdf) page.
-
 [users]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/users.png
 [help]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/help.png
 [tools]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/tools.png
@@ -20,6 +18,8 @@ Want to have this wiki as a PDF file? Simply follow the instructions of [this](C
 |:--------------------------:|:-------------------------------:|:-----------------------------:|:-----------------------:|
 |**[About ES](About-ES)**|**[Details](Details)**|**[Setup Guide](Setup-Guide)**|**[Code & Features](Documentation)**|
 |Emergency Simulator introduction | Learn more about the current version of the project, improvements, and how to contribute | Installation, requirements, how-to guides | Detailed technical documentation about ES code and features|
+
+Want to have this wiki as a PDF file? Simply follow the instructions of [this](Convert-wiki-to-pdf) page.
 
 ## Team
 
