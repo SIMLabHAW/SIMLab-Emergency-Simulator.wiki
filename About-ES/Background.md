@@ -1,6 +1,10 @@
+Here you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project.
 
-  * What are simulations, What are they used for in medicine and why ?
-  * What kind of simulations does this software do ?
-  * In which context was this software written?
-  * Cite previous projects that this software is based on
+## Simulations in the healthcare sector
+
+## What kind of simulations does this software do ?
+
+## In which context was this software written?
+
+## Cite previous projects that this software is based on
   
