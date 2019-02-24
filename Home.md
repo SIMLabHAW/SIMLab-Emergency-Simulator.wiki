@@ -17,7 +17,7 @@ In case this is the first time hearing about the ES, we recommend checking out t
 |![users]                    |![help]                          |![tools]                       |![database]              |
 |:--------------------------:|:-------------------------------:|:-----------------------------:|:-----------------------:|
 |**[About ES](About-ES)**|**[Details](Details)**|**[Setup Guide](Setup-Guide)**|**[Code & Features](Documentation)**|
-|Emergency Simulator introduction | Learn more about the current version of the project, improvements, and how to contribute | Installation procedures, requirements, how-to guides | Detailed technical documentation about ES code and provided features|
+|Emergency Simulator introduction | Learn more about the current version of the project, improvements, and how to contribute | Installation procedures, requirements, how-to guides | Detailed technical documentation about ES code and features|
 
 ## This page should contain:
 
