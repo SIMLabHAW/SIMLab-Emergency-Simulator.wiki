@@ -5,13 +5,12 @@
 
 ## Emergency Simulator
 
-* [Home](home)
+### [**Home**](Home) » [**About ES**](About_ES) » [**Background**](Background)
 
-<details><summary>About ES</summary><br>
+* Part 1
 
-* [Background](Background)
-* [Motivation](Motivation)
-* [Purpose](Purpose)
-</details>
+* Part 2
+  
+
 
 
