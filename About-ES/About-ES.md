@@ -14,5 +14,5 @@ Click [here](Motivation) to see what motivated this project to come together.
 
 ## Purpose
 
-Click [here](Purpose) to take a look at purpose of this project as a whole.
+Click [here](Purpose) to take a look at the purpose of this project as a whole.
 
