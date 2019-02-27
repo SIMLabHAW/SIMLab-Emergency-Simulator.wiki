@@ -7,8 +7,7 @@
 
 ### [**Home**](Home) » [**About ES**](About-ES) » [**Background**](Background)
 
-* [Part 1](Part 1)
-
+* Part 1
 * Part 2
   
 
