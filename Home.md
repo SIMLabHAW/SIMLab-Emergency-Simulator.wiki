@@ -1,4 +1,6 @@
-# WORK IN PROGRESS
+# WORK IN PROGRESS  ![alt text][construction]
+
+[construction]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpeg
 
 ***
 
