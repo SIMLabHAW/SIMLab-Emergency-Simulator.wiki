@@ -10,6 +10,23 @@ More cool text hiding in my dropdown
 
 </details>
 
+(See how long this goes and consider putting in the same page as About ES)
+
+Here you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project.
+
+## Simulations in the healthcare sector
+
+Type your interesting text here.
+
+## What kind of simulations does this software do ?
+
+## In which context was this software written?
+
+## Cite previous projects that this software is based on
+  
+
+
+
 <h2>Motivation</h2>
 
 <details><summary><b><font size="16">Fact 1</font></b></summary><br>
@@ -17,6 +34,8 @@ More cool text hiding in my dropdown
 More cool text hiding in my dropdown
 
 </details>
+
+
 
 </details>
 
