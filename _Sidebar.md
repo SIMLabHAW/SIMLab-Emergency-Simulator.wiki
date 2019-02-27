@@ -7,6 +7,14 @@
 
 * [Home](home)
 
+<details><summary>About ES</summary><br>
+
+* [Background](Background)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
+
+</details>
+
 ### About ES
 
 * [Background](Background)
