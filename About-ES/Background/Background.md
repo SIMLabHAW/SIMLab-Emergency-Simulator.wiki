@@ -2,6 +2,14 @@
 
 Here you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project.
 
+<details><summary><b>Simulations in the healthcare sector</b></summary><br>
+
+More cool text hiding in my dropdown
+
+</details>
+
+
+
 ## Simulations in the healthcare sector
 
 Type your interesting text here.
