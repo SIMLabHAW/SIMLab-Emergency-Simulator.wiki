@@ -6,7 +6,7 @@ Emergency Simulator (ES) is a web-app meant for healthcare educational and train
 
 ## Background
 
-Click [hier](Background) to understand the background behind the development of the project. 
+Click [here](Background) to understand the background behind the development of the project. 
 
 ## [Motivation](Motivation)
 
