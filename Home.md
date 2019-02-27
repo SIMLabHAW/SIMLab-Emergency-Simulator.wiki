@@ -1,4 +1,4 @@
-# WIKI IS UNDER CONSTRUCTION  ![alt text][construction]
+# DISCLAIMER  ![alt text][construction]
 
 [construction]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg
 
