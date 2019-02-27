@@ -1,6 +1,6 @@
-# WORK IN PROGRESS  ![alt text][construction]
+# WIKI IS UNDER CONSTRUCTION  ![alt text][construction]
 
-[construction]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpeg
+[construction]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg
 
 ***
 
