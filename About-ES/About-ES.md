@@ -2,7 +2,7 @@ Emergency Simulator (ES) is a web-app meant for healthcare educational and train
 
 ## [Background](Background) 
 
-## Motivation
+## [Motivation](Motivation)
 
 * Explain what does 'motivation' mean
 * Put link to the 'Motivation' page
@@ -12,7 +12,7 @@ Emergency Simulator (ES) is a web-app meant for healthcare educational and train
   * Why was this software created?
   * What problem can it solve ?
 
-## Purpose
+## [Purpose](Purpose)
 
 * Explain what does 'Purpose' mean
 * Put link to the 'Purpose' page
