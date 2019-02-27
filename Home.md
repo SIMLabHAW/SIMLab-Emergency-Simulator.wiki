@@ -1,5 +1,3 @@
-## DISCLAIMER:  
-
 
 ![alt text][construction]
 
