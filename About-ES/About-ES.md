@@ -17,19 +17,6 @@ Some text
 
 </details>
 
-## Simulations in the healthcare sector
-
-Type your interesting text here.
-
-## What kind of simulations does this software do ?
-
-## In which context was this software written?
-
-## Cite previous projects that this software is based on
-  
-
-
-
 <h2>Motivation</h2>
 
 <details><summary><b><font size="16">Fact 1</font></b></summary><br>
