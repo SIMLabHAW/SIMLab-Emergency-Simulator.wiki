@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-### [**Home**](Home) » [**About ES**](About_ES) » [**Background**](Background)
+### [**Home**](Home) » [**About ES**](About ES) » [**Background**](Background)
 
 * Part 1
 
