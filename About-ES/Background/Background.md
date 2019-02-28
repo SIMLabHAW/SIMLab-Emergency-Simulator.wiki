@@ -9,8 +9,7 @@
  
 Click in the image below to see examples of simulations used for training purposes in healthcare:
 
-<a href="https://www.youtube.com/watch?v=0_2JWdIQlhw" target="_blank"><h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" 
-alt="IHealthcare simulation (Immerse Medical)" width="400" height="180" border="10" /></h2></a>
+https://www.youtube.com/watch?v=0_2JWdIQlhw
 
 <h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" title="Healthcare simulation (Immerse Medical)" width="400" alt="Healthcare simulation (Immerse Medical)"</h2>
 
