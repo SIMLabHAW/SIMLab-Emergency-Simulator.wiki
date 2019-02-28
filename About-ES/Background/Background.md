@@ -1,15 +1,12 @@
 <p align=" justify">Here you can find information as well as relevant links about topics which had an influence in the developing process of the Emergency Simulator.</p>
 
 
-<details><summary><b>Simulations in the healthcare sector</b></summary><br>
+<details><summary><h2><b>Simulations in the healthcare sector</b></h2></summary><br>
 
 More cool text hiding in my dropdown
 
 </details>
 
-
-
-## Simulations in the healthcare sector
 
 Type your interesting text here.
 
