@@ -11,5 +11,5 @@
 
 For more info also see:
 
-* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure][https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext]
+* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
 
