@@ -8,6 +8,8 @@
  
 <p align=" justify">The possibilities for learning and training provided by the usage of simulations in healthcare are beneficial not only to physicians or care takers, but also for rescuers, firefighters and so on. Therefore, simulations can be done in different platforms, depending on its purpose. </p>
 
+  ## Virtual Reality (VR)
+
 <p align=" justify"> A often platform for healthcare simulations is Virtual Reality (VR). With great applications opportunities, it can be used, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
  
 <h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" title="Healthcare simulation (Immerse Medical)" width="400" alt="Healthcare simulation (Immerse Medical)"</h2>
