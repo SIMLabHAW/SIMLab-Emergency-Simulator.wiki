@@ -25,7 +25,7 @@ For more info see:
 
 * [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
 
-* [The future vision of simulation in health care](https://www.arcadia.io/final-word-healthcare-vs-health-care/)
+* [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
 * [Medical applications in Virtual Reality](https://www.youtube.com/watch?v=0_2JWdIQlhw)
 
