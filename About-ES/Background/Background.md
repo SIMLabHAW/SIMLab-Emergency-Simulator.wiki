@@ -8,7 +8,7 @@
  
 <p align=" justify">The possibilities for learning and training provided by the usage of simulations in healthcare are beneficial not only to physicians or care takers, but also for rescuers, firefighters and so on. Therefore, simulations can be done in different platforms, depending on its purpose. </p>
 
-### Virtual Reality (VR)
+* Virtual Reality 
 
 <p align=" justify"> Virtual Reality (VR) is often used in healthcare simulations for several different purposes. For instance, it can be used for treating chronic pain, aiding the fight against memory loss, enhanced surgeries or to have a better insight about the details of the human body. </p>
  
