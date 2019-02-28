@@ -9,4 +9,3 @@
 
 <h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" title="construction" width="300" alt="Healthcare simulation (Immerse Medical)"></h2>
 
-[sim2]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif
