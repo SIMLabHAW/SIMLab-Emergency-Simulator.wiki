@@ -8,6 +8,11 @@
  
 <p align=" justify">The possibilities for learning and training provided by the usage of simulations in healthcare are beneficial not only to physicians or care takers, but also for rescuers, firefighters and so on. Therefore, simulations can be done in different platforms, depending on its purpose. </p>
 
+For more info see:
+
+* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
+
+
 ## Virtual Reality (VR)
 
 <p align=" justify"> A often platform for healthcare simulations is Virtual Reality (VR). With great applications opportunities, it can be used, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
@@ -17,16 +22,17 @@
 </p>
 
 
+For more info see:
+
+* [Video of some medical applications using VR](https://www.youtube.com/watch?v=0_2JWdIQlhw)
+
 ## Web-based simulations
 
 Although VR has great usage and potential in healthcare, it is not the only choice. Certain applications require different types of simulations.
 
 For more info see:
 
-* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
-
 * [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
-* [Medical applications in Virtual Reality](https://www.youtube.com/watch?v=0_2JWdIQlhw)
 
 
