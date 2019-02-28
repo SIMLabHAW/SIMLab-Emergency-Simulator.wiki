@@ -3,16 +3,23 @@
 
 <details><summary><b>Simulations in the healthcare sector</b></summary><br>
 
-More cool text hiding in my dropdown
+Type your text here
 
 </details>
 
 
-Type your interesting text here.
+<details><summary><b> In which context was this software written?</b></summary><br>
 
-## What kind of simulations does this software do ?
+Type your text here
 
-## In which context was this software written?
+</details>
 
-## Cite previous projects that this software is based on
+
+<details><summary><b> The history of ES </b></summary><br>
+
+Type your text here
+
+</details>
+
+
   
