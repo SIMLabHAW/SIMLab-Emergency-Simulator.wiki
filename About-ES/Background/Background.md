@@ -2,18 +2,6 @@
 
 ***
 
-<details><summary><b> In which context was this software written?</b></summary><br>
-
-Type your text here
-
-</details>
-
-
-<details><summary><b> The history of ES </b></summary><br>
-
-Type your text here
-
-</details>
-
+## What are simulations ? 
 
   
