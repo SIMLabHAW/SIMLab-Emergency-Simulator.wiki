@@ -4,7 +4,7 @@
 
 ## Simulations in healthcare 
 
-In healthcare, simulations are often used for educational reasons, aiming to replicate real-life situations within a controlled and safe environment. That is, it allows the creation of situations which are useful for learning to be free of harm, without endangering patients. 
+<p align=" justify">In healthcare, simulations are often used for educational reasons, aiming to replicate real-life situations within a controlled and safe environment. That is, it allows the creation of situations which are useful for learning to be free of harm, without endangering patients. </p>
  
 ![alt text][sim2]
 
