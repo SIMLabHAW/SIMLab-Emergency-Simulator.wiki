@@ -27,7 +27,7 @@ For more info see:
 
 * [Video of some medical applications using VR](https://www.youtube.com/watch?v=0_2JWdIQlhw)
 
-* [Futured or fad ? Virtual reality in medical education](https://news.aamc.org/medical-education/article/future-or-fad-virtual-reality-medical-education/)
+* [Futured or fad? Virtual reality in medical education](https://news.aamc.org/medical-education/article/future-or-fad-virtual-reality-medical-education/)
 
 ## Web-based simulations
 
