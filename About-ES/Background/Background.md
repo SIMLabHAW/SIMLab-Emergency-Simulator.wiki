@@ -15,7 +15,7 @@
 <h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" title="Healthcare simulation (Immerse Medical)" width="400" alt="</h2>
 
 <p class="aligncenter">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" />
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" width="400" />
 </p>
 
 ## Web-based simulations
