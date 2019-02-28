@@ -1,5 +1,5 @@
+<p align=" justify">Here you can find information as well as relevant links about topics which had an influence in the developing process of the Emergency Simulator.</p>
 
-Here you can find information as well as relevant links about topics which had an influence in the developing process of the Emergency Simulator.
 
 <details><summary><b>Simulations in the healthcare sector</b></summary><br>
 
