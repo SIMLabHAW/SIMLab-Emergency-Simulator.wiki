@@ -15,7 +15,7 @@ For more info see:
 
 ## Virtual Reality (VR)
 
-<p align=" justify"> A often platform for healthcare simulations is Virtual Reality (VR). With great applications opportunities, it can be used, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
+<p align=" justify"> An often platform for healthcare simulations is Virtual Reality (VR). With great applications opportunities, it can be used, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" width="400" alt="centered image" /> 
