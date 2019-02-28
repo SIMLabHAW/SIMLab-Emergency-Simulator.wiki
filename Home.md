@@ -7,7 +7,7 @@
 
 <p align=" justify">Welcome to the Emergency Simulator (ES) - the open-source, web-based platform for several simulations in healthcare applications.
 
-<p align=" justify">This wiki is the main source of documentation for **developers** and **users** working with (or contributing to) the Emergency Simulator.</p>
+<p align=" justify">This wiki is the main source of documentation for <b>developers</b> and <b>users</b> working with (or contributing to) the Emergency Simulator.</p>
 
 In case this is the first time hearing about the ES, we recommend checking out the [ES Website](https://githelge.github.io/SIMLAB-Emergency-Simulator/) for a quick overview about the whole project.
 
