@@ -1,6 +1,5 @@
-(See how long this goes and consider putting in the same page as About ES)
 
-Here you can find information about important topics concerning the ES. That is, information regarding usage of simulations in healthcare, aspects which were considered during the app developing process and previous work which served as foundation for this project.
+Here you can find information as well as relevant links about topics which had an influence in the developing process of the Emergency Simulator.
 
 <details><summary><b>Simulations in the healthcare sector</b></summary><br>
 
