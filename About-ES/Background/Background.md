@@ -31,7 +31,7 @@ For more info see:
 
 ## Web-based simulations
 
-Although VR has great usage and potential in healthcare, it is not the only choice. Certain applications require different types of simulations.
+Another type of simulation in healthcare applications are web-based. 
 
 ## Simulation classification 
 
