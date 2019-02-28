@@ -30,6 +30,8 @@ For more info see:
 
 Although VR has great usage and potential in healthcare, it is not the only choice. Certain applications require different types of simulations.
 
+## Simulation classification 
+
 For more info see:
 
 * [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
