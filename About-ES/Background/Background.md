@@ -4,7 +4,9 @@
 
 ## Simulations in healthcare 
 
-[logo]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare.gif
+![alt text][sim]
+
+[sim]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare.gif
 
 In healthcare, simulations are often used for educational reasons, aiming to replicate real-life situations within a controlled and safe environment. That is, it allows the creation of situations which are useful for learning to be free of harm, without endangering patients. 
  
