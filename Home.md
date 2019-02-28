@@ -1,8 +1,4 @@
-<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg" title="construction" width="250" alt="construction"></h2>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![alt text][construction]
-
-[construction]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg" title="construction" width="300" alt="construction"></h2>
 
 ***
 
