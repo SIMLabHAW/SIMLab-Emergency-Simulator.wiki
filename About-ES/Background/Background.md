@@ -27,6 +27,8 @@ For more info see:
 
 * [Video of some medical applications using VR](https://www.youtube.com/watch?v=0_2JWdIQlhw)
 
+* [Futured or fad ? Virtual reality in medical education](https://news.aamc.org/medical-education/article/future-or-fad-virtual-reality-medical-education/)
+
 ## Web-based simulations
 
 Although VR has great usage and potential in healthcare, it is not the only choice. Certain applications require different types of simulations.
