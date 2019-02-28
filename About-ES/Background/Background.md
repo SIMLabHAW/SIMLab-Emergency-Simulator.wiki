@@ -12,6 +12,7 @@ For more info see:
 
 * [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
 
+* [Simulation in education for health care professionals](https://www.bcmj.org/articles/simulation-education-health-care-professionals)
 
 ## Virtual Reality (VR)
 
