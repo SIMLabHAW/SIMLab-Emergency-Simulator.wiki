@@ -18,6 +18,7 @@ For more info see:
 
 <p align=" left"><b>2) Scant number of similar products: </b></p>
 
+<p align=" justify"> Medical resuscitation devices..   </p>
 
 <p align=" left"><b>3) Vast application possibilities: </b></p>
 
