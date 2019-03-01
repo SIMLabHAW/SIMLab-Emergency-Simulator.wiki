@@ -34,7 +34,7 @@ For more info see:
 <p align=" justify">Another great way of using simulations in healthcare is through web-based simulations. Having a wide range of applications (which can include VR), web-based simulations offer flexibility to operate with little requirements, while still serving as a great tool for learning purposes. Considering the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Purpose">purpose</a> of the Emergency Simulator, a web-based environment has all the necessary tools to develop an application with great usage potential in healthcare. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainer.gif" width="300" alt="centered image" />  <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainee.gif" width="300" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainer.gif" width="400" alt="centered image" />  <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainee.gif" width="400" alt="centered image" /> 
 </p>
 
 For more info see:
