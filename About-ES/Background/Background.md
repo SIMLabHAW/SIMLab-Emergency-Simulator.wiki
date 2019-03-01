@@ -31,7 +31,7 @@ For more info see:
 
 ## Web-based simulations
 
-<p align=" justify">Another great way of using simulations in healthcare is through web-based simulations. Having a wide range of applications (which can include VR), web-based simulations offer flexibility to operate with little requirements while still providing great simulations that are tools to use for improving healthcare practice. </p>
+<p align=" justify">Another great way of using simulations in healthcare is through web-based simulations. Having a wide range of applications (which can include VR), web-based simulations offer flexibility to operate with little requirements, while still serving as a tool for learning. </p>
 
 
 
