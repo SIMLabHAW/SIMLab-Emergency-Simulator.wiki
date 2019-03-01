@@ -7,7 +7,7 @@
 
 #### [**Home**](Home) » [**About ES**](About-ES) » [**Background**](Background)
 
-## Background
+### Background
 
 * [Simulations in healthcare](#Simulations-in-healthcare)
 * [Virtual Reality](#Virtual-Reality)
