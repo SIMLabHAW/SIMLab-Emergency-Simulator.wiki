@@ -1,4 +1,4 @@
-<p align=" justify">In this page, you can find information about simulations in healthcare. It is discussed types of simulations, how they are used in within healthcare, what is the goal of such simulations, and how these concepts influenced the development of the Emergency Simulator.</p>
+<p align=" justify">This page offers an overview of some related topics to the ES project. It is discussed about the types and usage of simulations in healthcare. Further material about the topics are offered.</p>
 
 ***
 
