@@ -33,6 +33,9 @@ For more info see:
 
 <p align=" left"><b>3) Vast application possibilities: </b></p>
 
+<p align=" justify"> Another aspect that motivated the development of the ES is, of course, the application possibilities of such product. As mentioned before, let alone the market for simulators in healthcare being huge as it is, the learning and training applications of such product is growing everyday. This factor alone would be enough to motivate the Emergency Simulator creation.  </p>
 
+For more info see:
 
+* [Benefits of simulation training in medical education](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4957634/)
 
