@@ -1,4 +1,4 @@
-<p align=" justify">This page offers an overview of some related topics to the ES project. It is discussed about the types and usage of simulations in healthcare. Further material about the topics are offered.</p>
+<p align=" justify">This page offers an overview of some related topics to the ES project. It is discussed about the types and usage of simulations in healthcare. Further material about the topics are also offered.</p>
 
 ***
 
