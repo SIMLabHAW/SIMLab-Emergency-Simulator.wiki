@@ -44,7 +44,7 @@ For more info see:
 
 ***
 
-## Related pages:
+Related pages:
 
 * [Motivation](Motivation)
 * [Purpose](Purpose)
