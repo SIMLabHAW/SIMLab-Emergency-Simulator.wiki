@@ -10,7 +10,7 @@
 ## Background
 
 * [Simulations in healthcare](#Simulations-in-healthcare)
-* [Virtual Reality (VR)](#Virtual-Reality-(VR))
+* [Virtual Reality](#Virtual-Reality)
 * [Web-based simulations](#Web-based-simulations)
   
 
