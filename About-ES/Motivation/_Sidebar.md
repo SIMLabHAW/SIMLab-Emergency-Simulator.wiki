@@ -11,11 +11,11 @@
 
 * [Why was the ES developed ?](#Why-was-the-ES-developed-?)
 
-	* [1) Growing market for healthcare simulations:](#1)-Growing-market-for-healthcare-imulations:)
+	* Growing market for healthcare simulations
 	
-	* [2) Scant number of similar products:](#2)-Scant-number-of-similar-products:)
+	* Scant number of similar products
 	
-	* [3) Vast application possibilities:](#3)-Vast-application-possibilities:)
+	* Vast application possibilities
   
 ***
 
