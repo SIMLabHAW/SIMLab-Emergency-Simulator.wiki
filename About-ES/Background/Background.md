@@ -42,6 +42,10 @@ For more info see:
 * [Effectiveness of a Web-Based Simulation in Improving Nurses' Workplace Practice With Deteriorating Ward Patients: A Pre- and Postintervention study](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
 
+### Related pages:
+
+* [Motivation](Motivation)
+* [Purpose](Purpose)
 
 
 
