@@ -8,7 +8,7 @@
 
 <p align=" left"><b>1) Growing market for healthcare simulations: </b></p>
 
-<p align=" justify"> Simulations for healthcare applications are becoming more often by the day. In recent years the training simulation market has grown significantly in emergency medicine residency programs. (8) Furthermore, it is predicted that between the years of 2016 to 2026 the training simulation market will grown even more, including many other fields other than healthcare. </p>
+<p align=" justify"> Simulations for healthcare applications are becoming more often by the day. In recent years the training simulation market has grown significantly in emergency medicine residency programs. Furthermore, it is predicted that between the years of 2016 to 2026 the training simulation market will grown even more, including many other fields other than healthcare. </p>
 
 For more info see:
 
