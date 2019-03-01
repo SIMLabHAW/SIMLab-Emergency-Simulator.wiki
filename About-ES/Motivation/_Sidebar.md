@@ -9,9 +9,10 @@
 
 ### Content:
 
-* [Item 1](#Simulations-in-healthcare)
-* [Item 2](#Virtual-Reality)
-* [Item 3](#Web-based-simulations)
+*[Why was the ES developed ?](#Why-was-the-ES-developed-?)
+	* [1) Growing market for healthcare simulations:](#1)-Growing-market-for-healthcare-imulations:)
+	* [2) Scant number of similar products:](#2)-Scant-number-of-similar-products:)
+	* [3) Vast application possibilities:](#3)-Vast-application-possibilities:)
   
 ***
 
