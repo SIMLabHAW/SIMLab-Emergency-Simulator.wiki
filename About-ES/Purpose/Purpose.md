@@ -1,7 +1,7 @@
 Write intro
 * Explain what does 'Purpose' mean
 * Put link to the 'Purpose' page
-
+* mention one purpose is to make a more accessible product, with lower price but high quality,  intended for learning  
 
 ***
 ## Simulation classification
