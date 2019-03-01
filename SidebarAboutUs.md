@@ -5,10 +5,10 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**About ES**](About-ES) » [**Background**](Background)
+#### [**Home**](Home) » [**About ES**](About-ES) 
 
 ### Content:
 
-* [Simulations in healthcare](#Simulations-in-healthcare)
-* [Virtual Reality](#Virtual-Reality)
-* [Web-based simulations](#Web-based-simulations)
+* [Background](Background)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
