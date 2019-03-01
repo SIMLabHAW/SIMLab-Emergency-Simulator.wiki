@@ -2,7 +2,7 @@
 
 ***
 
-## Why was the ES developed ?
+## Why was the ES developed?
 
 <p align=" justify"> The development of the Emergency Simulator was motivated by several factors. They can be listed as follows: </p>
 
