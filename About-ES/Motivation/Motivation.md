@@ -13,6 +13,9 @@ Simulations for healthcare applications are becoming more often by the day. In r
 For more info see:
 
 * [National growth in simulation training within emergency medicine residency programs] (https://www.ncbi.nlm.nih.gov/pubmed/18717652)
+
+*[National growth in simulation training within emergency medicine residency programs](https://www.ncbi.nlm.nih.gov/pubmed/18717652)
+
 * [Military Simulation, Modelling and Virtual Training Market Report 2016-2026](https://www.prnewswire.com/news-releases/military-simulation-modelling-and-virtual-training-market-report-2016-2026-564635491.html)
 
 2) Scant number of similar products 
