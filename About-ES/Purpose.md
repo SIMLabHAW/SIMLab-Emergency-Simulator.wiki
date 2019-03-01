@@ -4,7 +4,7 @@ Write intro
 
 
 ***
-## Simulation classificatio 
+## Simulation classification
 
 Considering that healthcare simulation applications are vast and have different purposes, it is a good practice to categorize a simulation within 11 different dimensions. The dimensions are used to better explain the aspects of the project and clearly define its purpose and usage.
 
