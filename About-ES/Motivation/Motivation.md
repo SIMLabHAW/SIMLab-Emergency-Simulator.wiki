@@ -16,16 +16,11 @@ For more info see:
 
 * [Military Simulation, Modelling and Virtual Training Market Report 2016-2026](https://www.prnewswire.com/news-releases/military-simulation-modelling-and-virtual-training-market-report-2016-2026-564635491.html)
 
-2) Scant number of similar products 
-3) Vast application possibilities
+<p align=" left"><b>2) Scant number of similar products: </b></p>
+
+
+<p align=" left"><b>3) Vast application possibilities: </b></p>
 
 
 
 
-For more info see:
-
-* [Title here](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
-
-## How did the project start ?
-
-<p align=" justify"> Explain the project here. </p>
