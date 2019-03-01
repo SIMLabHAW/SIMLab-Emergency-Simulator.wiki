@@ -1,12 +1,8 @@
-<p align=" justify"> In this page you can get an insight about what motivated us to developed the Emergency Simulator.</p>
+<p align=" justify"> In this page you can get an insight about which factors motivated the development of the Emergency Simulator.</p>
 
 ***
 
-## Why was the ES developed?
-
-<p align=" justify"> The development of the Emergency Simulator was motivated by several factors. They can be listed as follows: </p>
-
-<p align=" left"><b>1) Growing market for healthcare simulations: </b></p>
+## Growing market for healthcare simulations: 
 
 <p align=" justify"> Simulations for healthcare applications are becoming more often by the day. In recent years the training simulation market has grown significantly in emergency medicine residency programs. Furthermore, it is predicted that between the years of 2016 to 2026 the training simulation market will grown even more and in many fields, not only healthcare. </p>
 
@@ -16,7 +12,7 @@ For more info see:
 
 * [Military Simulation, Modelling and Virtual Training Market Report 2016-2026](https://www.prnewswire.com/news-releases/military-simulation-modelling-and-virtual-training-market-report-2016-2026-564635491.html)
 
-<p align=" left"><b>2) Scant number of similar products: </b></p>
+## Scant number of similar products
 
 <p align=" justify"> The number of products that have the same functionality and purpose as the Emergency Simulator is not abundant. Furthermore, these products are often times too expensive for purchasing in a small scale, rendering almost inaccessible for most students or small institutions. </p>
 
@@ -31,7 +27,7 @@ For more info see:
 * [Simulation in healthcare education: is it only about money?](https://safetyinhealth.biomedcentral.com/articles/10.1186/s40886-015-0011-4)
 
 
-<p align=" left"><b>3) Vast application possibilities: </b></p>
+## Vast application possibilities
 
 <p align=" justify"> Another aspect that motivated the development of the ES is, of course, the application possibilities of such product. As mentioned before, let alone the market for simulators in healthcare being huge as it is, the learning and training applications of such product is growing everyday. This factor alone would be enough to motivate the Emergency Simulator creation.  </p>
 
