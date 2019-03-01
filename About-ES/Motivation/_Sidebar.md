@@ -9,7 +9,7 @@
 
 ### Content:
 
-* [Why was the ES developed ?](#Why-was-the-ES-developed-?)
+* [Why was the ES developed?](#Why-was-the-ES-developed?)
 
 	* Growing market for healthcare simulations
 	
