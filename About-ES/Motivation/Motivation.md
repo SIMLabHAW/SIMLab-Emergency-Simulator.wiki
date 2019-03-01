@@ -44,5 +44,5 @@ For more info see:
 
 Related pages:
 
-* Background
-* Purpose
+* [Background](Background)
+* [Purpose](Purpose)
