@@ -39,3 +39,10 @@ For more info see:
 
 * [Benefits of simulation training in medical education](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4957634/)
 
+
+***
+
+Related pages:
+
+* Background
+* Purpose
