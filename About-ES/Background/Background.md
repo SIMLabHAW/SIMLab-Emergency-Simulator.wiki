@@ -14,7 +14,7 @@ For more info see:
 
 * [Simulation in education for health care professionals](https://www.bcmj.org/articles/simulation-education-health-care-professionals)
 
-## Virtual Reality (VR)
+## Virtual Reality 
 
 <p align=" justify"> An often used type of simulation for healthcare application is Virtual Reality (VR). With broad usage, VR can be used in many medical situations, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
 
