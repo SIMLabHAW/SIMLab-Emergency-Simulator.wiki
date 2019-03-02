@@ -11,7 +11,7 @@
 
 * [Dimension 1](#Dimension-1:-The-purpose-and-aims-of-the-simulation-activity)
 
-* [Dimension 2](#Dimension 2: The unit of participation in the simulation)
+* [Dimension 2](#Dimension-2-The-unit-of-participation-in-the-simulation)
 
 * [Dimension 3](#Dimension-3:-The-experience-level-of-simulation-participants)
 
