@@ -8,7 +8,7 @@
 
 ## Dimension 2: The unit of participation in the simulation
 
-<p align=" justify"> This simulation application is targeted at individuals as oppose to whole organizations. That is, the participants in the simulation are professors, students or professionals of the targeted health care domain,  that intend to apply the tools provided by the simulation for teaching or practicing purposes. Therefore, the focus of the ES is primarily healthcare and clinical personnel (e.g. rescue engineers or medical students). </p>
+<p align=" justify"> This simulation application is targeted at individuals as oppose to whole organizations. That is, the participants in the simulation are professors, students or professionals of the targeted health care domain,  that intend to apply the tools provided by the simulation for teaching or practicing purposes. Therefore, the focus of the ES is primarily healthcare and clinical personnel (e.g. rescue engineers or medical students) instead of organizations as a whole (e.g. including managers or executives). </p>
 
 ## Dimension 3: The experience level of simulation participants
 
