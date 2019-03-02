@@ -16,7 +16,7 @@
 
 ## Dimension 4: The health care domain in which the simulation is applied
 
-Insert your text here.
+<p align=" justify"> The ES project was developed together with students and life science professors and tailored to serve as a training and learning tool for the Rescue Engineering course. That is not, however, the only health care domain that can benefit from the simulations. Emergency medicine or nursing can also take great benefits of utilizing the ES as training tool.   </p>
 
 ## Dimension 5: The health care disciplines of personnel participating in the simulation
 
