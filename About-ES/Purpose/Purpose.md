@@ -6,14 +6,9 @@
 
 <p align=" justify"> The development of the Emergency Simulator web-app was done having clear objectives in mind. One objective is to enhance training and education in healthcare, by making use of the many features available in the app. Secondly, a important goal of the project was to create an application that would be more accessible. That is, a product with lower price than similar products in the market yet with high quality for fulfilling its role in training and learning.</p>      
 
-
-For more info see:
-
-* [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
-
 ## Dimension 2: The unit of participation in the simulation
 
-Insert your text here.
+<p align=" justify"> This simulation application is targeted at individuals as oppose to whole organizations. That is, the participants in the simulation are professors, students or professionals of the targeted health care domain,  that intend to apply the tools provided by the simulation for teaching or practicing purposes. Therefore, the focus of the ES is primarily healthcare and clinical personnel (e.g. rescue engineers or medical students). </p>
 
 ## Dimension 3: The experience level of simulation participants
 
@@ -51,6 +46,10 @@ Insert your text here.
 
 Insert your text here.
 
+
+For more info see:
+
+* [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
 ***
 
