@@ -1,10 +1,11 @@
-Considering that healthcare simulation applications are vast and have different purposes, it is a good practice to categorize a simulation within 11 different dimensions. The dimensions are used to better explain the aspects of the project and clearly define its purpose and usage.
+<p align=" justify"> Considering that healthcare simulation applications are vast and have different purposes, it is a good practice to categorize a simulation within 11 different dimensions. The dimensions are used to better explain the aspects tackled by the project and clearly define the application purpose and usage. </p>
 
 ***
 
 ## Dimension 1: The purpose and aims of the simulation activity
 
-Mention one purpose is to make a more accessible product, with lower price but high quality,  intended for learning 
+<p align=" justify"> The development of the Emergency Simulator web-app was done having clear objectives in mind. One objective is to enhance training and education in healthcare, by making use of the many features available in the app. Secondly, a important goal of the project was to create an application that would be more accessible. That is, a product with lower price than similar products in the market yet with high quality for fulfilling its role in training and learning.</p>      
+
 
 For more info see:
 
