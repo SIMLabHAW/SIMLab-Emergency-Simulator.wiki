@@ -19,7 +19,7 @@
 
 * [Dimension 5](#Dimension-5-The-health-care-disciplines-of-personnel-participating-in-the-simulation)
 
-* [Dimension 6](#Dimension-6-The-type-of-knowledge,-skill,-attitudes,-or-behavior-addressed-in-simulation)
+* [Dimension 6](#Dimension-6-The-type-of-knowledge-skill-attitudes-or-behavior-addressed-in-simulation)
 
 * [Dimension 7](#Dimension-7-The-age-of-the-patient-being-simulated)
 
