@@ -24,7 +24,7 @@
 
 ## Dimension 6: The type of knowledge, skill, attitudes, or behavior addressed in simulation
 
-Insert your text here.
+<p align=" justify"> The simulation environment present in the ES addresses both common and unusual clinical situations in the life of a clinician or engineer. Therefore, the physiological simulations are meant for the trainee or trainees to practice their reaction and understanding of the situation, especially in life-rescuing situations - serving as a lifelong learning support for their careers. </p>
 
 ## Dimension 7: The age of the patient being simulated
 
