@@ -20,7 +20,7 @@
 
 ## Dimension 5: The health care disciplines of personnel participating in the simulation
 
-Insert your text here.
+Depending on the application of the simulation, the participating personnel can include physicians, nurses, engineers, patients or volunteers. The application is, therefore, not limited to a specific group of clinical personnel, especially when training as a team or work unit.
 
 ## Dimension 6: The type of knowledge, skill, attitudes, or behavior addressed in simulation
 
