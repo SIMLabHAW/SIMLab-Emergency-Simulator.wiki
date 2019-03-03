@@ -40,11 +40,11 @@
 
 ## Dimension 10: The extent of direct participation in simulation
 
-Insert your text here.
+<p align=" justify"> The ES was envisioned as an interactive tool, i.e. both trainee and trainers are in direct contact with the UI but not necessarily with each other. Therefore, it can be considered as a direct 'on-site' hands on participation. </p>
 
 ## Dimension 11: The feedback method accompanying simulation
 
-Insert your text here.
+<p align=" justify"> The feedback from the ES is highly dependent in the trainer's action, as he/she is the 'moderator' of the simulation as well as the course of action and interpretation of the vital signs in the UI side of the trainee. </p>
 
 
 For more info see:
