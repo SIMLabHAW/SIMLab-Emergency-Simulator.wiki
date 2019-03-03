@@ -47,11 +47,12 @@
 <p align=" justify"> The feedback from the ES is highly dependent in the trainer's action, as he/she is the 'moderator' of the simulation as well as the course of action and interpretation of the vital signs in the UI side of the trainee. </p>
 
 
+***
+
 For more info see:
 
 * [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
-***
 
 Related links:
 
