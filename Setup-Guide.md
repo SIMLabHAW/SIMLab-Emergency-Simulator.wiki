@@ -1,7 +1,5 @@
 ## Installation
 
-## Usage
-
 ## Simulations
 
 ## FAQ
