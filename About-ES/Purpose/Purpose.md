@@ -28,7 +28,7 @@
 
 ## Dimension 7: The age of the patient being simulated
 
-Insert your text here.
+<p align=" justify"> The ES simulates several vital signs of the human body and offers flexibility to adjust simulation parameters as required. Therefore, depending on the selected vital sign levels, different aged patients can be simulated.</p>
 
 ## Dimension 8: The technology applicable or required for simulations
 
