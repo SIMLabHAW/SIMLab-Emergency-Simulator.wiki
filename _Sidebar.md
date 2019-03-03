@@ -22,7 +22,6 @@
 ### Setup guide
 
 * [Installation](installation)
-* [Usage](usage)
 * [Simulations](simulations)
 * [FAQ](faq)
 
