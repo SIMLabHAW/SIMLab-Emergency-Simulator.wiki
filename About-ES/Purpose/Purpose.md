@@ -36,7 +36,7 @@
 
 ## Dimension 9: The site of simulation participation
 
-Insert your text here.
+<p align=" justify"> As the ES is a web-based application, the site of simulation is the web. For the simulation to work,  a device functioning as server and a local area connection between devices is required. Access to the internet is not required. </p>
 
 ## Dimension 10: The extent of direct participation in simulation
 
