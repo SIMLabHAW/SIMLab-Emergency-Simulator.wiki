@@ -32,7 +32,7 @@
 
 ## Dimension 8: The technology applicable or required for simulations
 
-Insert your text here.
+<p align=" justify"> The ES can be understood as a 'screen based simulator', which means, the entire simulation takes place in the computer screen. Therefore, for getting all benefits of the simulation, two computer screens are required, one for the trainer and another for the trainee. The entire simulation can be done using a single screen, however, it will decrease simulation dynamics and trainee-trainer interaction. </p>
 
 ## Dimension 9: The site of simulation participation
 
