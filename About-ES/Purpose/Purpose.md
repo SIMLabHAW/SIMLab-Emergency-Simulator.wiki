@@ -53,6 +53,8 @@ For more info see:
 
 * [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/13/suppl_1/i2)
 
+***
+
 
 Related links:
 
