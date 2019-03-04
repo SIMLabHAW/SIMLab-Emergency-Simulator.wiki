@@ -12,19 +12,21 @@ Electrodes are applied to a muscle cell by attaching them to a patient's limbs a
 An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. This cycle repeats itself with every heartbeat. 
 
 ### P wave
-The P wave is the first impulse of an ECG. When the atria are full of blood, the SA node fires. The generated electrical signals spread throughout the atria and cause them to depolarise. Therefore, the P wave represents the atrial systole contraction pulse. 
+The P wave is the first impulse of an ECG. When the atria are full of blood, the sinoatrial node fires. The generated electrical signals spread throughout the atria and cause them to depolarise. Therefore, the P wave represents the atrial systole contraction pulse. 
 
 [image_P wave]
 
-### P-Q interval
-The atrial contraction starts approximately 100ms after the P wave begins and is typically . The PQ interval displays the time the signals travel from the SA nodes to the AV node. 
+### PR segment
+The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time the signals travel from the sinoatrial nodes to the atrioventricular node. 
 
 [image_P-Q interval]
 
 ### QRS complex
-The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles. 
+The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles and is the peak of the ventricular contraction. 
 
-### S-T segment
+[image_QRS complex]
+
+### ST segment
 S wave represents the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
 
 ### T wave
