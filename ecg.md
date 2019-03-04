@@ -6,3 +6,12 @@ Electrocardiography (ECG) describes a process which records the electrical activ
 
 Electrodes are applied to a muscle cell by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). 
 
+## What happens in the different segments?
+
+### P wave
+### P-Q segment
+### R wave
+### S-T segment
+### T wave
+
+For more detailed information on the cardiac conduction system and to further understand the ECG, just follow this  
