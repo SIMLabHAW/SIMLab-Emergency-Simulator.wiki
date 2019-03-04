@@ -14,4 +14,4 @@ Electrodes are applied to a muscle cell by attaching them to a patient's limbs a
 ### S-T segment
 ### T wave
 
-For more detailed information on the cardiac conduction system and to further understand the ECG, just follow this  
+For more detailed information on the cardiac conduction system and to further understand the ECG by watching a ecg related animation, just follow this [link](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
