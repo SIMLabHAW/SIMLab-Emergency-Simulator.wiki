@@ -14,12 +14,15 @@ An ECG is a composite recording of all the action potentials produced by the nod
 ### P wave
 The P wave is the first impulse of an ECG. When the atria are full of blood, the SA node fires. The generated electrical signals spread throughout the atria and cause them to depolarise. Therefore, the P wave represents the atrial systole contraction pulse. 
 
+[image_P wave]
+
 ### P-Q interval
 The atrial contraction starts approximately 100ms after the P wave begins and is typically . The PQ interval displays the time the signals travel from the SA nodes to the AV node. 
-The QRS complex marks the firing of the AV node and represents ventricular depolarisation. Q wave corresponds to depolarisation of the intraventricular septum.
 
-### R wave
-R wave is produced by depolarisation of the main mass of the ventricles. 
+[image_P-Q interval]
+
+### QRS complex
+The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles. 
 
 ### S-T segment
 S wave represents the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
