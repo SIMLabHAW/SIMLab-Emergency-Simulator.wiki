@@ -7,11 +7,21 @@ Electrocardiography (ECG) describes a process which records the electrical activ
 Electrodes are applied to a muscle cell by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). 
 
 ## What happens in the different segments?
+An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. The entire cycle repeats itself with every heartbeat. 
 
 ### P wave
-### P-Q segment
+When the atria are full of blood, the SA node fires. Electrical signals spread throughout the atria and cause them to depolarise which is represented by the P wave. 
+
+### P-Q interval
+The atrial contraction or atrial systole starts approximately 100ms after the P wave begins. The PQ segment  displays the time the signals travel from the SA nodes to the AV node. The QRS complex marks the firing of the AV node and represents ventricular depolarisation. Q wave corresponds to depolarisation of the intraventricular septum.
+
 ### R wave
+R wave is produced by depolarisation of the main mass of the ventricles. 
+
 ### S-T segment
+S wave represents the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
+
 ### T wave
+The T wave represents ventricular repolarisation immediately before ventricular relaxation or ventricular diastole. 
 
 For more detailed information on the cardiac conduction system and to further understand the ECG by watching a ecg related animation, just follow this [link](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
