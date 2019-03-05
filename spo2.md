@@ -3,7 +3,7 @@
 
 SPO<sub>2</sub> states the peripheral or pulseoxymetric oxygen saturation (S = saturation, p = peripheral, O<sub>2</sub> = oxygen). The oxygen saturation indicates how much of an individual's haemoglobin is bound to oxygen. It is determined by the following formula:
 
-SPO<sub>2</sub> [%]= \frac{HbO<sub>2</sub>}{HbO<sub>2</sub> + Hb} 
+SPO<sub>2</sub> [%]= \frac{HbO<sub>2</sub>}{HbO<sub>2</sub> + Hb} or [image_formula]
 
 When monitoring a patient, this value helps to investigate whether the patient breathes effectively and how well its blood is transported through the body. Normal blood oxygen levels of a healthy individual are between 95 - 100%.
 
