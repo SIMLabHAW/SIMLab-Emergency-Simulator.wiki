@@ -13,11 +13,11 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 
 <p align=" justify">Electrodes are applied to muscle cells by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). </p>
 
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/a.png" float="left" width="250" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/b.png" float="center" width="250" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/c.png" float="right" width="250" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" width="250" margin-right="1%" >
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="right" width="250" margin-right="1%" ><br><br>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/a.png" float="left" width="300" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/b.png" float="center" width="300" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/c.png" float="right" width="300" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" width="300" margin-right="1%" >
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="right" width="300" margin-right="1%" ><br><br>
 
 For more detailed information, continue reading in ["Basiswissen Physiologie"](https://www.springer.com/de/book/9783540714026).
 
