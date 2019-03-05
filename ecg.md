@@ -17,7 +17,7 @@ The P wave is the first impulse of an ECG. When the atria are full of blood, the
 [image_P wave]
 
 ### PR segment
-The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time the signals travel from the sinoatrial nodes to the atrioventricular node. 
+The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time the signals travel from the sinoatrial nodes to the atrioventricular (AV) node. 
 
 [image_P-Q interval]
 
@@ -32,4 +32,7 @@ S wave represents the last phase of ventricular depolarisation at the base of th
 ### T wave
 The T wave represents ventricular repolarisation immediately before ventricular relaxation or ventricular diastole. 
 
-For more detailed information on the cardiac conduction system and to further understand the ECG by watching a ecg related animation, just follow this [link](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
+For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below:
+* [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
+* [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
+* [animation of cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
