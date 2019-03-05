@@ -16,7 +16,7 @@ The P wave is the first impulse of an ECG. When the atria are full of blood, the
 
 [image_P wave]
 
-### PR segment
+### PQ segment
 The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time the signals travel from the sinoatrial nodes to the atrioventricular (AV) node. 
 
 [image_P-Q interval]
