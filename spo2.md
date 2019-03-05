@@ -1,3 +1,7 @@
+On this page, the peripheral/pulseoxymetric oxygen saturation is explained. Thereby, the method of record is described together with its importance for ECG monitoring.
+
+***
+
 # What is SpO<sub>2</sub>?
 [gif_SPO2_recording]
 
@@ -10,3 +14,6 @@ When monitoring a patient, this value helps to investigate whether the patient b
 ## How is SPO<sub>2</sub> recorded?
 
 Most commonly, SPO<sub>2</sub> is recorded by pulse oximetry. This is a non-invasive procedure which 
+
+***
+Related pages: 
