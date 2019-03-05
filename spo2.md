@@ -9,4 +9,4 @@ When monitoring a patient, this value helps to investigate whether the patient b
 
 ## How is SPO<sub>2</sub> recorded?
 
-pulse oximetry (non-invasive, )
+Most commonly, SPO<sub>2</sub> is recorded by pulse oximetry. This is a non-invasive procedure which 
