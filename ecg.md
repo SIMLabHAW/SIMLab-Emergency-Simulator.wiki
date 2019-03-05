@@ -35,4 +35,4 @@ The T wave represents ventricular repolarisation immediately before ventricular 
 For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below:
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
 * [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
-* [animation of cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
+* [animation of the cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
