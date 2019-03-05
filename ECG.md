@@ -15,7 +15,7 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 
 [images_electrocardiography_Lang_Basiswissen Physiologie]
 
-For more detailed information, continue reading in ["Basiswissen Physiologie"](https://www.springer.com/de/book/9783540714026)
+For more detailed information, continue reading in ["Basiswissen Physiologie"](https://www.springer.com/de/book/9783540714026).
 
 ## What happens in the different segments?
 <p align=" justify">An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. This cycle repeats itself with every heartbeat. </p>
