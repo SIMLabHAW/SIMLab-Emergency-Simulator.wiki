@@ -1,3 +1,8 @@
+Add text here briefly explaining what this page is all about. e.g. In this page the ECG feature is explained bla bla bla
+
+
+***
+
 # What is electrocardiography?
 [ecg_gif_application]
 
