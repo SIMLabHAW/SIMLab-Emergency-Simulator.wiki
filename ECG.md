@@ -52,4 +52,4 @@ For more detailed information on the anatomy of the heart, the cardiac conductio
 
 Related pages:
 
-* [SPO2](link of Spo2)
+* [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
