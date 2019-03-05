@@ -34,7 +34,7 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 <div>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_1.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." float= "left" width= "300" margin-bottom= "1">
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_2.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." float= "right" width= "300" margin-bottom= "1">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_3.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." float = "center" width="300" alt="construction"></h2>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_3.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." align = "middle" width="300" alt="construction"></h2>
 
 
 ### ST segment
