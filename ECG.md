@@ -52,3 +52,9 @@ For more detailed information on the anatomy of the heart, the cardiac conductio
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
 * [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
 * [animation of the cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
+
+***
+
+Related pages:
+
+* [SPO2](link of Spo2)
