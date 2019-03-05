@@ -6,7 +6,7 @@ The ECG is commonly used to identify cardiac irregularities of any kind.
 
 ## How is an ecg recorded?
 
-Electrodes are applied to a muscle cell by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). 
+Electrodes are applied to muscle cells by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). 
 
 [images_electrocardiography_Lang_Basiswissen Physiologie]
 
