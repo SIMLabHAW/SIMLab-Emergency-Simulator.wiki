@@ -26,13 +26,17 @@ The atrial contraction starts approximately 100ms after the P wave begins. It is
 ### QRS complex
 The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles and is the peak of the ventricular contraction. 
 
-[image_QRS complex]
+[image_QRS complex_1][image_QRS complex_2][image_QRS complex_3]
 
 ### ST segment
 S wave represents the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
 
+[image_ST segment]
+
 ### T wave
 The T wave represents ventricular repolarisation immediately before ventricular relaxation or ventricular diastole. 
+
+[image_T wave]
 
 For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below:
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
