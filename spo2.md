@@ -1,4 +1,4 @@
-# What is SPO<sub>2</sub>?
+# What is SpO<sub>2</sub>?
 [gif_SPO2_recording]
 
 SPO<sub>2</sub> states the peripheral or pulseoxymetric oxygen saturation (S = saturation, p = peripheral, O<sub>2</sub> = oxygen). The oxygen saturation indicates how much of an individual's haemoglobin is bound to oxygen. It is determined by the following formula:
