@@ -23,7 +23,7 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 ### P wave
 <p align=" justify">The P wave is the first impulse of an ECG. When the atria are full of blood, the sinoatrial node fires. The generated electrical signals spread throughout the atria and cause them to depolarise. Therefore, the P wave represents the atrial systole contraction pulse. </p>
 
-<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/P-wave.jpg" title="P wave" width="300" alt="construction"></h2>
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/P-wave.png" title="P wave" width="300" alt="construction"></h2>
 
 
 [image_P wave]
