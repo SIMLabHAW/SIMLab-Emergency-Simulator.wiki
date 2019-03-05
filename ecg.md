@@ -8,7 +8,7 @@ The ECG is commonly used to identify cardiac irregularities of any kind.
 
 Electrodes are applied to a muscle cell by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). 
 
-[image_electrocardiography_HuBi1]
+[images_electrocardiography_Lang_Basiswissen Physiologie]
 
 ## What happens in the different segments?
 An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. This cycle repeats itself with every heartbeat. 
