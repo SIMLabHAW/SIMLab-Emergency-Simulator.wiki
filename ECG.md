@@ -31,16 +31,9 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 ### QRS complex
 <p align=" justify">The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles and is the peak of the ventricular contraction. </p>
 
-<table border="0">
-  <tr><td><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_1.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width= "250"></td><td><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_2.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width= "250"></td><td><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_3.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width= "250"></td></tr>
-
-
-
-<div>
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_1.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." float= "left" width= "300" margin-bottom= "1">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_2.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." float= "right" width= "300" margin-bottom= "1">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_3.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="300" alt="construction" align="middle"></h2>
-
+<p align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_1.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="300" alt="construction"></p><br>
+<p align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_2.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="300" alt="construction"></p><br>
+<p align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_3.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="300" alt="construction"></p>
 
 ### ST segment
 <p align=" justify">The S wave constitutes the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time, but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. </p>
