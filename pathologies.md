@@ -1,4 +1,4 @@
-On this page the simulated pathologies are introduced individually by explaining the fundamental reasons for the pathologies. The related changes in the ECG are described accordingly.
+On this page the simulated pathologies are introduced individually by briefly explaining the fundamental reasons for the pathologies. The related changes in the ECG are described accordingly. For further information, references are linked.
 
 ***
 
