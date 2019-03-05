@@ -19,7 +19,7 @@ The P wave is the first impulse of an ECG. When the atria are full of blood, the
 [image_P wave]
 
 ### PQ segment
-The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time the signals travel from the sinoatrial nodes to the atrioventricular (AV) node. 
+The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time in which the signals travel from the sinoatrial nodes to the atrioventricular (AV) node. 
 
 [image_P-Q interval]
 
@@ -29,7 +29,7 @@ The QRS complex marks the firing of the AV node and represents ventricular depol
 [image_QRS complex_1][image_QRS complex_2][image_QRS complex_3]
 
 ### ST segment
-S wave represents the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
+The S wave constitutes the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time, but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. 
 
 [image_ST segment]
 
