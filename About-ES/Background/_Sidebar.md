@@ -37,6 +37,13 @@
 
 ### Features
 
+#### [**Features**](Features) » [**ECG**](ecg) » [**Background**](Background)
+### Content:
+
+* [Simulations in healthcare](#Simulations-in-healthcare)
+* [Virtual Reality](#Virtual-Reality)
+* [Web-based simulations](#Web-based-simulations)
+
 * [ECG](ecg)
 * [SpO2](spo2)
 * [EtCO2](etco2)
