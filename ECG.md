@@ -58,3 +58,4 @@ For more detailed information on the anatomy of the heart, the cardiac conductio
 Related pages:
 
 * [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
+* [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/etco2)
