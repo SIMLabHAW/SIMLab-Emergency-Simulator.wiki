@@ -36,6 +36,8 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 ### QRS complex
 <p align=" justify">The QRS complex marks the firing of the AV node and represents ventricular depolarisation. The Q wave corresponds to the depolarisation of the intraventricular septum. The R wave is produced by depolarisation of the main mass of the ventricles and is the peak of the ventricular contraction. </p>
 
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/QRS_1.png" title="P wave" width="300" alt="construction"></h2>
+
 [image_QRS complex_1][image_QRS complex_2][image_QRS complex_3]
 
 ### ST segment
