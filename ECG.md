@@ -26,10 +26,11 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 <h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/P wave.png" title="P wave" width="300" alt="construction"></h2>
 
 
-[image_P wave]
-
 ### PQ segment
 <p align=" justify">The atrial contraction starts approximately 100ms after the P wave begins. It is typically represented by an isometric line which connects the P wave to the downward deflecting Q wave. The PQ interval displays the time in which the signals travel from the sinoatrial nodes to the atrioventricular (AV) node. </p>
+
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/PQ segment.png" title="PQ segment" width="300" alt="construction"></h2>
+
 
 [image_P-Q interval]
 
@@ -43,12 +44,14 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 ### ST segment
 <p align=" justify">The S wave constitutes the last phase of ventricular depolarisation at the base of the heart. Atrial repolarisation also occurs during this time, but the signal is obscured by the large QRS complex. The ST segment reflects the plateau in the myocardial action potential. This is when the ventricles contract and pump blood. </p>
 
-[image_ST segment]
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ST.png" title="ST segment" width="300" alt="construction"></h2>
+
 
 ### T wave
 <p align=" justify">The T wave represents ventricular repolarisation immediately before ventricular relaxation or ventricular diastole. </p>
 
-[image_T wave]
+<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/T wave.png" title="T wave" width="300" alt="construction"></h2>
+
 
 For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below: 
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
