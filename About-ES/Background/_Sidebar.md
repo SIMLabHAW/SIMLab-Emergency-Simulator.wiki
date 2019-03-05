@@ -38,7 +38,7 @@
 ### Features
 
 * [ECG](ecg)
-* [SpO2](spo2)
-* [EtCO2](etco2)
+* [SpO<sub>2</sub>](spo2)
+* [EtCO<sub>2</sub>](etco2)
 * [Pathologies](pathologies)
 * [CPR](cpr)
