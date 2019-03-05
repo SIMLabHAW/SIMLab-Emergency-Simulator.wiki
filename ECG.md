@@ -48,7 +48,7 @@ For more info see:
 
 [image_T wave]
 
-<p align=" justify">For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below:</p>
+<p align=" justify">For more detailed information on the anatomy of the heart, the cardiac conduction system, and to watch the ECG come alive by animation - just follow the links below: </p>
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
 * [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
 * [animation of the cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8) . 
