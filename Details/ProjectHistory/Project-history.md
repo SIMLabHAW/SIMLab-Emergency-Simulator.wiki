@@ -1,4 +1,4 @@
-<p align=" justify"> How did the idea of this project come about ? When did the project start ? What changed along the way ? All of these answers and more you'll find in this page.</p>
+<p align=" justify"> How did the idea of this project come about? When did the project start? What changed along the way? All of these answers and more you'll find in this page.</p>
 
 ***
 
