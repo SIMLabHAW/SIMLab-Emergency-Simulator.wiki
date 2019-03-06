@@ -10,7 +10,7 @@ On this page the simulated pathologies are introduced individually by briefly ex
 
 ## Ventricular Tachycardia
 
-## Artrial Fibrillation
+## Atrial Fibrillation
 
 ## AV Block 3
 
