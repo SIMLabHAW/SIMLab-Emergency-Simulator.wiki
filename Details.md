@@ -1,16 +1,16 @@
-<p align=" justify"> Here you can find links to pages that give details about the version of the software, updates and how to contribute. </p>
+<p align=" justify"> Considering the ES project history, this page offers interesting links that explain the improvements from previous and current software version, as well as software updates and how one can contribute to the ES project. </p>
 
 ***
 
 ## Current Version
 
-Click [here](Current-Version) to understand the background behind the development of the project. 
+[Here](Current-Version) you find information about the ES software versions and details about previous ones.
 
 ## What's new
 
-Click [here](Whats-new) to understand the background behind the development of the project. 
+[Here](Whats-new) you can see what are the latest improvements and modifications in the ES software.
 
 ## Contribute
 
-Click [here](Contribute) to understand the background behind the development of the project. 
+[Here](Contribute) you learn how to contribute to the ES project.
 
