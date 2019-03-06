@@ -4,13 +4,13 @@
 
 ## Current Version
 
-Click [here](Background) to understand the background behind the development of the project. 
+Click [here](Current-Version) to understand the background behind the development of the project. 
 
 ## What's new
 
-Click [here](Background) to understand the background behind the development of the project. 
+Click [here](Whats-new) to understand the background behind the development of the project. 
 
 ## Contribute
 
-Click [here](Background) to understand the background behind the development of the project. 
+Click [here](Contribute) to understand the background behind the development of the project. 
 
