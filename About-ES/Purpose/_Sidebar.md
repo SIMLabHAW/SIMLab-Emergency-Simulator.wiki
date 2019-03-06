@@ -6,9 +6,7 @@
 ## Emergency Simulator
 
 #### [**Home**](Home) » [**About ES**](About-ES) » [**Purpose**](Purpose)
-
 ***
-
 ### Content:
 
 * [Dimension 1](#Dimension-1-The-purpose-and-aims-of-the-simulation-activity)
