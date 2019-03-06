@@ -8,7 +8,7 @@ On this page capnometry  (diagram of EtCO<sub>2</sub>) is explained. Thereby, th
 EtCO<sub>2</sub> specifies the level of carbon dioxide released at the end of expiration (Et = end-tidal, CO<sub>2</sub> = carbon dioxide). When monitoring a patient, this value helps to evaluate the state of the aerobic metabolism, the quality of spontaneous breathing, and for the purpose of ES most importantly: efficacy of a reanimation.
 
 ## Capnometry
-Capnometry is a measuring and monitoring method which determines the carbon dioxide concentration or partial pressure in the respiratory gases of a patient. In addition, it indirectly gives information about the carbon dioxide partial pressure in the arterial blood as well. 
+Capnometry is a measuring and monitoring method which determines the carbon dioxide concentration or partial pressure in the respiratory gases of a patient. Hence, the waveform of a capnogram provides information about various respiratory and cardiac parameters as for example the partial pressure in the arterial blood.
 
 For more information on end tidal capnography, just follow these links:
 * [end tidal capnography explained simple and easy](https://www.youtube.com/watch?v=XvKmdNJpI4k)
