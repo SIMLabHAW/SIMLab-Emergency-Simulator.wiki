@@ -3,7 +3,7 @@ On this page capnometry  (diagram of EtCO<sub>2</sub>) is explained. Thereby, th
 ***
 
 # EtCO<sub>2</sub>
-[gif_EtCO2_recording]
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2title_loop.gif"/>
 
 <p align=" justify">EtCO<sub>2</sub> specifies the level of carbon dioxide released at the end of expiration (Et = end-tidal, CO<sub>2</sub> = carbon dioxide). When monitoring a patient, this value helps to evaluate the state of the aerobic metabolism, the quality of spontaneous breathing, and for the purpose of ES most importantly: efficacy of a reanimation.</p>
 
