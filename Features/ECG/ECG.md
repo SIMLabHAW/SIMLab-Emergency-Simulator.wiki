@@ -39,3 +39,4 @@ Related pages:
 
 * [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
 * [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/etco2)
+* [segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECGsegments)
