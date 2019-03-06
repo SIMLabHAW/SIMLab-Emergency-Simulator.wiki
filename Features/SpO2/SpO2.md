@@ -17,6 +17,8 @@ More information on the different uses, possible sources of error, and how to im
 * [pulse oximetry explanatory website](https://patient.info/doctor/pulse-oximetry)
 * [pulse oximetry descriptive video](https://www.youtube.com/watch?v=2v3rae-73jc)
 
+***
+
 ## Implementation of the Simulation of SPO<sub>2</sub> 
 
 ***
