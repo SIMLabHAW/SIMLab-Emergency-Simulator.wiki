@@ -10,7 +10,7 @@
 ### Content:
 
 * [Electrogardiography](#Electrocardiography)
-* [Recording of an Electrocardiogram (ECG)](#Recording-of-an-Electrocardiogram-(ECG))
+* [Recording an Electrocardiogram (ECG)](#Recording-of-an-Electrocardiogram-(ECG))
 * [Segments of an ECG](#Segments-of-an-ECG)
 
 ***
