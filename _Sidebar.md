@@ -22,7 +22,7 @@
 ### Setup guide
 
 * [Installation](Installation)
-* [Simulations](Simulations)
+* [Usage](Usage)
 * [FAQ](FAQ)
 
 ### Technical
