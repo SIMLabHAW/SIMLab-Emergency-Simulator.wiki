@@ -12,6 +12,7 @@ Capnometry is a measuring and monitoring method which determines the carbon diox
 
 For more information on end tidal capnography, just follow these links:
 * [end tidal capnography explained simple and easy](https://www.youtube.com/watch?v=XvKmdNJpI4k)
+* [capnography for paramedics](http://emscapnography.blogspot.com)
 
 ***
 
