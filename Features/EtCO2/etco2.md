@@ -17,6 +17,8 @@ For more information on end tidal capnography, just follow these links:
 ***
 
 ## Implementation of the Simulation of EtCO<sub>2</sub> 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2trainer.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2trainee.gif"/>
 
 ***
 Related pages:
