@@ -33,8 +33,8 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 
 ## Implementation of the Simulation of ECG 
 
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainer_loop.gif"/>
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee_loop.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainer.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
 
 ***
 
