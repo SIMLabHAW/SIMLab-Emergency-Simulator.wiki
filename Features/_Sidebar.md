@@ -5,13 +5,13 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**ECG**](ECG) 
+#### [**Home**](Home) » [**About ES**](About-ES) 
 
 ### Content:
 
-* [Electrogardiography](#Electrocardiography)
-* [Recording of an Electrocardiogram (ECG)](#Recording-of-an-Electrocardiogram-(ECG))
-* [Segments of an ECG](#Segments-of-an-ECG)
+* [Background](Background)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
 
 ***
 
