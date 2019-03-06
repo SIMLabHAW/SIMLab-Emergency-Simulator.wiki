@@ -16,7 +16,7 @@
 ### Details 
 
 * [Current version](Current-Version)
-* [What's new](Whats-New)
+* [What's new](Whats-new)
 * [Contribute](Contribute)
 
 ### Setup guide
