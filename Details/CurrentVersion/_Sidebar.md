@@ -5,13 +5,14 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Project details**](Details) 
+#### [**Home**](Home) » [**Details**](Project-details) » [**Current Version**](Current-Version)
 
 ### Content:
 
-* [Current Version](Current-Version)
-* [What's new](Whats-new)
-* [Contribute](Contribute)
+* [Item 1](#Item-1)
+* [Item 2](#Item-2)
+
+  
 
 ***
 

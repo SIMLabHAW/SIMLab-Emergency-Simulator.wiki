@@ -13,7 +13,7 @@
 * [Motivation](Motivation)
 * [Purpose](Purpose)
 
-### Project details 
+### Details 
 
 * [Current version](Current-Version)
 * [What's new](Whats-New)
