@@ -7,6 +7,8 @@
 
 #### [**Home**](Home) » [**About ES**](About-ES) » [**Purpose**](Purpose)
 
+***
+
 ### Content:
 
 * [Dimension 1](#Dimension-1-The-purpose-and-aims-of-the-simulation-activity)
@@ -33,32 +35,3 @@
 * [Dimension 11](#Dimension-11-The-feedback-method-accompanying-simulation)
 
   
-
-***
-
-### Details 
-
-* [Project history](Project-history)
-* [What's new](Whats-new)
-* [Contribute](Contribute)
-
-### Setup guide
-
-* [Installation](installation)
-* [Usage](usage)
-* [Simulations](simulations)
-* [FAQ](faq)
-
-### Technical
-
-* [Code documentation][code]
-
-[code]: https://githelge.github.io/es_doc/
-
-### Features
-
-* [ECG](ecg)
-* [SpO2](spo2)
-* [EtCO2](etco2)
-* [Pathologies](pathologies)
-* [CPR](cpr)

@@ -7,6 +7,8 @@
 
 #### [**Home**](Home) » [**Details**](Project-details) » [**What's new**](Whats-new)
 
+***
+
 ### Content:
 
 * [Item 1](#Item-1)
@@ -14,31 +16,4 @@
 
   
 
-***
 
-### About ES
-
-* [Background](Background)
-* [Motivation](Motivation)
-* [Purpose](Purpose)
-
-### Setup guide
-
-* [Installation](installation)
-* [Usage](usage)
-* [Simulations](simulations)
-* [FAQ](faq)
-
-### Technical
-
-* [Code documentation][code]
-
-[code]: https://githelge.github.io/es_doc/
-
-### Features
-
-* [ECG](ecg)
-* [SpO2](spo2)
-* [EtCO2](etco2)
-* [Pathologies](pathologies)
-* [defibrillation](defibrillation)
