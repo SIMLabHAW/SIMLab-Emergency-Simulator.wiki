@@ -15,7 +15,7 @@
 
 ### Details 
 
-* [Current version](Current-Version)
+* [Project history](Project-history)
 * [What's new](Whats-new)
 * [Contribute](Contribute)
 

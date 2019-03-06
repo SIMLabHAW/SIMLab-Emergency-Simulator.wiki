@@ -9,7 +9,7 @@
 
 ### Content:
 
-* [Current Version](Current-Version)
+* [Project history](Project-history)
 * [What's new](Whats-new)
 * [Contribute](Contribute)
 

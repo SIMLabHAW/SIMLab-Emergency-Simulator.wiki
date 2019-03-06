@@ -18,8 +18,8 @@
 
 ### Details 
 
-* [Current version](CurrentVersion)
-* [What's new](WhatsNew)
+* [Project history](Project-history)
+* [What's new](Whats-new)
 * [Contribute](Contribute)
 
 ### Setup guide
