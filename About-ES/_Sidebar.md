@@ -40,4 +40,4 @@
 * [SpO2](spo2)
 * [EtCO2](etco2)
 * [Pathologies](pathologies)
-* [CPR](cpr)
+* [defibrillation](defibrillation)
