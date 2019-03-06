@@ -21,6 +21,9 @@ More information on the different uses, possible sources of error, and how to im
 
 ## Implementation of the Simulation of SPO<sub>2</sub> 
 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainer.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainee.gif"/>
+
 ***
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
