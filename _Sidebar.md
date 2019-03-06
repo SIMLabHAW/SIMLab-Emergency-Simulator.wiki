@@ -15,15 +15,15 @@
 
 ### Details 
 
-* [Current version](CurrentVersion)
-* [What's new](WhatsNew)
+* [Current version](Current-Version)
+* [What's new](Whats-New)
 * [Contribute](Contribute)
 
 ### Setup guide
 
-* [Installation](installation)
-* [Simulations](simulations)
-* [FAQ](faq)
+* [Installation](Installation)
+* [Simulations](Simulations)
+* [FAQ](FAQ)
 
 ### Technical
 
