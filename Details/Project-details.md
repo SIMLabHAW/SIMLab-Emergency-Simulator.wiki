@@ -1,10 +1,10 @@
-<p align=" justify"> Considering the ES project history, this page offers interesting links that explain the improvements from previous and current software version, as well as software updates and how one can contribute to the ES project. </p>
+<p align=" justify"> In this page you find interesting links that will help you understand more about the project in terms of its history, the development process of the software, and how to contribute.</p>
 
 ***
 
-## Current Version
+## Project history
 
-[Here](Current-Version) you find information about the ES software versions and details about previous ones.
+[Here](Project-history) you find information about the history of the ES project.
 
 ## What's new
 
