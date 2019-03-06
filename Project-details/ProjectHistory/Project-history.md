@@ -2,9 +2,9 @@
 
 ***
 
-## Item 1
+## Where it all began
 
-<p align=" justify"> Insert your text here. </p>
+<p align=" justify"> Write about how the idea first came about. Mention the research seminar project and all the people that worked with it, how many years, etc.   </p>
 
 For more info see:
 
