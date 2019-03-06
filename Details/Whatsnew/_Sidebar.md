@@ -16,11 +16,11 @@
 
 ***
 
-### Details 
+### About ES
 
-* [Current version](CurrentVersion)
-* [What's new](WhatsNew)
-* [Contribute](Contribute)
+* [Background](Background)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
 
 ### Setup guide
 
