@@ -5,13 +5,13 @@ On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) 
 # SpO<sub>2</sub>
 [gif_SPO2_recording]
 
-SPO<sub>2</sub> states the peripheral or pulseoxymetric oxygen saturation (S = saturation, p = peripheral, O<sub>2</sub> = oxygen). The oxygen saturation indicates how much of an individual's haemoglobin is bound to oxygen. It is described by the ratio of oxygenated haemoglobin compared to the total sum of haemoglobin and is therefore given in [%]. When monitoring a patient, this value helps to investigate whether the patient breathes effectively and how well its blood is transported through the body. Normal blood oxygen levels of a healthy individual are between 95 - 100%.
+<p align=" justify">SPO<sub>2</sub> states the peripheral or pulseoxymetric oxygen saturation (S = saturation, p = peripheral, O<sub>2</sub> = oxygen). The oxygen saturation indicates how much of an individual's haemoglobin is bound to oxygen. It is described by the ratio of oxygenated haemoglobin compared to the total sum of haemoglobin and is therefore given in [%]. When monitoring a patient, this value helps to investigate whether the patient breathes effectively and how well its blood is transported through the body. Normal blood oxygen levels of a healthy individual are between 95 - 100%.</p>
 
 To find out more about normal blood oxygen level and how certain factors influence it, just follow this [link](https://www.healthline.com/health/normal-blood-oxygen-level).
 
 ## Pulse Oximetry 
 
-Most commonly, SPO<sub>2</sub> is recorded by pulse oximetry. This is a non-invasive procedure which measures the pulse and oxygen saturation of the blood. Therefore, a small clip is attached to the patient's finger or ear lobe. Oximeters are based on the principles of spectrophotometry. This means that they take advantage of the ability of deoxygenated and oxygenated blood to absorb red and infrared light respectively. Hence, the resulting absorption waveform correlates to arterial blood saturation.
+<p align=" justify">Most commonly, SPO<sub>2</sub> is recorded by pulse oximetry. This is a non-invasive procedure which measures the pulse and oxygen saturation of the blood. Therefore, a small clip is attached to the patient's finger or ear lobe. Oximeters are based on the principles of spectrophotometry. This means that they take advantage of the ability of deoxygenated and oxygenated blood to absorb red and infrared light respectively. Hence, the resulting absorption waveform correlates to arterial blood saturation.</p>
 
 More information on the different uses, possible sources of error, and how to improve the application is to be found by following these links:
 * [pulse oximetry explanatory website](https://patient.info/doctor/pulse-oximetry)
