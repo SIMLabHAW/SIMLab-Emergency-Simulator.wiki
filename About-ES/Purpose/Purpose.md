@@ -4,7 +4,7 @@
 
 ## Dimension 1: The purpose and aims of the simulation activity
 
-<p align=" justify"> The development of the Emergency Simulator web-app was done having clear objectives in mind. One objective is to enhance training and education in healthcare, by making use of the many features available in the app. Secondly, a important goal of the project was to create an application that would be more accessible. That is, a product with lower price than similar products in the market yet with high quality for fulfilling its role in training and learning.</p>      
+<p align=" justify"> The development of the Emergency Simulator web-app was done having clear objectives in mind. First objective was to use the features available in the app to enhance training and education in healthcare. Secondly, a create an application that would be more accessible, that is, a product with lower price than similar products in the market yet with high quality for fulfilling its role in training and learning. Finally, the ES was developed to be an easy-to-use application, being able to be used in its full potential within minutes of training.</p>      
 
 ## Dimension 2: The unit of participation in the simulation
 
