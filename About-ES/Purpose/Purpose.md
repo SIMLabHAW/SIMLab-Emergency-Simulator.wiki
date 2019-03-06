@@ -12,7 +12,7 @@
 
 ## Dimension 3: The experience level of simulation participants
 
-<p align=" justify"> Considering the intended use of the application, participants using the simulations are usually expected to have high understanding of life sciences related to the human body and its functions. This does not mean, however, that people without prior knowledge in the field cannot have benefits with the application. In the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Documentation">documentation</a> page, one can find more details about all features present in the software. </p>
+<p align=" justify"> Considering the intended use of the application, participants using the simulations are usually expected to have some understanding of life sciences related to the human body and its functions. This does not mean, however, that people without prior knowledge in the field cannot have benefits with the application. In the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Documentation">documentation</a> page, one can find more details about all features present in the software. </p>
 
 ## Dimension 4: The health care domain in which the simulation is applied
 
