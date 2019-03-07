@@ -1,16 +1,20 @@
-<p align=" justify"> How did the idea of this project come about? When did the project start? What changed along the way? All of these answers and more you'll find in this page.</p>
+<p align=" justify"> As <i>Carl Sagan</i> once said, <i>“You have to know the past to understand the present.”</i> Thus, to offer an overview of the ES history, this page dives into the past and discusses the events that lead into the ES creation. </p>
 
 ***
 
-## Where it all began
+## The origin
 
-<p align=" justify"> Write about how the idea first came about. Mention the research seminar project and all the people that worked with it, how many years, etc.   </p>
+<p align=" justify">  The first chapter in the history of the ES came about in 2016, when the students <i>Mescher M</i>, <i>Frick E.</i> and <i>Miera F.</i> developed a web-based ECG simulator for the Scientific Project course at the HAW. The ECG simulator, which used the principle of Fourier Series for its simulation, was originally coded in a MATLAB environment and adapted to JavaScript in order to be used as a web-based application. </p>
+
+<p align=" justify"> Not longer after the ECG simulator had been developed, <i>Miera F.</i> decided to write his master thesis about the same topic. In Miera's thesis, the concepts used to develop the ECG simulator were used to extend the application, turning it into a Vital Sign simulator. The new simulator contained new features, which included respiration rate and wave, temperature, defibrillator and many others. </p>
+
+
 
 For more info see:
 
 * [Item 1](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Background/_edit)
 
-## Item 2
+## 
 
 <p align=" justify"> Insert your text here. </p>
 
