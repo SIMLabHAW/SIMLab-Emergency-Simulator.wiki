@@ -1,4 +1,4 @@
-On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) is explained. Thereby, the method of recording is described together with its importance for ECG monitoring.
+On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) is explained. Thereby, the method of recording is described together with a demonstration of the simulation in the ES.
 
 ***
 
