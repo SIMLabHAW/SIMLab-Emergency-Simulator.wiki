@@ -41,7 +41,7 @@
 </p>
 
 
-<p align=" justify"> The new ES have many <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Whats-new">new features</a> and a re-designed UI, which aims to offer an even better experience when using the application. </p>
+<p align=" justify"> The new ES improves the existing features from the old version and also offers many <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Whats-new">new features</a> as well as a re-designed UI, which aims to offer an even better experience when using the application. </p>
 
 For more info see:
 
