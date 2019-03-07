@@ -1,4 +1,4 @@
-On this page capnometry  (diagram of EtCO<sub>2</sub>) is explained. Thereby, the method of recording is described together with its importance for ECG monitoring. Links for further information are included.
+On this page capnometry  (diagram of EtCO<sub>2</sub>) is explained. Thereby, the method of recording is described together with how the simulation was implemented. Links for further information are included.
 
 ***
 
