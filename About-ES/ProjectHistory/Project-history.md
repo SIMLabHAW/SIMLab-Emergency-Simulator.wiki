@@ -20,7 +20,7 @@
 
 ## Emergency Simulator
 
-<p align=" justify"> Insert your text here. </p>
+<p align=" justify">  During the winter semester of 2017/2018, the students <i> Christine Geßner, Chahinez Chaouchi, Ali Emami, Vijayalakhsmi Ananthkrishnan, Eilon Nseir, Dina Gonçalves, Nouena El Hamed </i> and <i>Marie-Christin Carstensen</i>, came together as group for a project in the course of Simulation and Virtual Reality in Medicine at HAW. The project, entitled <i> Emergency Simulator </i>, had the aim of improving the <i> Vital Sign Simulator </i> developed by Miera F. by creating an resuscitation simulating device that could be purchased by cheap price and used in training centers to serve as an educational tool for students.   </p>
 
 For more info see:
 
