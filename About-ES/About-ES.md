@@ -22,3 +22,7 @@ Click [here](Motivation) to see what motivated this project to come together.
 
 Click [here](Purpose) to take a look at the purpose of this project as a whole.
 
+
+## History
+
+Click [here](Project-history) to dive into the history of the Emergency Simulator. 
