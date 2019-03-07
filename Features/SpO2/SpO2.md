@@ -24,7 +24,7 @@ More information on the different uses, possible sources of error, and how to im
 The Trainer has several options to adjust the SPO<sub>2</sub> waveform. In order to turn on the simulation of SPO<sub>2</sub> on the trainee's screen, the button to its left must be operated as demonstrated below.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainer.gif"/>
 
-Changes to the SPO<sub>2</sub> can be done as demonstrated in the [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg) chapter.
+Changes to the SPO<sub>2</sub> can be done as demonstrated in the [Implementation of the Simulation of ECG](#Implementation-of-the-Simulation-of-SPO2) chapter.
 
 ### Trainee view
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainee.gif"/>
