@@ -32,8 +32,11 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 ***
 
 ## Implementation of the Simulation of ECG 
-
+### Trainer view
+The trainer has several options to adjust the simulated ECG.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECG trainer.gif"/>
+###  Trainee view
+When..
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
 
 ***
