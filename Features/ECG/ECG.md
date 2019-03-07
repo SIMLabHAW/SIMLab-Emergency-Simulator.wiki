@@ -33,10 +33,11 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 
 ## Implementation of the Simulation of ECG 
 ### Trainer view
-The trainer has several options to adjust the simulated ECG.
+The trainer has several options to adjust the ECG which is simulated for the trainee. First of all, the ECG signal can be turned off and on as to be seen in the clip below. The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECG trainer.gif"/>
+
 ###  Trainee view
-When..
+The trainee's view simulates the screen of a 
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
 
 ***
