@@ -14,7 +14,7 @@
 <p align=" justify"> Not longer after the ECG simulator had been originally developed, <i>Miera F.</i> decided to continue to work with the simulator as the topic of his master thesis. In Miera's thesis, the ECG simulator was adapted from a MATLAB environment to a complete web-based application written in JavaScript. With a re-designed user-interface, the <i>Vital Sign simulator</i> was a new application, which included new features like the simulation of the respiration rate and wave, body temperature, defibrillator option and many others.  </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ecg-master-thesis.PNG" title="Vital Sign simulator. Source: Web-based Vital Sign Simulator, Miera.F, HAW, 2016." alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ecg-master-thesis.PNG" title="Vital Sign Simulator. Source: Web-based Vital Sign Simulator, Miera.F, HAW, 2016." alt="centered image" /> 
 </p>
 
 For more info see:
