@@ -24,8 +24,8 @@ For more detailed information, continue reading in ["Basiswissen Physiologie"](h
 
 For more detailed information on the anatomy of the heart, the segments of an ECG, the cardiac conduction system, and to watch an ECG come alive by animation - just follow the links below: 
 
-* [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
 * [segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG-segments)
+* [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
 * [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
 * [animation of the cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8).
 
