@@ -17,11 +17,8 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ecg-master-thesis.PNG" title="Vital Sign Simulator. Source: Web-based Vital Sign Simulator, Miera.F, HAW, 2016." alt="centered image" /> 
 </p>
 
-For more info see:
 
-* [Item 1](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Background/_edit)
-
-## 
+## Further improvements
 
 <p align=" justify"> Insert your text here. </p>
 
