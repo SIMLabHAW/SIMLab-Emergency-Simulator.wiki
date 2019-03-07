@@ -40,17 +40,13 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainee.gif" title="(new) Emergency Simulator Trainer View. Source: Emergency Simulator Project, 2019." alt="centered image" /> 
 </p>
 
-
 <p align=" justify"> The new ES improves the existing features from the old version and also offers many <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Whats-new">new features</a> as well as a re-designed UI, which aims to offer an even better experience when using the application. </p>
-
-For more info see:
-
-* [Item 1](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Background/_edit)
 
 ***
 
 Related pages:
 
 * [What's new](Whats-new)
-
-* [Contribute](Contribute)
+* [Motivation](Motivation)
+* [Purpose](Purpose)
+* [Background](Background)
