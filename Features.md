@@ -16,15 +16,15 @@ Click [here](SpO2) to get an overview of arterial blood oxygen saturation.
 
 ## EtCO2
 
-Click [here](etco2) to get an overview of capnography.
+Click [here](EtCO2) to get an overview of capnography.
 
 
 ## Pathologies
 
-Click [here](pathologies) to take a look closer look at the simulated pathologies.
+Click [here](Pathologies) to take a look closer look at the simulated pathologies.
 
 
-## Defibrillation
+## CPR
 
-Click [here](defibrillation) to take a look at the purpose of this project as a whole.
+Click [here](CPR) to take a look at the purpose of this project as a whole.
 
