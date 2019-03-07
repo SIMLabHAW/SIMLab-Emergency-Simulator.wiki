@@ -37,7 +37,7 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECG trainer.gif"/>
 
 <p align=" justify">The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.</p>
-[ECGconfirmchange_gif]
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGconfirmchange.gif"/>
 
 
 ###  Trainee view
@@ -45,6 +45,7 @@ The trainee's view displays an original screen of an ECG emergency device as pre
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
 
 In order to simulate the scenario as realistic as possible, the heart rate is subject to minor fluctuation instead of an entirely stable value. For the same reason, the trainee's view adapts to changes made by the trainer incrementally rather than immediately. If the heart rate drops below the critical value of 50 bpm or exceeds 120 bpm, the trainee is alerted by a red frame around the heart rate display.
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGalarm.gif"/>
 
 ***
 
