@@ -24,6 +24,11 @@
 
 <p align=" justify">  During the winter semester of 2017/2018, the students <i> Christine Geßner, Chahinez Chaouchi, Ali Emami, Vijayalakhsmi Ananthkrishnan, Eilon Nseir, Dina Gonçalves, Nouena El Hamed </i> and <i>Marie-Christin Carstensen</i>, came together as group for a project in the course of Simulation and Virtual Reality in Medicine at HAW. The project, entitled <i> Emergency Simulator </i>, had the aim of improving the <i> Vital Sign Simulator </i> developed by Miera F. by creating an resuscitation simulating device that could be purchased by cheap price and used in training centers to serve as an educational tool for students.   </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/vsrm-trainer.gif" title="Emergency Simulator Trainer View. Source: Emergency Simulator Project, 2018." alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/vsrm-trainee.gif" title="Emergency Simulator Trainee View. Source: Emergency Simulator Project, 2018." alt="centered image" /> 
+</p>
+
 
 
 <p align=" justify"> The application developed by <i> Christine Geßner </i> and <i> Chahinez Chaouchi </i>, which had new features such as SpO2 and EtCO2 wave simulations,  was the first version of the Emergency Simulator which would later be used as a foundation for the current version presented in this wiki. </p>
