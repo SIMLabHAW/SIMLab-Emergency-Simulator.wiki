@@ -24,13 +24,13 @@ More information on the different uses, possible sources of error, and how to im
 <p align=" justify">The Trainer has several options to adjust the SPO<sub>2</sub> waveform. In order to turn on the simulation of SPO<sub>2</sub> on the trainee's screen, the button to its left must be operated as demonstrated below.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainer.gif"/>
 
-Changes to the SPO<sub>2</sub> can be done by either using the arrows next to the white selection box or by changing the value manually by entering the desired figure with characters. The modified value must then be confirmed by clicking the blue "OK" button on the top right of the screen as demonstrated on the [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG) page, in chapter "Implementation of the Simulation of ECG". After confirming the selection, the simulation on the trainee's view is adapted accordingly.
+<p align=" justify">Changes to the SPO<sub>2</sub> can be done by either using the arrows next to the white selection box or by changing the value manually by entering the desired figure with characters. The modified value must then be confirmed by clicking the blue "OK" button on the top right of the screen as demonstrated on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG">ECG</a> page, in chapter "Implementation of the Simulation of ECG". After confirming the selection, the simulation on the trainee's view is adapted accordingly.</p>
 
 ### Trainee view
 The trainee's view on the SPO<sub>2</sub> simulation is shown below.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainee.gif"/>
 
-If the SPO<sub>2</sub> goes down to 85% or lower, the trainee is alerted by a red frame around the indicated value and an alarm tone as described in further detail on the [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG) page, in chapter "Implementation of the Simulation of ECG". 
+<p align=" justify">If the SPO<sub>2</sub> goes down to 85% or lower, the trainee is alerted by a red frame around the indicated value and an alarm tone as described in further detail on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG">ECG</a> page, in chapter "Implementation of the Simulation of ECG".</p>
 
 ***
 Related pages: 
