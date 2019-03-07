@@ -2,7 +2,7 @@
 
 ***
 
-## The origin
+## ECG Simulator
 
 <p align=" justify">  The first chapter in the history of the ES came about in 2016, when the students <i>Mescher M</i>, <i>Frick E.</i> and <i>Miera F.</i> developed an ECG simulator for the Scientific Project course at the HAW. The <i>ECG Simulator</i> was developed in a MATLAB environment and relied on the principle of the Fourier Series for its simulation </p>
 
