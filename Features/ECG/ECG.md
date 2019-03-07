@@ -33,17 +33,23 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 
 ## Implementation of the Simulation of ECG 
 ### Trainer view
-The trainer has several options to adjust the ECG which is simulated for the trainee. First of all, the ECG signal can be turned off and on as to be seen in the clip below. The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.
+<p align=" justify">The trainer has several options to adjust the ECG which is simulated for the trainee. First of all, the ECG signal can be turned off and on as to be seen in the clip below. </p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECG trainer.gif"/>
 
+<p align=" justify">The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.</p>
+[ECGconfirmchange_gif]
+
+
 ###  Trainee view
-The trainee's view simulates the screen of a 
+The trainee's view displays an original screen of an ECG emergency device as presented below. 
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
+
+In order to simulate the scenario as realistic as possible, the heart rate is subject to minor fluctuation instead of an entirely stable value. For the same reason, the trainee's view adapts to changes made by the trainer incrementally rather than immediately. If the heart rate drops below the critical value of 50 bpm or exceeds 120 bpm, the trainee is alerted by a red frame around the heart rate display.
 
 ***
 
 Related pages:
 
+* [segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG-segments)
 * [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
 * [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/etco2)
-* [segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG-segments)
