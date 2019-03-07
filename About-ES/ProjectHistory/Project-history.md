@@ -4,7 +4,7 @@
 
 ## The origin
 
-<p align=" justify">  The first chapter in the history of the ES came about in 2016, when the students <i>Mescher M</i>, <i>Frick E.</i> and <i>Miera F.</i> developed a ECG simulator for the Scientific Project course at the HAW. The <i>ECG simulator</i> was developed in a MATLAB environment and relied on the principle of the Fourier Series for its simulation </p>
+<p align=" justify">  The first chapter in the history of the ES came about in 2016, when the students <i>Mescher M</i>, <i>Frick E.</i> and <i>Miera F.</i> developed an ECG simulator for the Scientific Project course at the HAW. The <i>ECG simulator</i> was developed in a MATLAB environment and relied on the principle of the Fourier Series for its simulation </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ecg-research-seminar.png" title="ECG Simulator. Source: Web-based Vital Sign Simulator, Miera.F, HAW, 2016." alt="centered image" /> 
