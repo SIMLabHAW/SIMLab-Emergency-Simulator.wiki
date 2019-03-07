@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**About ES**](About-ES) » [**Project history**](Project-history)
+#### [**Home**](Home) » [**About ES**](About-ES) » [**History**](Project-history)
 
 ***
 
