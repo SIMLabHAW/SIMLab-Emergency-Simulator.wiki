@@ -1,4 +1,4 @@
-On this page an overview of electrocardiography is given. Thereby, the mode of operation is explained together with the typical segments of an electrocardiogram (ECG).
+On this page an overview of electrocardiography is given. Thereby, the mode of operation is explained together with a demonstration of the implementation of the simulation in the ES.
 
 
 ***
