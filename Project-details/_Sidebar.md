@@ -11,7 +11,7 @@
 
 ### Content:
 
-* [Project history](Project-history)
 * [What's new](Whats-new)
+* [Terms of use](Terms-of-use)
 * [Contribute](Contribute)
-
+* [Contact us](Contact-us)
