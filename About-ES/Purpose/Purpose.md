@@ -62,3 +62,5 @@ Related links:
 * [Motivation](Motivation)
 
 * [Usage](Usage)
+
+* [History](History)
