@@ -19,7 +19,7 @@ For more info see:
 <p align=" justify"> An often used type of simulation for healthcare application is Virtual Reality (VR). With broad usage, VR can be used in many medical situations, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" width="400" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" /> 
 </p>
 
 
@@ -34,7 +34,7 @@ For more info see:
 <p align=" justify">Another great way of using simulations in healthcare is through web-based simulations. Having a wide range of applications (which can include VR), web-based simulations offer flexibility to operate with little requirements, while still serving as a great tool for learning purposes. Considering the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Purpose">purpose</a> of the Emergency Simulator, a web-based environment has all the necessary tools to develop an application with great potential in healthcare. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainer.gif" width="400" alt="centered image" />  <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainee.gif" width="400" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainer.gif"  alt="centered image" />  <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/esimtrainee.gif" alt="centered image" /> 
 </p>
 
 For more info see:
