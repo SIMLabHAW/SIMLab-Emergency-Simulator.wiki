@@ -35,5 +35,6 @@
 ## T wave
 <p align=" justify">The T wave represents ventricular repolarisation immediately before ventricular relaxation or ventricular diastole. </p>
 
-<align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/T wave.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350">
-
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/T wave.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" /> 
+</p>
