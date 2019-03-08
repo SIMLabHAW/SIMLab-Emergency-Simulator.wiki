@@ -5,7 +5,7 @@
 # Electrocardiography
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtitle_loop.gif" width="400" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtitle_loop.gif" length="400" alt="centered image" /> 
 </p>
 
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtitle_loop.gif"/>
