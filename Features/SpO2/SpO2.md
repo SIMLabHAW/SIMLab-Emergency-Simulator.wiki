@@ -17,6 +17,7 @@ On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) 
 <p align=" justify">Most commonly, SPO<sub>2</sub> is recorded by pulse oximetry. This is a non-invasive procedure which measures the pulse and oxygen saturation of the blood. Therefore, a small clip is attached to the patient's finger or ear lobe. Oximeters are based on the principles of spectrophotometry. This means that they take advantage of the ability of deoxygenated and oxygenated blood to absorb red and infrared light respectively. Hence, the resulting absorption waveform correlates to arterial blood saturation.</p>
 
 <p align=" justify"> More information on the different uses, possible sources of error, and how to improve the application is to be found by following these links: </p>
+
 * [pulse oximetry explanatory website](https://patient.info/doctor/pulse-oximetry)
 * [pulse oximetry descriptive video](https://www.youtube.com/watch?v=2v3rae-73jc)
 
@@ -33,7 +34,7 @@ On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) 
 The trainee's view on the SPO<sub>2</sub> simulation is shown below.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainee.gif"/>
 
-<p align=" justify">If the SPO<sub>2</sub> goes down to 85% or lower, the trainee is alerted by a red frame around the indicated value and an alarm tone as described in further detail on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG">ECG</a> page, in chapter "Implementation of the Simulation of ECG".</p>
+<p align=" justify">If the SPO<sub>2</sub> goes down to 85% or lower, the trainee is alerted by a red frame around the indicated value and an alarm tone as described in further detail on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG">ECG</a> page, in chapter "Implementation of the Simulation of ECG". The critical value for the alarm signals can be modified by using the button on the bottom right. To get an overview of the other adjustment options, continue reading on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/General-Features">General Features</a> page.</p>
 
 ***
 Related pages: 
