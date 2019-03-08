@@ -1,11 +1,10 @@
-Some ideas:
+<p align=" justify"> Considering the types user, this wiki offers two different types of documentation regarding the ES application. In this page, you can find quick-links to the specific documentation desired. </p>
 
-Use this page as an 'introduction' to what kind of documentation is present in the wiki. Then briefly explain that there is the code documentation, where one can find information about the code of the software and etc. 
-
-Similarly, do mention what kind of documentation we have for the features, what are those features in general, maybe also put the links to each feature's individual page. 
-
-As you see, this page would only introduce the reader to the documentation and give the necessary links. For the code documentation it would basically be the link for the documentation created by Christian and Serena. For the features, however, there would be several pages, one for each feature (or as you find better to organize).
+***
 
 ## Code documentation
+<p align=" justify"> Click <a href="https://githelge.github.io/es_doc/">here</a> to find detailed information regarding the ES software development. Meant for developers and contributors, this documentation is the main source of information about the ES code, which aims to give a better understanding of what goes on in the back end of the application. </p>
 
 ## Features 
+
+<p align=" justify"> Directed more to the end-user side, <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features">here</a> you can find information about the many features present in the Emergency Simulator. This documentation is more focused on the functional side of the UI and also theory behind it, rather than the programming side. 
