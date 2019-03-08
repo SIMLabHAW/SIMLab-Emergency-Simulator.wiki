@@ -1,4 +1,4 @@
-<p align=" justify"> Considering the types user, this wiki offers two different types of documentation regarding the ES application. In this page, you can find quick-links to the specific documentation desired. </p>
+<p align=" justify"> Considering different users, this wiki offers two types of documentation regarding the ES application. Thereby, in this page you find quick-links that will direct you to the desired source of information, as described below. </p>
 
 ***
 
