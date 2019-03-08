@@ -29,7 +29,7 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/vsrm-trainee.gif" title="(old) Emergency Simulator Trainee View. Source: Emergency Simulator Project, 2018." alt="centered image" /> 
 </p>
 
-<p align=" justify"> The application developed by <i> Christine Geßner </i> and <i> Chahinez Chaouchi </i>, which had new features such as SpO2 and EtCO2 wave simulations,  was the first version of the Emergency Simulator which would later be used as a foundation for the current version presented in this wiki. </p>
+<p align=" justify"> The application developed by <i> Christine Geßner </i> and <i> Chahinez Chaouchi </i>, which had new features such as SpO<sub>2</sub> and EtCO<sub>2</sub> wave simulations,  was the first version of the Emergency Simulator which would later be used as a foundation for the current version presented in this wiki. </p>
 
 ## Emergency Simulator (new)
 
