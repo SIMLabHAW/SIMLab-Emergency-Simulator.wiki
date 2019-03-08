@@ -51,3 +51,5 @@
 
 Related pages:
 
+* [Features](Features)
+* [ECG](ECG)
