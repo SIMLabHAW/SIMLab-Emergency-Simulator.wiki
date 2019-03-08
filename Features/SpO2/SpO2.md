@@ -3,7 +3,10 @@ On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) 
 ***
 
 # SpO<sub>2</sub>
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2title.gif"/>
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2title.gif" alt="centered image" /> 
+</p>
 
 <p align=" justify">SPO<sub>2</sub> states the peripheral or pulseoxymetric oxygen saturation (S = saturation, p = peripheral, O<sub>2</sub> = oxygen). The oxygen saturation indicates how much of an individual's haemoglobin is bound to oxygen. It is described by the ratio of oxygenated haemoglobin compared to the total sum of haemoglobin and is therefore given in [%]. When monitoring a patient, this value helps to investigate whether the patient breathes effectively and how well its blood is transported through the body. Normal blood oxygen levels of a healthy individual are between 95 - 100%.</p>
 
