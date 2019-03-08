@@ -11,7 +11,7 @@ At the top of the trainer's view the following toolbar is displayed.
 
 The three buttons in the top right corner are self-explanatory. Likewise, the yellow button operating the timer can be operated without further explanation.
 
-<p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_case settings.png" title="case settings" width="150"><adjust="justify">However, when selecting the "Case Settings"-button a dropdown menu opens up. This menu provides the option to select between three different overall respiratory ratios: normal (approx. 1:2), hyper (approx. 1:1), and hypo (approx. 1:4).<br><br></p>
+<p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_case settings.png" title="case settings" width="150"><adjust="justify">However, when selecting the "Case Settings"-button a dropdown menu opens up. This menu provides the option to select between three different overall respiratory ratios: normal (approx. 1:2), hyper (approx. 1:1), and hypo (approx. 1:4).<br><br><br></p>
 
 <p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_Pathologydropdown.png" title="pathology dropdown menu" width="150"><adjust="justify">When selecting the "Pathology"-button, again, a dropdown menu opens up. As to be seen below this allows the trainer to select between several different pathology simulations. To find out more about the provided <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies">pathologies</a>, simply click the embedded link. The default selection is a healthy sinus rhythm.<br><br><br></p>
 
