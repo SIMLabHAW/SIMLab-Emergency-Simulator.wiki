@@ -5,7 +5,7 @@
 
 ## General Features
 
-Click [here] to get an overview of the general features of the trainer's and trainee's view in the ES.
+Click [here](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/General-Features)to get an overview of the general features of the trainer's and trainee's view in the ES.
 
 ## ECG
 
