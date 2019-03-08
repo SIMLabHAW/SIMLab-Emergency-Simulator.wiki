@@ -39,6 +39,8 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 <p align=" justify">The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGconfirmchange.gif"/>
 
+<p align=" justify">In addition, the ES provides the trainer with the option to modify the ECG waveform with a cardiopulmonary resuscitation (CPR) by simply activating the "CPR"-button on the right hand side of the input fields. </p>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGCPR.gif"/>
 
 ###  Trainee view
 The trainee's view displays an original screen of an ECG emergency device as presented below. 
