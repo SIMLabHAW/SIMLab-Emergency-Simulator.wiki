@@ -21,7 +21,7 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" >
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="center" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" ><br><br>
 
-For more ECG information, continue reading on [this](ECG-segments) page.
+For more medical information about the ECG, continue reading on [this](ECG-segments) page.
 
 ***
 
