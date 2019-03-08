@@ -55,3 +55,4 @@ Related pages:
 * [Segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG-segments)
 * [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
 * [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/etco2)
+* [General Features](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/general-features)
