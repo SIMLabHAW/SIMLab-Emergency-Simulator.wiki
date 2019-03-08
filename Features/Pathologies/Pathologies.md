@@ -15,7 +15,10 @@ For more information on asystole, follow the links below:
 
 When asystole is selected in the ES, the heart rate, SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are automatically set to zero. 
 
-## Junctional Rythm
+## Junctional Rhythm
+
+For more information on junctional rhythm, follow the links below:
+* [read more about junctional rhythm](https://ecgwaves.com/junctional-rhythm-junctional-tachycardia/)
 
 ## Ventricular Tachycardia
 
