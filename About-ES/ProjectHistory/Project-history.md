@@ -46,6 +46,7 @@
 
 Related pages:
 
+* [Features](Features)
 * [What's new](Whats-new)
 * [Motivation](Motivation)
 * [Purpose](Purpose)
