@@ -2,7 +2,7 @@ On this page the simulation of the cardiopulmonary resuscitation (CPR) mode is e
 
 ***
 
-# Cardiopulmonary Resuscitation (CPR)
+# Cardiopulmonary Resuscitation 
 
 
 ***
