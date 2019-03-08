@@ -17,7 +17,7 @@ Click [here](ECG) to get an overview of electrocardiography and how it is simula
 Click [here](SpO2) to get an overview of arterial blood oxygen saturation (SpO<sub>2</sub>) and learn more about the various options the ES gives to adapt the simulation.
 
 
-## EtCO2
+## EtCO<sub>2</sub>
 
 Click [here](EtCO2) to get an overview of capnography (waveform of etCO<sub>2</sub>) and learn more about the various options the ES gives to adapt the simulation.
 
