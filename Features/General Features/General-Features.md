@@ -9,7 +9,7 @@ The ES provides many different adjustment options in order to get the best learn
 At the top of the trainer's view the following toolbar is displayed.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_toolbar_1.png" title="trainer's toolbar">
 
-The three buttons in the top right corner are self-explanatory. Likewise, the yellow button operating the timer can be operated without further explanation.
+<p adjust="justify">The three buttons in the top right corner are self-explanatory. Likewise, the yellow button operating the timer can be operated without further explanation.</p>
 
 <p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_case settings.png" title="case settings" width="150"><adjust="justify">However, when selecting the "Case Settings"-button a dropdown menu opens up. This menu provides the option to select between three different overall respiratory ratios: normal (approx. 1:2), hyper (approx. 1:1), and hypo (approx. 1:4).<br><br><br></p>
 
