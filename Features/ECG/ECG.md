@@ -26,7 +26,7 @@ For more medical information about the ECG, continue reading on [this](ECG-segme
 
 ## Implementation of the Simulation of ECG 
 
-The ECG simulation in the Emergency Simulator provides different user-interface depending on whether the person is logged in as trainer or trainee. Having each their individual role during the simulation, both the trainer and trainee have specific set of parameters that can be modified or controlled in order to achieve the best experience out of the simulation. 
+<p align=" justify"> The ECG simulation in the Emergency Simulator provides different user-interface depending on whether the person is logged in as trainer or trainee. Having each their individual role during the simulation, both the trainer and trainee have specific set of parameters that can be modified or controlled in order to achieve the best experience out of the simulation. </p>
 
 ### Trainer view
 <p align=" justify">The trainer has several options to adjust the ECG which is simulated for the trainee. First of all, the ECG signal can be turned off and on as to be seen in the clip below. </p>
