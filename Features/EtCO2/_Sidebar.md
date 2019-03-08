@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Features**](Features) » [**EtCO<sub>2</sub>**](etco2)
+#### [**Home**](Home) » [**Documentation**](ES-Documentation) » [**Features**](Features)  » [**EtCO<sub>2</sub>**](etco2)
 
 ### Content:
 

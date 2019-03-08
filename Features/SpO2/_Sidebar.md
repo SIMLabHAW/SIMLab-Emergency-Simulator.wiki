@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Features**](Features) » [**SpO<sub>2</sub>**](SpO2)
+#### [**Home**](Home) » [**Documentation**](ES-Documentation) » [**Features**](Features)  » [**SpO<sub>2</sub>**](SpO2)
 
 ### Content:
 

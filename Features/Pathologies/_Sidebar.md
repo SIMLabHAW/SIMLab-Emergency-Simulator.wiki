@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Features**](Features) » [**Pathologies**](pathologies)
+#### [**Home**](Home) » [**Documentation**](ES-Documentation) » [**Features**](Features)  » [**Pathologies**](pathologies)
 
 ### Content:
 
