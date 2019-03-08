@@ -23,7 +23,6 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 
 For more medical information about the ECG, continue reading on [this](ECG-segments) page.
 
-***
 
 ## Implementation of the Simulation of ECG 
 ### Trainer view
