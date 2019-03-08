@@ -9,7 +9,9 @@
 
 ### Content:
 
-* [Electrogardiography](#Electrocardiography)
-* [Recording an Electrocardiogram](#Recording-an-Electrocardiogram)
-* [Implementation of the Simulation of ECG](#Implementation-of-the-Simulation-of-ECG)
+* [P wave](#p-wave)
+* [PQ segment](#pq-segment)
+* [QRS complex](#qrs-complex)
+* [ST segment](#st-segment)
+* [T wave](#t-wave)
 
