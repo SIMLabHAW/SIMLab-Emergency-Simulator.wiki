@@ -18,10 +18,9 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" >
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="center" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" ><br><br>
 
-For more detailed information, continue reading in ["Basiswissen Physiologie"](https://www.springer.com/de/book/9783540714026). 
+For more information continue reading in ["Basiswissen Physiologie"](https://www.springer.com/de/book/9783540714026). 
 
-
-<p align=" justify"> For more detailed information on the anatomy of the heart, the segments of an ECG, the cardiac conduction system, and to watch an ECG come alive by animation - just follow the links below:  </p>
+<p align=" justify"> For additional details of the anatomy of the heart, the segments of an ECG, the cardiac conduction system, and to watch an ECG come alive by animation - just follow the links below:  </p>
 
 * [segments of an ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG-segments)
 * [anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
