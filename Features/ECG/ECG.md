@@ -1,4 +1,4 @@
-On this page an overview of electrocardiography is given. Thereby, the mode of operation is explained together with a demonstration of the implementation of the simulation in the ES.
+<p align=" justify"> On this page an overview of electrocardiography is given. Thereby, the mode of operation is explained together with a demonstration of the implementation of the simulation in the ES. </p>
 
 ***
 
