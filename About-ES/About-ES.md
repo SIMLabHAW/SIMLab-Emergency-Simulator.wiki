@@ -1,4 +1,4 @@
-<p align=" justify">Emergency Simulator (ES) is a web-app meant for healthcare educational and training use, developed through cooperation and continuous work of several students of the University of Applied Sciences (HAW). Here you can find relevant links to pages that depicts the project background, motivation and purpose.</p>
+<p align=" justify">Emergency Simulator (ES) is a web-app meant for healthcare educational and training use, developed through cooperation and continuous work of several students of the University of Applied Sciences (HAW). Here you can find  links to pages that depicts the project background, motivation, purpose and history. </p>
 
 
 ***
