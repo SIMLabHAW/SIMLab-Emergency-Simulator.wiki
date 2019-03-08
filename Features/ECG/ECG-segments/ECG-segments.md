@@ -38,3 +38,16 @@
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/T wave.png" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" /> 
 </p>
+
+***
+
+<p align=" justify"> For additional details of the anatomy of the heart, the cardiac conduction system, and to watch an ECG come alive by animation - just follow the links below:  </p>
+
+* [Anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
+* [ECG interpretation explained easy and simple](https://www.youtube.com/watch?v=FThXJUFWUrw&t=97s)
+* [Animation of the cardiac conduction system and ECG](https://www.youtube.com/watch?v=RYZ4daFwMa8).
+
+***
+
+Related pages:
+
