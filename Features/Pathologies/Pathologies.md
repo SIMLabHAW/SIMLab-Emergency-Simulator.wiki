@@ -1,10 +1,19 @@
-On this page the simulated pathologies are introduced individually by briefly explaining the fundamental reasons for the pathologies. The related changes in the ECG are described accordingly. For further information, references are linked.
+On this page the simulated pathologies are introduced individually by giving a brief overview of the pathologies. The related changes in the ECG, SPO<sub>2</sub>, and etCO<sub>2</sub> are described accordingly. For further information, references are linked.
 
 ***
 
 # Simulated pathologies
+<p align=" justify">The ES provides different pathologies which can be simulated when selected by the trainer. This includes asystole, junctional rhythm, ventricular tachycardia, atrial fibrillation, atrioventricular block (AV block 3), and elevation of the ST segment of the ECG (ST elevation). In order to select and apply one of these simulations, the trainer must open the pathology dropdown menu by clicking the currently displayed signal (default: sinus rhythm) in the upper right and select the regarding pathology. As always, the selection must be confirmed by pressing the blue "OK" button. </p>
 
 ## Asystole
+<p align=" justify">Asystole is the most serious form of cardiac arrest. Due to the absence of ventricular contractions both electrically and mechanically, the ECG displays no activity. Therefore, Asystole is also referred to as "flat line". This pathology is a lethal heart arrhythmia which requires immediate actions. Regarding the ES training, the immediate treatment involves high quality CPR and air way management.</p>
+
+For more information on asystole, follow the links below:
+* [read more about asystole](https://www.practicalclinicalskills.com/asystole)
+* [short fact summary of asystole](https://www.youtube.com/watch?v=Ec-fINk5hMA)
+* [asystole explained in detail](https://www.youtube.com/watch?v=mYtKqRVjbkE)
+
+When asystole is selected in the ES, the heart rate, SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are automatically set to zero. 
 
 ## Junctional Rythm
 
