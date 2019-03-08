@@ -19,6 +19,7 @@ When asystole is selected in the ES, the heart rate, SPO<sub>2</sub>, etCO<sub>2
 
 For more information on junctional rhythm, follow the links below:
 * [read more about junctional rhythm](https://ecgwaves.com/junctional-rhythm-junctional-tachycardia/)
+* [junctional rhythm explained easy and simple](https://www.youtube.com/watch?v=tGYaAsoSvSg)
 
 ## Ventricular Tachycardia
 
