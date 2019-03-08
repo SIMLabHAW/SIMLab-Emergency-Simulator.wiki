@@ -39,14 +39,14 @@ For more detailed information on the anatomy of the heart, the segments of an EC
 <p align=" justify">The heart rate can be varied by changing the number indicated in the white input field by either using the small arrows next to the number or manually entering the desired beats per minute. The newly entered values must be confirmed by pushing the blue "OK"-button on the top right corner of the screen. The waveform will then adapt accordingly. Likewise, the pacer energy threshold may be adapted.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGconfirmchange.gif"/>
 
-<p align=" justify">In addition, the ES provides the trainer with the option to modify the ECG waveform with a cardiopulmonary resuscitation (CPR) by simply activating the "CPR"-button on the right hand side of the input fields. </p>
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGCPR.gif"/>
+<p align=" justify">In addition, the ES provides the trainer with the option to modify the ECG waveform with a cardiopulmonary resuscitation (CPR) by simply activating the "CPR"-button on the right hand side of the input fields. 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGCPR.gif"/></p>
 
 ###  Trainee view
 The trainee's view displays an original screen of an ECG emergency device as presented below. 
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGtrainee.gif"/>
-<p align=" justify">In order to simulate the scenario as realistic as possible, the heart rate is subject to minor fluctuation instead of an entirely stable value. For the same reason, the trainee's view adapts to changes made by the trainer incrementally rather than immediately. If the heart rate drops below the critical value of 50 bpm or exceeds 120 bpm, the trainee is alerted by a red frame around the heart rate display. </p>
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGalarm.gif"/>
+<p align=" justify">In order to simulate the scenario as realistic as possible, the heart rate is subject to minor fluctuation instead of an entirely stable value. For the same reason, the trainee's view adapts to changes made by the trainer incrementally rather than immediately. If the heart rate drops below the critical value of 50 bpm or exceeds 120 bpm, the trainee is alerted by a red frame around the heart rate display. 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGalarm.gif"/></p>
 <p align=" justify">This alarm does not only appear visually, but also audible in form of an alarm tone. In situations where this may be unwanted, the alarm tone can be muted by the trainee by activating the button presented below. In this case, the button turns green and the alarming sound is muted for two minutes. The ongoing time of mute is displayed within the button itself. By simply clicking the mute button again, the alarm tone is reactivated.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/alarmactive.png" float="left" title="alarm active" width="75" margin-right="1%" margin-bottom="3">
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/alarmdeactivated.png" float="right" title="alarm deactivated" width="75" margin-right="1%" margin-bottom="3">
