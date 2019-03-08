@@ -19,7 +19,7 @@ Click [here](SpO2) to get an overview of arterial blood oxygen saturation (SpO<s
 
 ## EtCO2
 
-Click [here](EtCO2) to get an overview of capnography (waveform of EtCO<sub>2</sub>) and learn more about the various options the ES gives to adapt the simulation.
+Click [here](EtCO2) to get an overview of capnography (waveform of etCO<sub>2</sub>) and learn more about the various options the ES gives to adapt the simulation.
 
 ## Pathologies
 
