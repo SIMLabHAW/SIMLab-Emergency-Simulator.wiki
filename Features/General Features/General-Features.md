@@ -1,9 +1,9 @@
-On this page the general features of the ES are introduced for both the trainer's and the trainee's view.
+<p align=" justify"> On this page the general features of the ES are introduced for both the trainer's and the trainee's view. </p>
 
 ***
 
 # General Features
-The ES provides many different adjustment options in order to get the best learning experience from training with this simulator. Depending on whether taking the role of the trainer or the trainee, different buttons appear on the screen and hence, different options to modifying the training are possible.
+<p align=" justify"> The ES provides many different adjustment options in order to get the best learning experience from training with this simulator. Depending on whether taking the role of the trainer or the trainee, different buttons appear on the screen and hence, different options to modifying the training are possible. </p>
 
 ## Trainer view
 At the top of the trainer's view the following toolbar is displayed.
