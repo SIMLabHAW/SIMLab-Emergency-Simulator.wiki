@@ -34,3 +34,4 @@ For more information on junctional rhythm, follow the links below:
 
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
+* [CPR](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/cpr)
