@@ -26,7 +26,6 @@ For more medical information about the ECG, continue reading on [this](ECG-segme
 
 ## Implementation of the Simulation of ECG 
 
-***
 
 ### Trainer view
 <p align=" justify">The trainer has several options to adjust the ECG which is simulated for the trainee. First of all, the ECG signal can be turned off and on as to be seen in the clip below. </p>
