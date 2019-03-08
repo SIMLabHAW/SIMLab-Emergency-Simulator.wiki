@@ -3,14 +3,19 @@ On this page the general features of the ES are introduced for both the trainer'
 ***
 
 # General Features
+The ES provides many different adjustment options in order to get the best learning experience from training with this simulator. Depending on whether taking the role of the trainer or the trainee, different buttons appear on the screen and hence, different options to modifying the training are possible.
 
 ## Trainer's view
+At the top of the trainer's view the following toolbar is displayed.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_toolbar_1.png" title="trainer's toolbar">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_case settings.png" title="case settings" width="150">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_Pathologydropdown.png" title="pathology dropdown menu" width="150">
+<p align=" justify">The three buttons in the top right corner are self-explanatory. Likewise, the yellow button operating the timer can be operated without further explanation. However, when selecting the "Case Settings"-button a dropdown menu opens up. This menu provides the option to select between three different overall respiratory ratios: normal (approx. 1:2), hyper (approx. 1:1), and hypo (approx. 1:4).</p>
+<p align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_case settings.png" title="case settings" width="150"></p>
+<p align=" justify">When selecting the "Pathology"-button, again, a dropdown menu opens up. As to be seen below this allows the trainer to select between several different pathology simulations. To find out more about the provided <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies">pathologies</a>, simply click the embedded link. The default selection is a healthy sinus rhythm.</p>
+<p align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_Pathologydropdown.png" title="pathology dropdown menu" width="150"></p>
 
 ## Trainee's view
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee_toolbar.png" title="trainee's toolbar">
+At the bottom of the trainee's view a toolbar with several different adjustment options is displayed.
+The functions of the individual components are explained in the following table respectively.
 
 <table style="width:100%">
   <tr>
