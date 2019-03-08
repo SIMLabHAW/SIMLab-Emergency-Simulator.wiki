@@ -12,6 +12,17 @@ On this page the general features of the ES are introduced for both the trainer'
 ## Trainee's view
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee_toolbar.png" title="trainee's toolbar">
 
+<table style="width:100%">
+  <tr>
+    <th>Button</th>
+    <th>Function</th> 
+  </tr>
+  <tr>
+    <td><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee/_toolbar.png" title="trainee's toolbar"></td>
+    <td>Smith</td> 
+  </tr>
+
+
 ***
 
 Related pages:
