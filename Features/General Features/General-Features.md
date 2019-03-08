@@ -47,7 +47,7 @@ On this page the general features of the ES are introduced for both the trainer'
   </tr>
   <tr>
     <td><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee/alarmset.png" title="open alarm settings dropdown menu" width="100"></td>
-    <td> opens the dropdown menu for the alarm settings </td> 
+    <td> opens the dropdown menu for alarm settings <br><br><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee/alarmsettings.png" align="middle" title="alarm settings" width="300"></td> 
   </tr>
 </table>
 
