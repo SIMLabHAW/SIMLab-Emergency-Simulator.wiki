@@ -2,9 +2,9 @@
 
 ***
 
-[hammer]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/hammer.PNG
+[hammer]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/hammer.png
 
-## Application features ![hammer] 
+## ![hammer]  Application features 
 
 <p align=" justify"> Many features were included in this version of the Emergency Simulator. However, there are still open ideas that could be implemented or extended, which you can find <a href=" https://docs.google.com/spreadsheets/d/1kEWTkjUGEv1Msgwj1EuNwlg2URnYAXst4ZItrPl_gXs/edit?usp=sharing">here</a>. </p>
 
