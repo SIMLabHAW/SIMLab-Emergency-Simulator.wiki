@@ -17,7 +17,6 @@
 ### Details 
 
 * [What's new](Whats-new)
-* [Terms of use](Terms-of-use)
 * [Contribute](Contribute)
 * [Contact us](Contact-us)
 
