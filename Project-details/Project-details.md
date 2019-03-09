@@ -6,10 +6,6 @@
 
 [Here](Whats-new) you can see what are the latest improvements and modifications in the ES software.
 
-## Terms of use
-
-[Here](Terms-of-use) you find the ES terms of use documentation.
-
 ## Contribute
 
 [Here](Contribute) you learn how to contribute to the ES project.
