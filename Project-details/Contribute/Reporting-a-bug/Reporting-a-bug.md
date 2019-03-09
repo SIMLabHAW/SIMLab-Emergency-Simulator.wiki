@@ -7,6 +7,8 @@
 
 <p align=" justify"> Reporting a bug is easy and straightforward. Simply modify this table with the information related to the bug found. </p>
 
+**Don't have writing rights to modify the table ?** Please [contact us](Contact-us) then.
+
 <p align=" justify"> Once your bug has been reported, our team will add it to the following table. The table will serve as a reference to all reported bugs and one of the following status will be attributed to it: 
 
 * Reported (bug has been reported and will be analyzed as soon as possible)
@@ -26,7 +28,7 @@
 |   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
 
 
-**Don't have writing rights to modify the table ?** Please [contact us](Contact-us) then.
+
 
 ***
 
