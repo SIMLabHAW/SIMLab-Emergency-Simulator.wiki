@@ -98,6 +98,8 @@ To get an overview of the alarms configuration, click [here](General-Features).
 * AV Block 3
 * ST Elevation
 
+Click [here](Pathologies) to see more about the new and the other pathologies present in the ES.
+
 ***
 
 <p align=" justify"> To get detail information about the ES features functionality, click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features">here</a> . </p>
