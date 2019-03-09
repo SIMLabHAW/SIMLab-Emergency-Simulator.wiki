@@ -5,7 +5,7 @@
 
 <table style="margin: 0px auto;">
 <tr>
-<td colspan="4"><p align=" center"> History of found bugs </p>
+<td colspan="9"><p align=" center"> History of found bugs </p>
 </tr>
   <tr>
     <th>Date</th>
@@ -21,5 +21,7 @@
   <tr>
   </tr>
 </table>
+
+
 
 
