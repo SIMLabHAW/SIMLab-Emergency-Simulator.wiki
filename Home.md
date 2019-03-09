@@ -42,6 +42,19 @@ Project Leaders:
 - <a href="https://www.ls.haw-hamburg.de/~SIMLab/index.php/kontakt.html" target="_blank">`Prof. Dr. Boris Tolg`</a>
 - <a href="https://www.ls.haw-hamburg.de/~SIMLab/index.php/kontakt.html" target="_blank">`Prof. Dr. Stefan Oppermann`</a>
 
+## Credits
+
+Following projects were used in this work:
+- Bootstrap v4.0.0 <a href="https://getbootstrap.com" target="_blank">`getbootstrap.com`</a>
+- JQuery v3.2.1 <a href="http://jquery.com" target="_blank">`jquery.com`</a>
+- Popper <a href="https://popper.js.org" target="_blank">`popper.js.org`</a>
+- html2canvas v1.0.0-alpha.12 <a href="https://html2canvas.hertzen.com" target="_blank">`html2canvas.hertzen.com`</a>
+- Ion.RangeSlider v2.2.0 <a href="https://github.com/IonDen/ion.rangeSlider" target="_blank">`github.com/IonDen/ion.rangeSlider`</a>
+- FPDF v1.81 <a href="http://www.fpdf.org" target="_blank">`fpdf.org`</a>
+- Font Awesome Free v5.4.1 <a href="https://fontawesome.com" target="_blank">`fontawesome.com`</a>
+- Natural Docs v2.0 <a href="https://www.naturaldocs.org" target="_blank">`naturaldocs.org`</a>
+- ...further sources are named in each file.
+
 ## Problems or questions ? 
 
 Check out our [FAQ](FAQ) page or [Contact Us](Contact-Us).
