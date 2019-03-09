@@ -48,6 +48,8 @@ To get detail information about the EtCO<sub>2</sub> functionality, click [here]
 
 * Alarm boundaries can be changed for each value
 
+To get an overview of the alarms configuration, click [here](General-Features).
+
 ## General items
 
 * ES logo created
