@@ -8,6 +8,9 @@
 * Curve can now change dynamically (e.g. over 2 min)
 * ECG duration is now based on HF
 
+<p align=" justify"> To get detail information about the ECG functionality, click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ECG">here</a> . </p>
+
+
 ## SpO<sub>2</sub>
 
 * Curve coupled with the ECG curve (in pulse wave design)
