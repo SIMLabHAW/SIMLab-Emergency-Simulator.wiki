@@ -12,7 +12,7 @@ Did you want to report a bug ? The following table lists all the bugs found so f
 |               |                 s                |                s               |        s  |              |
 |                s            |                  s               |            s                   |             s | |
 
-**Don't have writing rights to modify the table ? ** Please [contact us](Contact-us) then.
+**Don't have writing rights to modify the table ?** Please [contact us](Contact-us) then.
 
 ***
 
