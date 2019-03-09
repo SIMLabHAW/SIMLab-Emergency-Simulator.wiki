@@ -1,4 +1,4 @@
-<p align=" justify"> As discussed in <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Project-history">this</a> page, the current Emergency Simulator has many new features when compared to its previous version of 2018. That being so, this page describes some of the improvements and modifications that were done to the application.  </p>
+<p align=" justify"> As discussed in <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Project-history">this</a> page, the current Emergency Simulator has many new features when compared to its previous version of 2018. That being so, this page describes the most relevant modifications and new features of to the ES application.  </p>
 
 ***
 
