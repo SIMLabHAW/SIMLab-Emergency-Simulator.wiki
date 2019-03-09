@@ -5,21 +5,30 @@
 
 <table style="margin: 0px auto;">
 <tr>
-<td colspan="9"><p align=" center"> History of found bugs </p>
+   <td colspan="9"><p align=" center"> History of found bugs </p>
 </tr>
-  <tr>
+<tr>
     <th>Date</th>
     <th>Where found</th> 
-   <th>Description</th>
+    <th>Description</th>
     <th>Status</th> 
- <th>Status</th> 
- <th>Status</th> 
- <th>Status</th> 
- <th>Status</th> 
- <th>Status</th> 
-  </tr>
-  <tr>
-  </tr>
+    <th>Status</th> 
+    <th>Status</th> 
+    <th>Status</th> 
+    <th>Status</th> 
+    <th>Status</th> 
+</tr>
+<tr>
+    <th>&nbsp;</th>
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th>
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th> 
+    <th>&nbsp;</th> 
+</tr>
 </table>
 
 
