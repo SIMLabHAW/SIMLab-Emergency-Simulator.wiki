@@ -3,9 +3,9 @@
 
 ***
 
-<table style="width=1000">
+<table style="margin: 0px auto;">
 <tr>
-<td colspan="3"><p align=" justify"> History of found bugs </p>
+<td colspan="3"><p align=" center"> History of found bugs </p>
 </tr>
   <tr>
     <th>Date</th>
