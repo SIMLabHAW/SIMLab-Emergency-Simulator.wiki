@@ -28,6 +28,8 @@ To get detail information about the SpO<sub>2</sub> functionality, click [here](
 * EtCO<sub>2</sub> measurements are now shown
 * Respiratory rate is now shown
 
+To get detail information about the EtCO<sub>2</sub> functionality, click [here](EtCO2).
+
 ##  Sound effects
 
 * Sound of ECG enabled only when SpO<sub>2</sub> is not connected
