@@ -14,9 +14,7 @@
     <th>Status</th> 
     <th>Status</th> 
     <th>Status</th> 
-    <th>Status</th> 
-    <th>Status</th> 
-    <th>Status</th> 
+    <td colspan="3"><p align=" center"> History of found bugs </p>
 </tr>
 <tr>
     <th>&nbsp;</th>
@@ -25,9 +23,7 @@
     <th>&nbsp;</th> 
     <th>&nbsp;</th> 
     <th>&nbsp;</th> 
-    <th>&nbsp;</th> 
-    <th>&nbsp;</th> 
-    <th>&nbsp;</th> 
+   <td colspan="3"><p align=" center"> &nbsp; </p> 
 </tr>
 </table>
 
