@@ -6,7 +6,7 @@
 ## 🐛 Bug history
 
 <p align=" justify"> Reporting a bug is easy and straightforward. Simply modify this table with the information related to the bug found. </p>
-. 
+
 <p align=" justify"> Once your bug has been reported, our team will add it to the following table. The table will serve as a reference to all reported bugs and one of the following status will be attributed to it: 
 
 * Reported (bug has been reported and will be analyzed as soon as possible)
