@@ -104,6 +104,8 @@ Click [here](Pathologies) to see more about the new and the other pathologies pr
 
 Related pages:
 
+* [Features](Features)
+
 * [Current Version](Current-Version)
 
 * [Contribute](Contribute)
