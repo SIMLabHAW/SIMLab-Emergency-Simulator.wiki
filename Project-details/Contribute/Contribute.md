@@ -22,11 +22,15 @@
 
 ## Testing
 
-<p align=" justify"> By <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Reporting-a-bug">reporting a bug</a> you can warn developers and other users of technical issues, so that they can be properly addressed. By doing so, you will help us maintain the quality of our application.
+<p align=" justify"> By <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Reporting-a-bug">reporting a bug</a> you can warn developers and other users of technical issues, so that they can be properly addressed. By doing so, you will help us maintain the quality of our application. </p>
 
 ## Wiki documentation
 
-Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>.
+<p align=" justify"> Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
+
+## New ideas 
+
+<p align=" justify"> Do you ideas not mentioned in this wiki and want to implement them ? <https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us </a>  and we will discuss availability of the changes. </p>
 
 ***
 
