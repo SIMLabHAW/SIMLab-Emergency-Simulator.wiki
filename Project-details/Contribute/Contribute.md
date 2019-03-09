@@ -26,11 +26,13 @@
 
 ## Wiki documentation
 
-<p align=" justify"> Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
+<p align=" justify"> Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
 
 ## New ideas 
 
-<p align=" justify"> Do you ideas not mentioned in this wiki and want to implement them ? <https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us </a>  and we will discuss availability of the changes. </p>
+<p align=" justify"> Do you ideas not mentioned in this wiki and want to implement them ? <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us</a> and we will discuss availability of the changes. </p>
+
+
 
 ***
 
