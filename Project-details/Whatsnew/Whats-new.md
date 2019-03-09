@@ -17,6 +17,8 @@
 * Curve can change dynamically (e.g. over 2 min)
 * Wave gets shallower
 
+To get detail information about the SpO<sub>2</sub> functionality, click [here](SpO2).
+
 ## EtCO<sub>2</sub>
 
 * Length of the curve coupled to the respiratory rate
