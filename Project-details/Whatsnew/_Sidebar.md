@@ -11,9 +11,15 @@
 
 ### Content:
 
-* [Item 1](#Item-1)
-* [Item 2](#Item-2)
-
+* [ECG curve](#ecg-curve)
+* [SpO<sub>2</sub>](#spo2)
+* [EtCO<sub>2</sub>](#etco2)
+* [Sound effects](#sound-effects)
+* [General items](#general-items)
+* [Non-Invasive Blood Pressure (NIBP)](#non-invasive-blood-pressure-NIBP)
+* [(New) Defibrillator feature](#new-defibrillator-feature)
+* [(New) Pacer feature](#new-pacer-feature)
+* [(New) Pathologies](#new-pathologies)
   
 
 
