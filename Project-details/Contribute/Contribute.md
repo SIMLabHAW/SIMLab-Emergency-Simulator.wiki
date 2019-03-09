@@ -35,7 +35,6 @@
 <p align=" justify"> Do you ideas not mentioned in this wiki and want to implement them ? <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us</a> and we will discuss availability of the changes. </p>
 
 
-
 ***
 
 Related pages:
