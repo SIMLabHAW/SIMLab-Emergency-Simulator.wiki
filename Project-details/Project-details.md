@@ -1,4 +1,4 @@
-<p align=" justify"> In this page you can find links that you guide you through the latest software improvements and terms of use documentation, as well as documentation on how to contribute with the ES project and  how to contact us. </p>
+<p align=" justify"> In this page you can find links that you guide you through the latest software improvements as well as documentation on how to contribute with the ES project and  how to contact us. </p>
 
 ***
 
