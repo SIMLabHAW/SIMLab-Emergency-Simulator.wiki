@@ -9,7 +9,7 @@ Did you want to report a bug ? The following table lists all the bugs found so f
 
 | 📅     Date   &nbsp;&nbsp;&nbsp;&nbsp; | 🔍   Where found  | ✏️  Description     | 🔋 Status  | 💬 Comments  |
 |:----------------------------:|:---------------------------------:|:-------------------:|:---------:|:------------:|
-|  DD/MM/YYYY   |  Quick example description of where found |  The bug is green      |  Open / Solving / Fixed  | Additional comments here       |
+|  DD/MM/YYYY   | In the UI |    Here the bug can be described    |  Open / Solving / Fixed  | Additional comments here       |
 |   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
 |   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
 |   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
