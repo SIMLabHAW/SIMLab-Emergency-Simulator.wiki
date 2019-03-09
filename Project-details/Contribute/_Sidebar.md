@@ -11,11 +11,11 @@
 
 ### Content:
 
-* [Application features(#application-features)
+* [Application features](#-bar-chart-application-features)
 * [Code adaptations](#code-adaptations)
 * [Testing](#testing)
 * [Wiki documentation](#wiki-documentation)
-* [New ideas](*new-ideas)
+* [New ideas](#new-ideas)
 
 
   
