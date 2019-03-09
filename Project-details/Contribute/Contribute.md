@@ -8,7 +8,7 @@
 
 ## :wrench: &nbsp; Code adaptations
 
-<p align=" justify"> Based on the current <a href="https://https://githelge.github.io/es_doc/">code documentation</a> you can assist further development of the software by performing code adaptations, such as: </p>
+<p align=" justify"> Based on the current <a href="https://githelge.github.io/es_doc/">code documentation</a> you can assist further development of the software by performing code adaptations, such as: </p>
 
 - Perform code quality improvements (e.g. ESLint)
 - Implement all "TODO"'s which are marked throughout the code.
