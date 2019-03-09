@@ -7,7 +7,7 @@
 
 Did you want to report a bug ? The following table lists all the bugs found so far in the application. Feel free to modify and add the bug on the table.  
 
-| 📅     Date   &nbsp;&nbsp;&nbsp;&nbsp; | 🔍   Where found  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ✏️  Description   &nbsp;&nbsp;   | 🔋 Status &nbsp;&nbsp; | 💬 Comments &nbsp;&nbsp; |
+| 📅     Date   &nbsp;&nbsp;&nbsp;&nbsp; | 🔍   Where found  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ✏️  Description     | 🔋 Status &nbsp;&nbsp; | 💬 Comments &nbsp;&nbsp; |
 |:----------------------------:|:---------------------------------:|:-------------------:|:---------:|:------------:|
 |  DD/MM/YYYY   |  Quick description of where bug was found |   Describe the bug       |  Open / Solving / Fixed  | Additional comments          |
 |                    |                               |                            |            | |
