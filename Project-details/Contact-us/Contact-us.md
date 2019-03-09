@@ -4,6 +4,6 @@ This page is dedicated for providing contact details of the personnel responsibl
 
 ## How to contact us
 
-Since the Emergency Simulator project counts with the cooperation with many students, the team working with the project will change depending on how semester.
+Since the Emergency Simulator project counts with the cooperation with many students, the team working with the project will change depending on the semester.
 
 
