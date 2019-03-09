@@ -4,9 +4,9 @@
 
 ## ECG curve
 
-* Curve is not coupled with the value of the heart rate
-* Curve can change dynamically (e.g. over 2 min)
-* ECG duration based on HF
+* Curve is now coupled with the value of the heart rate
+* Curve can now change dynamically (e.g. over 2 min)
+* ECG duration is now based on HF
 
 ## SpO<sub>2</sub>
 
