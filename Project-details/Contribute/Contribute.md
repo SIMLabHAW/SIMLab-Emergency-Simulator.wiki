@@ -22,7 +22,7 @@
 
 ## Testing
 
-<p align=" justify"> By <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Reporting-a-bug">reporting a bug</a> you can warn developers and other users of technical issues, so that they can be properly addressed. By doing so, you will help us improve to maintain the quality of our application.
+<p align=" justify"> By <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Reporting-a-bug">reporting a bug</a> you can warn developers and other users of technical issues, so that they can be properly addressed. By doing so, you will help us maintain the quality of our application.
 
 ***
 
