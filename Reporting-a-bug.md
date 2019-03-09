@@ -10,7 +10,14 @@ Did you want to report a bug ? The following table lists all the bugs found so f
 | 📅     Date   &nbsp;&nbsp;&nbsp;&nbsp; | 🔍   Where found  | ✏️  Description     | 🔋 Status  | 💬 Comments  |
 |:----------------------------:|:---------------------------------:|:-------------------:|:---------:|:------------:|
 |  DD/MM/YYYY   |  Quick description of where bug was found |   Describe the bug       |  Open / Solving / Fixed  | Additional comments          |
-|                    |                               |                            |            | |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+|   &nbsp;   |   &nbsp;      | &nbsp;        | &nbsp;     | &nbsp; |
+
 
 **Don't have writing rights to modify the table ?** Please [contact us](Contact-us) then.
 
