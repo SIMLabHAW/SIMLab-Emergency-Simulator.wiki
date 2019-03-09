@@ -1,1 +1,0 @@
-Perhaps there should be a terms and condition doc ?
