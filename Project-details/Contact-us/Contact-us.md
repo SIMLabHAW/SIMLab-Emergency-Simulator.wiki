@@ -2,7 +2,7 @@
 
 ***
 
-## How to contact us ? 
+## 📞  How to contact us ? 
 
 <p align=" justify"> If you are a developer or user of the Emergency Simulator web-app and wish to contact us, the best way to do so is to reach out to one of the project leaders either by mail or by phone. Below you will find links to their respective contacts: </p>
 
