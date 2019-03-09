@@ -5,12 +5,19 @@
 
 <table style="margin: 0px auto;">
 <tr>
-<td colspan="3"><p align=" center"> History of found bugs </p>
+<td colspan="4"><p align=" center"> History of found bugs </p>
 </tr>
   <tr>
     <th>Date</th>
-    <th>Bug where found</th> 
-    <th>Issue where found</th> 
+    <th>Where found</th> 
+   <th>Description</th>
+    <th>Status</th> 
+ <th>Status</th> 
+ <th>Status</th> 
+ <th>Status</th> 
+ <th>Status</th> 
+ <th>Status</th> 
+ <th>Status</th> 
   </tr>
   <tr>
   </tr>
