@@ -69,12 +69,12 @@
 
 ## (New) Defibrillator feature
 
-# Show and choose energy level
-# Frequency shifting while defibrillator loads
-# Loading time depending on energy level
-# Sound indication for shocks when ready to apply
-# Automatic discharge if no shock is given after 30s
-# Synchronized defibrillator with the R peak
+* Show and choose energy level
+* Frequency shifting while defibrillator loads
+* Loading time depending on energy level
+* Sound indication for shocks when ready to apply
+* Automatic discharge if no shock is given after 30s
+* Synchronized defibrillator with the R peak
 
 ## (New) Pacer feature
 
