@@ -47,6 +47,9 @@
 
 <p align=" justify"> Now that all the requirements are covered, here is a quick-start guide for getting everything running smoothly: </p>
 
-1) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>
-
+1) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath)
+2) Install and run XAMPP 
+3)
+4)
+5)
 
