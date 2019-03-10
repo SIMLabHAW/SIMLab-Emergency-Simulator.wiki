@@ -21,7 +21,7 @@
 * [Contact us](Contact-us)
 
 
-### Setup guide
+### Setup
 
 * [Installation](Installation)
 * [Usage](Usage)
