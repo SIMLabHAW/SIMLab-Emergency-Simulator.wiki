@@ -26,7 +26,7 @@
 
 <p align=" justify"> First, consider most applications where one device is used for the trainer and the other for the trainee, as mentioned earlier. In this situation, the purpose of the trainer's device to function as a server is to 'serve' files to the trainee's device. That is, the ES does not need to be installed in the trainee's device since the data will be sent, or 'served', from the trainer's device. </p>
  
-<p align=" justify"> To make the trainer's device function as a server, a software is required. There a, a local area connection between the devices is required (e.g. WLAN Hotspot).
+<p align=" justify"> To make the trainer's device function as a server, a software is required. There are many software available for this purpose, we recommend to use <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>, since it is easy to install and to use. </p>
 
 
 
