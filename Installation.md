@@ -9,6 +9,6 @@
 ### 1) Devices 
 
 
-<p align=" justify">  In general, to run the ES you will need any device capable of functioning as a server, which normally translates to <i> computers </i> or <i> laptops </i> - although mobile phones are technically also capable of doing it.  </p>
+<p align=" justify">  In general, to run the ES you will need any device capable of functioning as a server, which for most applications translates to <i> computers </i> or <i> laptops </i> - although mobile phones are technically also capable of doing it.  </p>
 
 
