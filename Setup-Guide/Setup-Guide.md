@@ -1,6 +1,6 @@
 ## Installation
 
-## How-to guides
+## How-to guide
 
 ## FAQ
 Explain what is it and put Link to the FAQ page.
