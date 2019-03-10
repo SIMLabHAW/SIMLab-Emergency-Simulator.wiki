@@ -42,3 +42,6 @@
 * Google Chrome
 * Opera
 * Microsoft Edge
+
+## Installation guide
+
