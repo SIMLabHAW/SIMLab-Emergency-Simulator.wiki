@@ -3,25 +3,17 @@
 
 ***
 
-
 ## Background
 
 Click [here](Background) to understand the background behind the development of the project. 
-
-
-
 
 ## Motivation
 
 Click [here](Motivation) to see what motivated this project to come together.
 
-
-
-
 ## Purpose
 
 Click [here](Purpose) to take a look at the purpose of this project as a whole.
-
 
 ## History
 
