@@ -24,7 +24,7 @@
 ### Setup
 
 * [Installation](Installation)
-* [How-to guides](How-to-guides)
+* [How-to guides](How-to-guide)
 * [FAQ](FAQ)
 
 ### Technical
