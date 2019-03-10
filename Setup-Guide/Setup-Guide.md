@@ -4,7 +4,13 @@
 
 ## Installation
 
+Want to get your ES setup quickly and easily ? Click [here](Installation) and find out how to. 
+
 ## How-to guide
 
+Click [here](How-to-guide) to find out more about the ES usability with an easy how-to guide.
+
 ## FAQ
-Explain what is it and put Link to the FAQ page.
+
+We all have questions, sometimes the same ones. Check out our [FAQ page](FAQ) for ES related questions and answers.
+
