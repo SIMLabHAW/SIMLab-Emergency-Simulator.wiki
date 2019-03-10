@@ -2,7 +2,7 @@
 
 ***
 
-**PS: If you are not interested on installation details and simply want a quick guide, then click [here](#1-devices).**
+**PS: If you are not interested on installation details and simply want a quick guide, then click [here](#installation-guide).**
 
 ## Requirements
 
