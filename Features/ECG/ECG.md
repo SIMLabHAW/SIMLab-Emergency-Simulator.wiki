@@ -20,7 +20,7 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/c.png" float="right" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" margin-bottom="3">
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" >
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="center" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" ><br><br>
-<p><i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48.</i></p>
+<p align="center"><i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48.</i></p>
 
 For more medical information about the ECG, continue reading on [this](ECG-segments) page.
 
