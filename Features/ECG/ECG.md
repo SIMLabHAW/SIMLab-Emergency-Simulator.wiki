@@ -15,13 +15,12 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 
 <p align=" justify">Electrodes are applied to muscle cells by attaching them to a patient's limbs and chest. When the heart is at rest, no potential difference is detectable between the electrodes (a). However, if the muscle fibers are activated (yellow), a positive right-sided potential is generated (b). This potential remains mostly constant during its conduction (c) and dissolves once the muscle fibre is fully activated (d). During the regression of the activation, a potential in the opposite direction is created (e). </p>
 
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/a.png" float="left" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/b.png" float="center" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/c.png" float="right" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" margin-bottom="3">
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" >
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="center" title="Source: Lang, Lang. Basiswissen Physiologie, Springer Verlag." width="350" margin-right="1%" ><br><br>
-<i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48.</i>
-<br><br>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/a.png" float="left" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/b.png" float="center" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/c.png" float="right" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" margin-bottom="3">
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/d.png" float="left" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" >
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/e.png" float="center" title="Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48." width="350" margin-right="1%" ><br><br>
+<p><i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.48.</i></p>
 
 For more medical information about the ECG, continue reading on [this](ECG-segments) page.
 
