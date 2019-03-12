@@ -33,15 +33,15 @@
 
 <p align=" justify"> For the trainee(s) to connect to the trainer's device, a local connection between the devices is required. One way of achieving this, is by connecting all devices via a WLAN hospot. The hotspot has to be originated from the trainer's device, since that's where the data is stored at. </p>
 
-
 ### 4) Browser
 
-<p align=" justify"> Additionally to all other mentioned requirements, the browser used is also a factor to pay attention to. In general, any browser that is up-to-date will work, however, we recommend any of the following tested browsers:
+<p align=" justify"> Additionally to all other mentioned requirements, the browser used is also a factor to pay attention to. In general, any browser that is up-to-date will work, however, we recommend the following browsers:
 
 * Mozilla Firefox
 * Google Chrome
 * Opera
 * Microsoft Edge
+
 
 ## Installation guide
 
@@ -52,11 +52,11 @@
 
 <p align=" justify">  To be done on the device used by the trainer: </p>
 
-<p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator</a> </p>
-<p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim' </p>
-<p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath) </p>
-<p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs) </p>
-<p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder </p>
-<p align=" justify"> 6) Open XAMPP and run the modules 'Apache' and 'MySQL' </p>
-<p align=" justify"> 7) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. </p> 
+<p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator.</a> </p>
+<p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
+<p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath). </p>
+<p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
+<p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
+<p align=" justify"> 6) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
+<p align=" justify"> 7) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
 
