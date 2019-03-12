@@ -3,35 +3,44 @@ On this page the simulated pathologies are introduced individually by giving a b
 ***
 
 # Simulated pathologies
-<p align=" justify">The ES provides different pathologies which can be simulated when selected by the trainer. This includes asystole, junctional rhythm, ventricular tachycardia, atrial fibrillation, atrioventricular block (AV block 3), and elevation of the ST segment of the ECG (ST elevation). In order to select and apply one of these simulations, the trainer must open the pathology dropdown menu by clicking the currently displayed signal (default: sinus rhythm) in the upper right and select the regarding pathology. As always, the selection must be confirmed by pressing the blue "OK" button. </p>
+<p align=" justify">The ES provides different pathologies which can be simulated when selected by the trainer. This includes asystole, junctional rhythm, ventricular tachycardia, atrial fibrillation, atrioventricular block (AV block 3), and elevation of the ST segment of the ECG (ST elevation). In order to select and apply one of these simulations, the trainer must open the pathology dropdown menu by clicking the currently displayed signal (default: sinus rhythm) in the upper right and select the regarding pathology. As always, the selection must be confirmed by pressing the blue "OK" button. Regarding the ES training, the immediate treatment of the given pathologies involve high quality CPR and air way management .</p>
 
 ## Asystole
-<p align=" justify">Asystole is the most serious form of cardiac arrest. Due to the absence of ventricular contractions both electrically and mechanically, the ECG displays no activity. Therefore, Asystole is also referred to as "flat line". This pathology is a lethal heart arrhythmia which requires immediate actions. Regarding the ES training, the immediate treatment involves high quality CPR and air way management.</p>
+<p align=" justify">Asystole is the most serious form of cardiac arrest. Due to the absence of ventricular contractions both electrically and mechanically, the ECG displays no activity. Therefore, Asystole is also referred to as "flat line". This pathology is a lethal heart arrhythmia which requires immediate actions. </p>
 
 For more information on asystole, follow the links below:
 * [read more about asystole](https://www.practicalclinicalskills.com/asystole)
 * [short fact summary of asystole](https://www.youtube.com/watch?v=Ec-fINk5hMA)
 * [asystole explained in detail](https://www.youtube.com/watch?v=mYtKqRVjbkE)
 
-When asystole is selected in the ES, the heart rate, SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are automatically set to zero. 
+<p align=" justify">When asystole is selected in the trainer view, the heart rate, SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are automatically set to zero as to be seen in the image below. However, even when selecting one of the provided pathologies, the values can still be adjusted manually by using the input fields if necessary.</p>  
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/Asystole.gif" alt="centered image" /> 
 </p>
 
 ## Junctional Rhythm
 
+<p align=" justify">Junctional rhythm occurs whenever the sinoatrial node does no longer pace the rhythm of the heart and instead the atrioventricular node takes control. This pathology arises if there is a blockage somewhere along the regular pacemaking pathway or the atrioventricular junctional pacemaker exceeds that of the sinus node. </p>
+
 For more information on junctional rhythm, follow the links below:
-* [read more about junctional rhythm](https://ecgwaves.com/junctional-rhythm-junctional-tachycardia/)
+* [get an overview of junctional rhythm](https://litfl.com/accelerated-junctional-rhythm-ajr/)
 * [junctional rhythm explained easy and simple](https://www.youtube.com/watch?v=tGYaAsoSvSg)
+
+<p align=" justify">When junctional rhythm is selected in the trainer view, the heart rate is automatically set to 40 bpm, the SPO<sub>2</sub> value remains at 97 % while EtCO<sub>2</sub> is decreased to 30 mmHg, and the respiration rate is increased to 18. The non-invasive blood pressure (NIBP) is set to 70/30 mmHg. The diagnose involves a missing P wave in the ECG signal. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/JunctionalRythm.gif" alt="centered image" /> 
 </p>
 
 ## Ventricular Tachycardia
+<p align=" justify">Ventricular tachycardia is caused by abnormal electrical signals in the ventricles and results in a heart rhythm disorder. In addition, the ventricles are not in sync with the upper chambers. The heart beats faster than normal and in this case usually exceeds 100 bpm. The symptoms of ventricular tachycardia range from brief elevated heart beat to dizziness, and even loss of consciousness.
+</p>
 
 For more information on ventricular tachycardia, follow the links below:
-*[get an overview of ventricular tachycardia](https://litfl.com/ventricular-fibrillation-vf-ecg-library/)
+* [an overview of ventricular tachycardia](https://www.mayoclinic.org/diseases-conditions/ventricular-tachycardia/symptoms-causes/syc-20355138)
+* [more information about ventricular tachycardia](https://www.youtube.com/watch?v=8Pe_OoB7vok)
+
+<p align=" justify">When ventricular tachycardia is selected in the trainer view, the heart rate is automatically increased to 180 bpm, the SPO<sub>2</sub> remains constant at 97%, EtCO<sub>2</sub> is set to 35 mmHg together with an elevated respiration rate of 18. NIBP remains at a healthy value of 120/80 mmHg. The ECG waveform is reduced to broad QRS complexes.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularTachycardia.gif" alt="centered image" /> 
@@ -40,6 +49,7 @@ For more information on ventricular tachycardia, follow the links below:
 ## Ventricular Fibrillation
 
 For more information on ventricular fibrillation, follow the links below:
+* [get an overview of ventricular fibrillation](https://litfl.com/ventricular-fibrillation-vf-ecg-library/)
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularFibrillation.gif" alt="centered image" /> 
