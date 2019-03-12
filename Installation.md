@@ -45,11 +45,15 @@
 
 ## Installation guide
 
-<p align=" justify"> Now that all the requirements are covered, here is a quick-start guide for getting everything running smoothly: </p>
+<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. </p>
 
-1) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath)
-2) Install and run XAMPP 
-3)
-4)
-5)
+### Standard setup
+<p align=" justify"> The standard setup considers that one device is used for the trainer and the other (or others) for the trainee(s). </p>
+
+<p align=" justify">  To be done on the device used by the trainer: </p>
+
+1) Download the <a href="add link" target="_blank">Emergency Simulator</a>
+2) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath)
+3) Install and run XAMPP
+
 
