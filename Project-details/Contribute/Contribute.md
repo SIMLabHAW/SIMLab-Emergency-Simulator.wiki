@@ -4,7 +4,7 @@
 
 ## :bar_chart: &nbsp; Application features 
 
-<p align=" justify"> Many features were included in this version of the Emergency Simulator. However, there are still open ideas that could be implemented or extended, which you can find <a href=" https://docs.google.com/spreadsheets/d/1kEWTkjUGEv1Msgwj1EuNwlg2URnYAXst4ZItrPl_gXs/edit?usp=sharing">here</a>. </p>
+<p align=" justify"> Many features were included in the current version of the Emergency Simulator. However, there are still open ideas that could be implemented or extended, which you can find <a href=" https://docs.google.com/spreadsheets/d/1kEWTkjUGEv1Msgwj1EuNwlg2URnYAXst4ZItrPl_gXs/edit?usp=sharing">here</a>. </p>
 
 ## :wrench: &nbsp; Code adaptations
 
