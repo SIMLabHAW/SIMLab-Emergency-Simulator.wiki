@@ -30,11 +30,24 @@ For more information on junctional rhythm, follow the links below:
 
 ## Ventricular Tachycardia
 
+For more information on ventricular tachycardia, follow the links below:
+*[get an overview of ventricular tachycardia](https://litfl.com/ventricular-fibrillation-vf-ecg-library/)
+
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularTachycardia.gif" alt="centered image" /> 
 </p>
 
+## Ventricular Fibrillation
+
+For more information on ventricular fibrillation, follow the links below:
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularFibrillation.gif" alt="centered image" /> 
+</p>
+
 ## Atrial Fibrillation
+
+For more information on atrial fibrillation, follow the links below:
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AtrialFibrillation.gif" alt="centered image" /> 
@@ -42,11 +55,15 @@ For more information on junctional rhythm, follow the links below:
 
 ## AV Block 3
 
+For more information on the AV block 3, follow the links below:
+
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AVBlock3.gif" alt="centered image" /> 
 </p>
 
 ## ST Elevation
+
+For more information on ST elevation, follow the links below:
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/STElevation.gif" alt="centered image" /> 
