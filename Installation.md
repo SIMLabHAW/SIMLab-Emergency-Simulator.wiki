@@ -53,7 +53,10 @@
 <p align=" justify">  To be done on the device used by the trainer: </p>
 
 1) Download the <a href="add link" target="_blank">Emergency Simulator</a>
-2) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath)
-3) Install and run XAMPP
-
+2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'
+3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath)
+4) Open folder named 'htdocs' located in where XAMPP was installed (most likely in directory _C:\xampp\htdocs_)
+5) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder
+6) Open XAMPP and run the modules 'Apache' and 'MySQL'
+7) Open your browser and type in localhost/esim, you will be in the Emergency Simulator logon page. 
 
