@@ -2,7 +2,7 @@
 
 ***
 
-**PS: If you are not interested on installation details and simply want a quick installation guide, then click [here](#installation-guide).**
+**PS: If you want to skip directly to the installation guide, then click [here](#installation-guide).**
 
 ## Requirements
 
