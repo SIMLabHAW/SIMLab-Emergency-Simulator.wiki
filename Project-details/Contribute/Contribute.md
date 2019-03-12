@@ -30,7 +30,7 @@
 
 ## :bulb:  &nbsp; New ideas 
 
-<p align=" justify"> Do you have new ideas for the wiki and would like to implement them? <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us</a> and we can discuss it. </p>
+<p align=" justify"> Do you have new ideas for the wiki, or for the ES, and would like to implement them? <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us</a> and we can discuss it. </p>
 
 
 ***
