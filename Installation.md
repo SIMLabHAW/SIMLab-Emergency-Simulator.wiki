@@ -52,6 +52,8 @@
 
 <p align=" justify">  To be done on the device used by the trainer: </p>
 
+**GIFS WILL BE ADDED.**
+
 <p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator.</a> </p>
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
 <p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  (add gif underneath). </p>
@@ -59,4 +61,11 @@
 <p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
 <p align=" justify"> 6) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 <p align=" justify"> 7) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
+<p align=" justify"> Extra) For the trainee(s) to connect to the ES from a different device, they need to know the local IP address of the device running the server (i.e. in this case, the trainer). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
+<p align=" justify">  To be done by each trainee: </p>
+
+
+**GIFS WILL BE ADDED.**
+
+<p align=" justify"> For the trainee to connect, it is only required to know what is the local IP address of the device running XAMPP (i.e. the trainer's device). Having this information, simply open the browser and type in ('IP Address'/esim).
