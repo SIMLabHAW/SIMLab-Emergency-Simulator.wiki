@@ -14,6 +14,9 @@ For more information on asystole, follow the links below:
 * [asystole explained in detail](https://www.youtube.com/watch?v=mYtKqRVjbkE)
 
 When asystole is selected in the ES, the heart rate, SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are automatically set to zero. 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/Asystole.gif" alt="centered image" /> 
+</p>
 
 ## Junctional Rhythm
 
@@ -21,14 +24,33 @@ For more information on junctional rhythm, follow the links below:
 * [read more about junctional rhythm](https://ecgwaves.com/junctional-rhythm-junctional-tachycardia/)
 * [junctional rhythm explained easy and simple](https://www.youtube.com/watch?v=tGYaAsoSvSg)
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/JunctionalRythm.gif" alt="centered image" /> 
+</p>
+
 ## Ventricular Tachycardia
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularTachycardia.gif" alt="centered image" /> 
+</p>
 
 ## Atrial Fibrillation
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AtrialFibrillation.gif" alt="centered image" /> 
+</p>
+
 ## AV Block 3
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AVBlock3.gif" alt="centered image" /> 
+</p>
 
 ## ST Elevation
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/STElevation.gif" alt="centered image" /> 
+</p>
 
 ***
 
