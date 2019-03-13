@@ -64,3 +64,5 @@ Related links:
 * [Usage](Usage)
 
 * [History](History)
+
+<p style="page-break-after: always;">&nbsp;</p>
