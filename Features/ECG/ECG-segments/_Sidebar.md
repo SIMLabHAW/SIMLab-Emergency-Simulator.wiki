@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Documentation**](ES-Documentation) » [**Features**](Features)  » [**ECG**](ECG) » [**ECG segments**](ECG-segments)
+#### [**Home**](Home-page) » [**Documentation**](ES-Documentation) » [**Features**](Features)  » [**ECG**](ECG) » [**ECG segments**](ECG-segments)
 
 ### Content:
 
