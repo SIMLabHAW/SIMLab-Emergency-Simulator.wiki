@@ -25,7 +25,7 @@
 
 ### 2) Server
 
-<p align=" justify"> First, consider most applications where one device is used for the trainer and the other for the trainee, as mentioned earlier. In this situation, the purpose of the trainer's device to function as a server is to 'serve' files to the trainee's device. That is, the ES does not need to be installed in the trainee's device since the data will be sent, or 'served', from the trainer's device. </p>
+<p align=" justify"> Consider most applications where one device is used for the trainer and another for the trainee, as mentioned earlier. In this situation, the purpose of the trainer's device as a server is to 'serve' files to the trainee's device. That is, the trainee's device will be 'served' data from the trainer's device, thereby not requiring any setup in their device to use the ES. </p>
  
 <p align=" justify"> To make the trainer's device function as a server, a software is required. There are many software available for this purpose, we recommend to use <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>, since it is easy to install and to use. </p>
 
@@ -35,7 +35,7 @@
 
 ### 4) Browser
 
-<p align=" justify"> Additionally to all other mentioned requirements, the browser used is also a factor to pay attention to. In general, any browser that is up-to-date will work, however, we recommend the following browsers:
+<p align=" justify"> The browser used is also a factor to pay attention to. In general, any browser that is up-to-date will work to run the ES, however, we recommend the following browsers:
 
 * Mozilla Firefox
 * Google Chrome
