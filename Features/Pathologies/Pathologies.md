@@ -73,19 +73,29 @@ For more information on atrial fibrillation, follow the links below:
 </p>
 
 ## AV Block 3
+<p align=" justify">The third degree atrioventricular block (AV block 3), complete heart block, or AV dissociation is a type of heart block where no conduction between atria and ventricles takes place. This causes a complete blockage of the ventricles and may result in a cardiac arrest. The associated ECG shows no association between the P waves and the QRS complexes. </p>
 
 For more information on the AV block 3, follow the links below:
+* [get an overview of atrioventricular blocks](https://ecgwaves.com/atrioventricular-av-block-ecg-blocks/)
+* [heart blocks, anatomy and ECG reading](https://www.youtube.com/watch?v=ZEjmGY6PG0U)
+
+<p align=" justify">When AV block 3 is selected in the trainer view of the ES, the values of the heart beat, SPO<sub>2</sub>, EtCO<sub>2</sub>, and NIBP remain at the same numbers as for the healthy sinus rhythm. Only the respiration rate is increased to 15. Nevertheless, the ECG shows randomly and independently occurring P waves and QRS complexes as cased by a realistic model. The SPO<sub>2</sub> waveform displays slower clocked cycles.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AVBlock3.gif" alt="centered image" /> 
 </p>
 
 ## ST Elevation
+<p align=" justify">
+</p>
 
 For more information on ST elevation, follow the links below:
 
+<p align=" justify">When ST elevation is selected in the trainer view of the ES,
+</p>
+
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/STElevation.gif" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/STElevation.gif" alt="centered image" />
 </p>
 
 ***
