@@ -40,3 +40,6 @@
 * [EtCO<sub>2</sub>](EtCO2)
 * [Pathologies](Pathologies)
 * [CPR](CPR)
+
+
+<p style="page-break-after: always;">&nbsp;</p>
