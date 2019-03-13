@@ -4,7 +4,7 @@
 
 ## Emergency Simulator
 
-* [Home](home)
+* [Home](Home-page)
 
 ### About ES
 
