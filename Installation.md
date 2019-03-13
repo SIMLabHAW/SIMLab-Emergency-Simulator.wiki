@@ -84,7 +84,7 @@
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> </b>  To be done on the device of each trainee: </b> </p> 
+<p align=" justify"> <b>  To be done on the device of each trainee: </b> </p> 
 
 <p align=" justify"> For the trainee(s) to connect with the trainer from a different device, it is only required to know what is the local IP address of the device running XAMPP (i.e. the trainer's device). Having this information, open the browser and type in ('trainer_ip_address'/esim).
 
