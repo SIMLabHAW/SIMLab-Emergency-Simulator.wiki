@@ -42,3 +42,5 @@ Related pages:
 * [What's new](Whats-new)
 
 * [Contact Us](Contact-Us)
+
+<p style="page-break-after: always;">&nbsp;</p>
