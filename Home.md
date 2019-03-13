@@ -9,8 +9,6 @@
 
 <p align=" justify">This wiki is the main source of documentation for <b>developers</b> and <b>users</b> working with (or contributing to) the Emergency Simulator.</p>
 
-<p align=" justify">In case this is the first time hearing about the ES, we recommend checking out the <a href="https://githelge.github.io/SIMLAB-Emergency-Simulator/">ES Website</a> for a quick overview about the whole project. </p>
-
 [users]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/users.png
 [help]: https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/help.png
 [tools]:  https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/tools.png
