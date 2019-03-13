@@ -22,3 +22,5 @@ For more information about CPR, simply follow one of the links below:
 
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
+
+<p style="page-break-after: always;">&nbsp;</p>
