@@ -19,6 +19,7 @@ At the top of the trainer's view the following toolbar is displayed.
 
 <p align=" justify">In order to confirm and subsequently simulate any adaptions to the signal, every change must be confirmed by pushing the blue "OK"-button.</p>
 
+At the bottom of the trainer's view the following toolbar is displayed.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_bottom.png" title="bottom toolbar of the trainer view">
 
 
