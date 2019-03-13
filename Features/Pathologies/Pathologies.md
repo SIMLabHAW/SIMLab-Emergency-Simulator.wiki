@@ -53,7 +53,7 @@ For more information on ventricular fibrillation, follow the links below:
 * [get an overview of ventricular fibrillation](https://litfl.com/ventricular-fibrillation-vf-ecg-library/)
 * [ventricular fibrillation explained simple and easy](https://www.youtube.com/watch?v=F_I-NTAweE4)
 
-<p align=" justify">When ventricular fibrillation is selected in the trainer view of the ES, the heart rate is automatically set to 250 bpm while the values for SPO<sub>2</sub>, EtCO<sub>2</sub>, and respiration rate are decreased to zero. The ECG wave solely consists of hardly identifiable rapid sequential QRS complexes. NIBP indicates no activity and is therefore set to 0/0 mmHg.</p>
+<p align=" justify">When ventricular fibrillation is selected in the trainer view of the ES, the heart rate is automatically set to 250 bpm while the values for SPO<sub>2</sub>, EtCO<sub>2</sub>, and respiration rate are decreased to zero. However, as the algorithm for peak detection is not fully developed at this point, the simulator detects a heart rate in the demonstrated trainee view every here and there. The ECG wave solely consists of hardly identifiable rapid sequential QRS complexes. NIBP indicates no activity and is therefore set to 0/0 mmHg.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularFibrillation.gif" alt="centered image" /> 
