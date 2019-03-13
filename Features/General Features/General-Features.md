@@ -17,8 +17,6 @@ At the top of the trainer's view the following toolbar is displayed.
 
 <p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_dynamicchange.png" title="dynamic change configuration" width="300">If the gear wheel on the right hand side is selected, the dynamic change between the trainer's and trainee's view can be modified.<br><br><br><br></p>
 
-<p align=" justify">In order to confirm and subsequently simulate any adaptions to the signal, every change must be confirmed by pushing the blue "OK"-button.</p>
-
 At the bottom of the trainer's view the following toolbar is displayed.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_bottom.png" title="bottom toolbar of the trainer view">
 
@@ -26,6 +24,7 @@ At the bottom of the trainer's view the following toolbar is displayed.
 <p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/Post-shock_Pathology.png" title="pathology dropdown menu" width="150"><p align=" justify"> explanatory text
 <br><br><br><br><br><br></p></p>
 
+<p align=" justify">In order to confirm and subsequently simulate any adaptions to the signal, every change must be confirmed by pushing the blue "OK"-button.</p>
 
 ## Trainee view
 <p align=" justify"> At the bottom of the trainee's view a toolbar with several different adjustment options is displayed. The functions of the individual components are explained in the following table respectively. </p>
