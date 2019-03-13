@@ -48,7 +48,7 @@
 <p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. For the following guide, it is considered that the trainer and trainee are using different devices. </p>
 
 
-<p align=" justify"> <b> To be done on the device used by the trainer: </b> </p>
+<p align=" justify"> <b> Steps for trainer's device: </b> </p>
 
 
 <p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator.</a> </p>
@@ -88,7 +88,7 @@
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> <b>  To be done on the device of each trainee: </b> </p> 
+<p align=" justify"> <b> Steps for the trainee's device: </b> </p> 
 
 <p align=" justify"> For the trainee(s) to connect with the trainer from a different device, it is only required to know what is the local IP address of the device running XAMPP (i.e. the trainer's device). Having this information, open the browser and type in <i> server_ip_address/esim. </i> </p>
 
