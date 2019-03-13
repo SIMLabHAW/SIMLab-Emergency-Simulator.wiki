@@ -2,7 +2,6 @@
 
 ***
 
-
 # Emergency Simulator Wiki
 
 <p align=" justify">Welcome to the Emergency Simulator (ES) - the open-source, web-based platform for several simulations in healthcare applications.
