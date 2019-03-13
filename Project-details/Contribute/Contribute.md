@@ -2,11 +2,11 @@
 
 ***
 
-## :bar_chart: &nbsp; Application features 
+## 📊  &nbsp; Application features 
 
 <p align=" justify"> Many features were included in the current version of the Emergency Simulator. However, there are still open ideas that could be implemented or extended, which you can find <a href=" https://docs.google.com/spreadsheets/d/1kEWTkjUGEv1Msgwj1EuNwlg2URnYAXst4ZItrPl_gXs/edit?usp=sharing">here</a>. </p>
 
-## :wrench: &nbsp; Code adaptations
+## 🔧  &nbsp; Code adaptations
 
 <p align=" justify"> Based on the current <a href="https://githelge.github.io/es_doc/">code documentation</a> you can assist further development of the software by performing code adaptations, such as: </p>
 
@@ -20,15 +20,15 @@
 - Use Node.js as Backend-Solution instead of PHP.
 - Evaluate TypeScript as alternative to JS.
 
-## :hammer: &nbsp; Testing
+## 🔨  &nbsp; Testing
 
 <p align=" justify"> By <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Reporting-a-bug">reporting a bug</a> you can warn developers and other users of technical issues, so that they can be properly addressed. By doing so, you will help us maintain the quality of our application. </p>
 
-## :page_facing_up: &nbsp; Wiki documentation
+## 📄  &nbsp; Wiki documentation
 
 <p align=" justify"> Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
 
-## :bulb:  &nbsp; New ideas 
+## 💡   &nbsp; New ideas 
 
 <p align=" justify"> Do you have new ideas for the wiki, or for the ES, and would like to implement them? <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">Contact us</a> and we can discuss it. </p>
 
