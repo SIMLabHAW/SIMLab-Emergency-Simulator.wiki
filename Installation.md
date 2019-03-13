@@ -63,19 +63,23 @@
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
+<p align=" justify"> 4) Install XAMPP  </p>
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
+<p align=" justify"> 5) After installation, open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> 6) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
+<p align=" justify"> 6) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify"> 7) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
+<p align=" justify"> 7) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
+
+**GIFS WILL BE ADDED.**
+
+<p align=" justify"> 8) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
 
 **GIFS WILL BE ADDED.**
 
