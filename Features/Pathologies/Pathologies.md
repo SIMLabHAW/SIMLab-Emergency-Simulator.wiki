@@ -73,7 +73,7 @@ For more information on atrial fibrillation, follow the links below:
 </p>
 
 ## AV Block 3
-<p align=" justify">The third degree atrioventricular block (AV block 3), complete heart block, or AV dissociation is a type of heart block where no conduction between atria and ventricles takes place. This causes a complete blockage of the ventricles and may result in a cardiac arrest. The associated ECG shows no association between the P waves and the QRS complexes. </p>
+<p align=" justify">The third degree atrioventricular block (AV block 3), complete heart block, or AV dissociation is a type of heart block where no conduction between atria and ventricles takes place. This causes a complete blockage of the ventricles and may result in a cardiac arrest. The related ECG shows no association between the P waves and the QRS complexes. </p>
 
 For more information on the AV block 3, follow the links below:
 * [get an overview of atrioventricular blocks](https://ecgwaves.com/atrioventricular-av-block-ecg-blocks/)
