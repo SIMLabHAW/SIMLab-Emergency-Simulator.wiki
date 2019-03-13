@@ -89,7 +89,7 @@
 
 <p align=" justify"> <b> Steps for the trainee's device: </b> </p> 
 
-<p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the device running XAMPP. Having this information, open the browser and type in <i> server_ip_address/esim. </i> </p>
+<p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser and type in <i> server_ip_address/esim. </i> </p>
 
  (here will be a gif)
 
