@@ -18,3 +18,5 @@ Click [here](Purpose) to take a look at the purpose of this project as a whole.
 ## History
 
 Click [here](Project-history) to dive into the history of the Emergency Simulator. 
+
+<p style="page-break-after: always;">&nbsp;</p>
