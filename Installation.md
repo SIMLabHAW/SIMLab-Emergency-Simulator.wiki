@@ -13,7 +13,7 @@
 
 <p align=" justify">  To run the ES you will need a device capable of functioning as a server, which in most applications translates to <i> computers </i> or <i> laptops. </i> </p>
 
-<p align=" justify"> Despite being possible to operate the ES using a single device, in most applications a second device is also required, since normally the <i> one device is used for the trainer and another device for the trainee </i>. It is possible to have multiple trainees in the same session, for details about this click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/How-to-guide" target="_blank">here.</a>   </p>
+<p align=" justify"> Despite being possible to operate the ES using a single device, in most applications a second device is also required, since normally <i> one device is used for the trainer and another device for the trainee </i>. It is possible to have multiple trainees in the same session, for details about this click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/How-to-guide" target="_blank">here.</a>   </p>
 
 <p align=" justify"> Furthermore, to have access to the trainer's server, the trainee's device must be locally connected with the trainer's device. This can be achieved by connecting all trainees with the trainer via a WLAN hotspot. </p>
 
