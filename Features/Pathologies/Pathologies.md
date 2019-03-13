@@ -66,7 +66,7 @@ For more information on atrial fibrillation, follow the links below:
 * [get an overview of atrial fibrillation](https://www.mayoclinic.org/diseases-conditions/atrial-fibrillation/symptoms-causes/syc-20350624)
 * [atrial fibrillation explained](https://www.youtube.com/watch?v=HyQjpQf_eME)
 
-<p align=" justify">When atrial fibrillation is selected in the trainer view of the ES, the heart rate is automatically increased to 110 bpm, while the SPO<sub>2</sub> value is decreased to 96%. EtCo<sub>2</sub> and respiration rate remain at 36 mmHg and 12 respectively. The associated ECG shows no distinguishable P or T waves. NIBP is adjusted to an abnormal value of 100/60 mmHg.</p>
+<p align=" justify">When atrial fibrillation is selected in the trainer view of the ES, the heart rate is automatically increased to 110 bpm while the SPO<sub>2</sub> value is decreased to 96%. EtCo<sub>2</sub> and respiration rate remain at 36 mmHg and 12 respectively. The associated ECG shows no distinguishable P or T waves. The SPO<sub>2</sub> waveform indicates irregular accelerated cycles. NIBP is adjusted to an abnormal value of 100/60 mmHg.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AtrialFibrillation.gif" alt="centered image" /> 
