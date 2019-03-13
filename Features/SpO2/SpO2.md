@@ -40,3 +40,4 @@ The trainee's view on the SPO<sub>2</sub> simulation is shown below.
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
 * [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/etco2)
+<p style="page-break-after: always;">&nbsp;</p>
