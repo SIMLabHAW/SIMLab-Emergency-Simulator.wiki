@@ -1,7 +1,10 @@
-Some intro
+In this page short how-to guides are provided to help during the usage of the Emergency Simulator.
 
 ***
 
-## title 1
+## How to create a session 
 
-some text
+text.
+
+## How to erase previous login names
+
