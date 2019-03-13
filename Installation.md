@@ -1,8 +1,8 @@
-<p align=" justify"> In this page you will find a tutorial on how to install the Emergency Simulator application and how to make it ready for use in one or many devices. </p>
+<p align=" justify"> In this page you will find a tutorial on how do the necessary setup to get the Emergency Simulator up and running. This page does not focus on how to start a simulation session, for that click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/How-to-guide" target="_blank">here.</a>  </p>
 
 ***
 
-**PS: If you want to skip directly to the installation guide, then click [here](#installation-guide).**
+**P.S: If you want to skip directly to the installation guide, then click [here](#installation-guide).**
 
 ## Requirements
 
@@ -93,3 +93,9 @@
 
  **(here will be a gif)**
 
+***
+
+Related pages:
+
+* [How-to guide](How-to-guide)
+* [FAQ](FAQ)
