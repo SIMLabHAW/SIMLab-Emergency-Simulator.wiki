@@ -48,7 +48,7 @@ Related pages:
 
 * [Motivation](Motivation)
 * [Purpose](Purpose)
-* [History](Project-History)
+* [History](Project-history)
 
 <p style="page-break-after: always;">&nbsp;</p>
 
