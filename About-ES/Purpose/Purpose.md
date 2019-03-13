@@ -63,6 +63,6 @@ Related links:
 
 * [Usage](Usage)
 
-* [History](History)
+* [History](History-ES)
 
 <p style="page-break-after: always;">&nbsp;</p>
