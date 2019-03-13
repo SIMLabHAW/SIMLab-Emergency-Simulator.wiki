@@ -62,8 +62,6 @@ The ECG is commonly used to identify cardiac irregularities of any kind.</p>
 <br><i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.50.</i>
 </p>
 
-***
-
 <p align=" justify"> For additional details of the anatomy of the heart, the cardiac conduction system, and to watch an ECG come alive by animation - just follow the links below:  </p>
 
 * [Anatomy of the heart](https://www.youtube.com/watch?v=UMTDmP81mG4)
