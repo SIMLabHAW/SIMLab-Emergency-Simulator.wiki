@@ -101,3 +101,5 @@ Related pages:
 
 * [How-to guide](How-to-guide)
 * [FAQ](FAQ)
+
+<p style="page-break-after: always;">&nbsp;</p>
