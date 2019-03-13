@@ -26,8 +26,6 @@ For more medical information about the ECG, continue reading on [this](ECG-segme
 
 <p align=" justify">An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. This cycle repeats itself with every heartbeat. </p>
 
-## Segments of an ECG
-
 ### P wave
 <p align=" justify">The P wave is the first impulse of an ECG. When the atria are full of blood, the sinoatrial node fires. The generated electrical signals spread throughout the atria and cause them to depolarise. Therefore, the P wave represents the atrial systole contraction pulse. </p>
 
@@ -35,6 +33,8 @@ For more medical information about the ECG, continue reading on [this](ECG-segme
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/P wave.png" title="Source: (Lang and Lang, 2007)" width="350" /> 
 <br><i>Source: Lang, F. and Lang, P. (2007). Basiswissen Physiologie. 2nd ed. Berlin, Heidelberg: Springer Medizin Verlag Heidelberg, p.50.</i>
 </p>
+
+## Segments of an ECG
 
 ### PQ segment
 
