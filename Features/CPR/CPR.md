@@ -9,14 +9,13 @@ For more information about CPR, simply follow one of the links below:
 * [CPR definition in the medical dictionary](https://medical-dictionary.thefreedictionary.com/CPR)
 * [Continuous Chest Compression CPR](https://www.youtube.com/watch?v=Vap7T6LTGV4)
 
-## Trainer View
-
-<p align=" justify">In order to activate the modification of the ECG and etCO<sub>2</sub> wave according to how they would appear in a real CPR, the button on the right of the ECG input fields must be switched on as demonstrated below.</p>
+<p align=" justify">In order to activate the modification of the ECG and etCO<sub>2</sub> wave according to how they would appear in a real CPR, the trainer must switch on the button on the right of the ECG input fields as demonstrated below.</p>
 
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGCPR.gif"/>
 
+<p align=" justify">The image below shows how the resulting etCO<sub>2</sub> waveform is modified from the trainee's point of view.</p>
 
-
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2_CPR.gif"/>
 
 
 ***
