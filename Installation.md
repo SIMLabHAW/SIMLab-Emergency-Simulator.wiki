@@ -51,7 +51,7 @@
 <p align=" justify"> <b> Steps for trainer's device: </b> </p>
 
 
-<p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator.</a> </p>
+<p align=" justify"> 1)Clone the <a href="add link" target="_blank">Emergency Simulator</a> code and download it as .zip file. </p>
 
 **GIFS WILL BE ADDED.**
 
