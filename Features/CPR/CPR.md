@@ -11,12 +11,12 @@ For more information about CPR, simply follow one of the links below:
 
 <p align=" justify">In order to activate the modification of the ECG and etCO<sub>2</sub> wave according to how they would appear in a real CPR, the trainer must switch on the button on the right of the ECG input fields as demonstrated below.</p>
 
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/ECGCPR.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/CPR_on.gif"/>
 
-<p align=" justify">The image below shows how the resulting etCO<sub>2</sub> waveform is modified from the trainee's point of view.</p>
+<p align=" justify">The image below shows how the resulting ECG- and etCO<sub>2</sub> waveforms are modified from the trainee's point of view.</p>
 
-<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2_CPR.gif"/>
-
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/CPR_ECG.gif"/>
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/CPR_EtCO2.gif"/>
 
 ***
 
