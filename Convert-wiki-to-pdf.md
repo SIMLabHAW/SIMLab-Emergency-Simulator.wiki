@@ -10,4 +10,4 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 <p align=" justify">  You can also download a PDF file that was already generated following the procedure shown in this tutorial. Please beware that the file might outdated if further changes to the wiki were done after this PDF was generated. </b> </p>
 
-*  To download the PDF file, click [here](). (File created on dd/mm/yy)
+*  To download the PDF file, click [here](Home.pdf). (File created on dd/mm/yy)
