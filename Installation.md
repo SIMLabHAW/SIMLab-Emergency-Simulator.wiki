@@ -1,4 +1,4 @@
-<p align=" justify"> In this page you will find a tutorial on how do the necessary setup to get the Emergency Simulator up and running. This page does not focus on how to start a simulation session, for that click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/How-to-guide" target="_blank">here.</a>  </p>
+<p align=" justify"> In this page you will find a tutorial on how do the necessary setup to get the Emergency Simulator ready to use. This page does not focus on how to start a simulation session, for that click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/How-to-guide" target="_blank">here.</a>  </p>
 
 ***
 
