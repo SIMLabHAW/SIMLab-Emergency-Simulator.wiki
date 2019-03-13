@@ -14,3 +14,4 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 <p align=" justify"> <i> Warning: To generate better-looking PDF files, this tutorial shows some tweaks and changes to the wiki files, which are necessary because the tool used has some limitations.  Nevertheless, it is still possible to generate a PDF without doing any tweak or changes mentioned here, but it will look 'less good'. </i> </p>
 
+<p style="page-break-after: always;">&nbsp;</p>
