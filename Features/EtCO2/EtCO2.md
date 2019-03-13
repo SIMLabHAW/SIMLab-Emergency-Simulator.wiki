@@ -38,3 +38,4 @@ The simulation of the trainee's view is shown below.
 Related pages:
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
 * [SpO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/spo2)
+<p style="page-break-after: always;">&nbsp;</p>
