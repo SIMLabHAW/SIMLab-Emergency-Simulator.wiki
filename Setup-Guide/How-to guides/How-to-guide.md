@@ -8,3 +8,7 @@ text.
 
 ## How to erase previous login names
 
+
+***
+
+<p style="page-break-after: always;">&nbsp;</p>
