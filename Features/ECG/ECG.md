@@ -26,8 +26,6 @@ For more medical information about the ECG, continue reading on [this](ECG-segme
 
 <p align=" justify">An ECG is a composite recording of all the action potentials produced by the nodes and cells of the myocardium. Each wave or segment of the ECG corresponds to an event of the cardiac electric cycle. This cycle repeats itself with every heartbeat. </p>
 
-***
-
 ## Segments of an ECG
 
 ### P wave
