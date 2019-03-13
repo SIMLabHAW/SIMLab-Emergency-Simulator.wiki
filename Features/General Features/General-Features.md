@@ -75,3 +75,5 @@ Related pages:
 * [Features](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features)
 * [Pathologies](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies)
 * [CPR](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR)
+
+<p style="page-break-after: always;">&nbsp;</p>
