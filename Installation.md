@@ -47,8 +47,6 @@
 
 <p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. For the following guide, it is considered that the trainer and trainee are using different devices. It can also be, albeit not usual, that only one device is used for the entirely simulation (e.g. trainer and trainee on the same device). In this case, the procedure to get the ES running is the same, but the setup part meant for the trainee's device is/p>
 
-### Standard setup
-<p align=" justify"> The standard setup considers that one device is used for the trainer and the other (or others) for the trainee(s). </p>
 
 <p align=" justify"> <b> To be done on the device used by the trainer: </b> </p>
 
