@@ -86,12 +86,14 @@ For more information on the AV block 3, follow the links below:
 </p>
 
 ## ST Elevation
-<p align=" justify">
+<p align=" justify">ST elevation is a pathology whereby the ST segment of an ECG is abnormally high above the baseline. 
 </p>
 
 For more information on ST elevation, follow the links below:
+* [an overview of ST elevation](https://litfl.com/st-segment-ecg-library/)
+* [ST elevation song](https://www.youtube.com/watch?v=PmWtAnlgDrs)
 
-<p align=" justify">When ST elevation is selected in the trainer view of the ES,
+<p align=" justify">When ST elevation is selected in the trainer view of the ES, all input values remain the same as in a healthy sinus rhythm. Solely the ECG signal changes to a signal with an elevated ST signal.
 </p>
 
 <p align="center">
