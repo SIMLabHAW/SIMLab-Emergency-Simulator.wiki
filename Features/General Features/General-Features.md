@@ -19,6 +19,13 @@ At the top of the trainer's view the following toolbar is displayed.
 
 <p align=" justify">In order to confirm and subsequently simulate any adaptions to the signal, every change must be confirmed by pushing the blue "OK"-button.</p>
 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_bottom.png" title="bottom toolbar of the trainer view">
+
+
+<p><img border="0" align="left" src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/Post-shock_Pathology.png" title="pathology dropdown menu" width="150"><p align=" justify"> explanatory text
+<br><br><br><br><br><br></p></p>
+
+
 ## Trainee view
 <p align=" justify"> At the bottom of the trainee's view a toolbar with several different adjustment options is displayed. The functions of the individual components are explained in the following table respectively. </p>
 
