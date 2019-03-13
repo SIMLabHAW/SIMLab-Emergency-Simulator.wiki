@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Setup**](Setup-Guide) » [**How-to guides**](How-to-guide)
+#### [**Home**](Home-page) » [**Setup**](Setup-Guide) » [**How-to guides**](How-to-guide)
 
 ***
 
