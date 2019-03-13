@@ -105,3 +105,4 @@ For more information on ST elevation, follow the links below:
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
 * [CPR](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/cpr)
+<p style="page-break-after: always;">&nbsp;</p>
