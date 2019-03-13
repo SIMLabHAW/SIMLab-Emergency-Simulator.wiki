@@ -5,12 +5,13 @@
 
 ## 🐛 Bug history
 
-<p align=" justify"> Reporting a bug is easy and straightforward. Write us an email with the following information related to the found bug: </p>
+
+<p align=" justify"> To report a bug please use the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/issues">issues page</a> from github and create an issue. In case you have no writing rights to the issue page, you can also write us an email with the following information related to the found bug: </p>
  
 * Where found (which part of the ES did you find the bug ? e.g. ECG curve)
 * Description (please describe how did you find the bug and what the bug is)
  
-<p align=" justify"> Once your bug has been reported, our team will add it to the following table. The table will serve as a reference to all reported bugs and one of the following status will be attributed to it: 
+<p align=" justify"> Once your bug has been reported it will be visible on the github <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/issues">issues page</a>. You can also check following table for an overview of the reported bugs. The status of issue reported will be as follows:
 
 * Reported (bug has been reported and will be analyzed as soon as possible)
 * Verifying (bug is currently under analysis of one of our developers)
