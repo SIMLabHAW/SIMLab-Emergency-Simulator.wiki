@@ -45,12 +45,12 @@
 
 ## Installation guide
 
-<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. </p>
+<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. For the following guide, it is considered that the trainer and trainee are using different devices. It can also be, albeit not usual, that only one device is used for the entirely simulation (e.g. trainer and trainee on the same device). In this case, the procedure to get the ES running is the same, but the setup part meant for the trainee's device is/p>
 
 ### Standard setup
 <p align=" justify"> The standard setup considers that one device is used for the trainer and the other (or others) for the trainee(s). </p>
 
-<p align=" justify">  To be done on the device used by the trainer: </p>
+<p align=" justify"> <b> To be done on the device used by the trainer: </b> </p>
 
 
 <p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator.</a> </p>
@@ -86,8 +86,10 @@
 
 **GIFS WILL BE ADDED.**
 
-<p align=" justify">  To be done by each trainee: </p>
+<p align=" justify"> </b>  To be done on the device of each trainee: </b> </p> 
 
-<p align=" justify"> For the trainee to connect, it is only required to know what is the local IP address of the device running XAMPP (i.e. the trainer's device). Having this information, simply open the browser and type in ('IP Address'/esim).
+<p align=" justify"> For the trainee(s) to connect with the trainer from a different device, it is only required to know what is the local IP address of the device running XAMPP (i.e. the trainer's device). Having this information, open the browser and type in ('trainer_ip_address'/esim).
 
 **GIFS WILL BE ADDED.**
+
+
