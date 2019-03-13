@@ -59,3 +59,5 @@ Related pages:
 
 * [Features](Features)
 * [ECG](ECG)
+
+<p style="page-break-after: always;">&nbsp;</p>
