@@ -11,7 +11,7 @@
 * Where found (which part of the ES did you find the bug ? e.g. ECG curve)
 * Description (please describe how did you find the bug and what the bug is)
  
-<p align=" justify"> Once your bug has been reported it will be visible on the github <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/issues">issues page</a>. You can also check following table for an overview of the reported bugs. The status of issue reported will be as follows:
+<p align=" justify"> Once your bug has been reported it will be visible on the github <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/issues">issues page</a>. You can also check following table for an overview of the reported bugs. The status of the issue reported will be as follows:
 
 * Reported (bug has been reported and will be analyzed as soon as possible)
 * Verifying (bug is currently under analysis of one of our developers)
