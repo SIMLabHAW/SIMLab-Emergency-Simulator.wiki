@@ -5,7 +5,7 @@
 
 ## Emergency Simulator
 
-#### [**Home**](Home) » [**Details**](Project-details) » [**Contribute**](Contribute) » [**Reporting a bug**](Reporting-a-bug)
+#### [**Home**](Home-page) » [**Details**](Project-details) » [**Contribute**](Contribute) » [**Reporting a bug**](Reporting-a-bug)
 
 ***
 
