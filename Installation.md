@@ -11,7 +11,7 @@
 ### 1) Devices 
 
 
-<p align=" justify">  To run the ES you will need a device capable of functioning as a server, which in most applications translates to <i> computers </i> or <i> laptops </i> - although mobile phones are technically also capable of doing it.  </p>
+<p align=" justify">  To run the ES you will need a device capable of functioning as a server, which in most applications translates to <i> computers </i> or <i> laptops. </i> </p>
 
 <p align=" justify"> Despite being possible to operate the ES using a single device, for most cases a second device is also required, since the <i> first device will be used for the trainer and the second device for the trainee </i>. Of course, it is also possible to have multiple trainees, in that case, more than two devices are required. </p>
 
