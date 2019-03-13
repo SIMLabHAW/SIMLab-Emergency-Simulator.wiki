@@ -42,5 +42,5 @@ Related pages:
 
 * [Background](Background)
 * [Purpose](Purpose)
-* [History](History)
+* [History](Project-history)
 <p style="page-break-after: always;">&nbsp;</p>
