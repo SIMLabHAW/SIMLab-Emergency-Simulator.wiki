@@ -47,9 +47,7 @@
 
 <p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. For the following guide, it is considered that the trainer and trainee are using different devices. </p>
 
-
 <p align=" justify"> <b> Steps for trainer's device: </b> </p>
-
 
 <p align=" justify"> 1) Clone the <a href="add link" target="_blank">Emergency Simulator</a> code and download it as .zip file. </p>
 
@@ -79,15 +77,19 @@
 
  **(here will be a gif)**
 
+
 <p align=" justify"> 8) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
 
 **(here will be a gif)**
 
-<p align=" justify"> Extra) For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
+
+<p align=" justify"> <b> PS: if the trainer and trainee are using the same device, this additional step is not required: </b> </p>
+
+<p align=" justify"> For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
  **(here will be a gif)**
 
-<p align=" justify"> <b> Steps for the trainee's device: </b> </p> 
+<p align=" justify"> <b> Steps for the trainee's device (only required if the trainee is using a different device than the trainer):  </b> </p> 
 
 <p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser and type in <i> server_ip_address/esim. </i> </p>
 
