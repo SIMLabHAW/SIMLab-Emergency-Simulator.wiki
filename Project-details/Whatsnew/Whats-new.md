@@ -105,3 +105,5 @@ Click [here](Pathologies) to see more about the new and the other pathologies pr
 Related pages:
 
 * [Features](Features)
+
+<p style="page-break-after: always;">&nbsp;</p>
