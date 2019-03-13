@@ -20,7 +20,7 @@
 |![users]                    |![help]                          |![tools]                       |![database]              |
 |:--------------------------:|:-------------------------------:|:-----------------------------:|:-----------------------:|
 |**[About ES](About-ES)**|**[Details](Project-details)**|**[Setup](Setup-Guide)**|**[Documentation](ES-Documentation)**|
-|Emergency Simulator introduction  | Learn more about the project, see what is new and learn how to contribute | Installation, how-to guide and FAQ | Detailed technical documentation about ES code and features|
+|Emergency Simulator introduction  | Learn more about the project, see what is new and learn how to contribute | Installation, how-to guides and FAQ | Detailed technical documentation about ES code and features|
 
 **Want to have this wiki as a PDF file?**  Simply follow the instructions of [this](Convert-wiki-to-pdf) page.
 
