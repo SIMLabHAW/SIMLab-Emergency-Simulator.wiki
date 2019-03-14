@@ -2,7 +2,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 ***
 
-## How to create a session 
+## How to start a session
 
 <p align=" justify"> Creating a training session in the ES is very simple. This guide is for training sessions using different devices for the trainer and the trainee(s).
 
