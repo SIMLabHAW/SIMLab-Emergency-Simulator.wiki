@@ -11,10 +11,8 @@
 
 ### Content:
 
-* [Item 1](#item-1)
-* [Item 2](#item-2)
-* [Item 3](#item-3)
-
+* [Requirements](#requirements)
+* [Installation guide](#installation-guide)
 
   
 
