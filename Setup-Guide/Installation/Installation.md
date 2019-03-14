@@ -63,7 +63,14 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/rename_esim2.gif" /> 
 </p>
 
-<p align=" justify"> 3) <a href="https://www.apachefriends.org/de/index.html" target="_blank">Download</a> and install XAMPP. </p>
+<p align=" justify"> 3) <a href="https://www.apachefriends.org/download.html" target="_blank">Download</a> and install XAMPP. </p>
+
+* For Windows:
+
+* For Linux:
+
+* For Mac:
+
 
 * To install, simply open the downloaded installer and follow the installation wizard (just click next in all options).
 
