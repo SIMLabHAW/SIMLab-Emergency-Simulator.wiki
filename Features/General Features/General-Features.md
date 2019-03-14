@@ -20,6 +20,9 @@ At the top of the trainer's view the following toolbar is displayed.
 At the bottom of the trainer's view the following toolbar is displayed.
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_bottom.png" title="bottom toolbar of the trainer view">
 
+<p align=" justify">The left part of the bottom toolbar automatically documents all trainer activities in the Emergency Simulator together with a time stamp of the modification. Comments can be added by writing in the provided text box and confirming the entry by pushing "Submit". The resulting protocol can be printed by selecting the "Print Session"-button in the top right corner of the display. 
+
+<p align=" justify">The top right box of the bottom toolbar highlighted in red font, indicates the settings of the non-invasive blood pressure (NIBP). The simulation must be turned on by activating the switch on the left hand side of the framed box. The values can be set manually by entering the numbers directly or by using the arrows on the right side of the input field. Once the trainee measures the NIBP, the selected values are displayed in the trainee view accordingly. </p>
 
 <p align=" justify">In order to confirm and subsequently simulate any adaptions to the signal, every change must be confirmed by pushing the blue "OK"-button.</p>
 
