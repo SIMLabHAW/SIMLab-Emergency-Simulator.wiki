@@ -17,10 +17,21 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 <p align=" justify"> 1) Download <a href="https://git-scm.com/downloads">Git.</a> </p>
 
 
-<p align=" justify"> 2) Install Git
+<p align=" justify"> 2) Install Git </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/git_install.gif" alt="centered image" /> 
 </p>
+
+<p align=" justify"> 3) Open command window:</p> 
+
+* For Windows users type 'command prompt' in the windows search 
+* For Mac users open the 'Terminal' application 
+
+<p align=" justify"> 4) Install the Wkhtmltopdf tool for converting the wiki to html. For that, type the following in the command prompt: </p>
+
+> npm install -g github-wikito-converter
+
+<p align=" justify"> 5) 
 
 <p style="page-break-after: always;">&nbsp;</p>
