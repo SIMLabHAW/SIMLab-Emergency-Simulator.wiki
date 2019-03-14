@@ -25,7 +25,7 @@
 
 ## Team
 
-Designers (wiki & website):
+Wiki designers:
 - Alexandre H. Mendes
 - Katrin Rowe
 
