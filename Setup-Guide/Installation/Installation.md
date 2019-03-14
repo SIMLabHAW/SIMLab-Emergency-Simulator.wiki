@@ -57,19 +57,17 @@
 
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
 
-<p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  </p>
+<p align=" justify"> 3) <a href="https://www.apachefriends.org/de/index.html" target="_blank">Download</a> and install XAMPP. </p>
 
-<p align=" justify"> 4) Install XAMPP  </p>
+<p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
 
-<p align=" justify"> 5) After installation, open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
+<p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' (from step 2) and paste into the 'htdocs' folder. </p>
 
-<p align=" justify"> 6) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
-
-<p align=" justify"> 7) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
+<p align=" justify"> 6) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
  **(here will be a gif)**
 
-<p align=" justify"> 8) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
+<p align=" justify"> 7) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
 
 **(here will be a gif)**
 
