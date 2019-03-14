@@ -20,6 +20,8 @@ For more information on end tidal capnography, just follow these links:
 ***
 
 ## Implementation of the Simulation of EtCO<sub>2</sub> 
+<p align=" justify">The etCO<sub>2</sub> simulation in the Emergency Simulator can be modified or controlled depending on whether the user is logged in as trainer or trainee respectively. Therefore, the user-interface between the two roles vary. The specific set of parameters benefit both, the educational and learning experience provided by the software.</p>
+
 ### Trainer view
 <p align=" justify">The trainer has many options to modify the simulation of the EtCO<sub>2</sub> displayed on the trainee's screen. In order to initiate the simulation for the trainee, the switch on the left hand side of the diagram must be switched on as demonstrated below.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/EtCO2trainer.gif"/>
