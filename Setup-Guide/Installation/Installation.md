@@ -73,6 +73,8 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_installation.PNG" /> 
 </p>
 
+* **OBS: For Mac users, it is recommended not to use a Virtual Machine but a XAMPP version for MacOS.**
+
 &nbsp;
 
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs) and paste the Emergency Simulator folder 'esim' into it. </p>
