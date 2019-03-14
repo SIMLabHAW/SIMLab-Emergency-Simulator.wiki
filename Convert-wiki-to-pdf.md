@@ -47,7 +47,7 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 > gwtc SIMLab-Emergency-Simulator.wiki
 
-<p align=" justify"> 8) After step 7, a html document will have been created in the same folder as step the cloned wiki. Now go to <a href="https://html2pdf.com/">this website</a> and upload the html file created (probably named 'Documentation.html'). </p>
+<p align=" justify"> 8) After step 7, a html document will have been created in the same folder as the cloned wiki. Go to <a href="https://html2pdf.com/">this website</a> and upload the html file (probably named 'Documentation.html'). </p>
 
 <p align=" justify"> 9) Once the html document is uploaded to the website, it will convert to PDF. Simply click on it to download the PDF file. </p>
 
