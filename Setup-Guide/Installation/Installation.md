@@ -55,8 +55,6 @@
 
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
 
-**(here will be a gif)**
-
 <p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  </p>
 
  **(here will be a gif)**
@@ -66,34 +64,25 @@
 **(here will be a gif)**
 
 <p align=" justify"> 5) After installation, open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
- 
-**(here will be a gif)**
 
 <p align=" justify"> 6) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
-
- **(here will be a gif)**
 
 <p align=" justify"> 7) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
  **(here will be a gif)**
 
-
 <p align=" justify"> 8) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page. <b>PS: ensure the browser is up-to-date. </b></p> 
 
 **(here will be a gif)**
-
 
 <p align=" justify"> <b> PS: if the trainer and trainee are using the same device, the following step is not required. </b> </p>
 
 <p align=" justify"> For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
- **(here will be a gif)**
 
 <p align=" justify"> <b> Steps for the trainee's device (only required if the trainee is using a different device than the trainer):  </b> </p> 
 
-<p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser and type in <i> server_ip_address/esim. </i> </p>
-
- **(here will be a gif)**
+<p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type in <i> server_ip_address/esim. </i> </p>
 
 ***
 
