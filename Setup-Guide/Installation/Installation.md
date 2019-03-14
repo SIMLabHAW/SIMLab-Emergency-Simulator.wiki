@@ -57,8 +57,6 @@
 
 <p align=" justify"> 3) Download <a href="https://www.apachefriends.org/de/index.html" target="_blank">XAMPP</a>  </p>
 
- **(here will be a gif)**
-
 <p align=" justify"> 4) Install XAMPP  </p>
 
 **(here will be a gif)**
