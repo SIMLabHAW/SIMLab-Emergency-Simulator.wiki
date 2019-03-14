@@ -15,7 +15,7 @@
 * [Code adaptations](#code-adaptations)
 * [Testing](#testing)
 * [Wiki documentation](#wikidocumentation)
-* [New ideas](#💡)
+* [New ideas](#new-ideas)
 
 
   
