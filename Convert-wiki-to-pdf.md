@@ -17,7 +17,7 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 <p align=" justify"> 2) Install Git </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/git_install.gif" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/git_install2.gif" alt="centered image" /> 
 </p>
 
 <p align=" justify"> 3) Open command window:</p> 
