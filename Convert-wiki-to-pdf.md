@@ -37,11 +37,20 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 > git clone https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator.wiki.git
 
 
-<p align=" justify"> 6) After step 5, a folder named 'SIMLab-Emergency-Simulator.wiki' will have been created in the same directory as shown in the command prompt line.
+<p align=" justify"> 6) After step 5, a folder named 'SIMLab-Emergency-Simulator.wiki' will have been created in the directory shown in the command prompt line. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/command_prompt.PNG" alt="centered image" /> 
 </p>
+
+<p align=" justify"> 7) In the command prompt convert the wiki to a html document, by typing: </p>
+
+> gwtc SIMLab-Emergency-Simulator.wiki
+
+<p align=" justify"> 8) After step 7, a html document will have been created in the same folder as step the cloned wiki. Now go to <a href="https://html2pdf.com/">this website</a> and upload the html file created (probably named 'Documentation.html'). </p>
+
+<p align=" justify"> 9) Once the html document is uploaded to the website, it will convert to PDF. Simply click on it to download the PDF file. </p>
+
 
 
 <p style="page-break-after: always;">&nbsp;</p>
