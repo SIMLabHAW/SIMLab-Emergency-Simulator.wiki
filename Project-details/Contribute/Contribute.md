@@ -6,7 +6,7 @@
 
 <p align=" justify"> Many features were included in the current version of the Emergency Simulator. However, there are still open ideas that could be implemented or extended, which you can find <a href=" https://docs.google.com/spreadsheets/d/1kEWTkjUGEv1Msgwj1EuNwlg2URnYAXst4ZItrPl_gXs/edit?usp=sharing">here</a>. </p>
 
-## 🔧  &nbsp; Code adaptations
+## Code adaptations
 
 <p align=" justify"> Based on the current <a href="https://githelge.github.io/es_doc/">code documentation</a> you can assist further development of the software by performing code adaptations, such as: </p>
 
