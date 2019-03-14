@@ -57,6 +57,11 @@
 
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/rename_esim.gif" /> 
+</p>
+
+
 <p align=" justify"> 3) <a href="https://www.apachefriends.org/de/index.html" target="_blank">Download</a> and install XAMPP. </p>
 
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
