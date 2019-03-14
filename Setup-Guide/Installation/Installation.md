@@ -51,7 +51,9 @@
 
 <p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator" target="_blank">Emergency Simulator</a> code as a .zip file. </p>
 
-**(here will be a gif)**
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
+</p>
 
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
 
