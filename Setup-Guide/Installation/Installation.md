@@ -55,6 +55,8 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
 </p>
 
+&nbsp;
+
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-1.0' to 'esim'. </p>
 
 <p align="center">
@@ -65,10 +67,13 @@
 
 * To install simply open the downloaded file (e.g. xampp-windows-x64-7.3.2-2-VC15-installer) and follow the installation wizard (just click next in all options).
 
+&nbsp;
+
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_installation.PNG" /> 
 </p>
 
+&nbsp;
 
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs) and paste the Emergency Simulator folder 'esim' into it. </p>
 
@@ -76,15 +81,21 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/copy_esim.gif" /> 
 </p>
 
+&nbsp;
+
 <p align=" justify"> 5) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/run_xampp.gif" /> 
 </p>
 
+&nbsp;
+
 <p align=" justify"> 6) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page.</p> 
 
 **(here will be a gif)**
+
+&nbsp;
 
 <p align=" justify"> For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
