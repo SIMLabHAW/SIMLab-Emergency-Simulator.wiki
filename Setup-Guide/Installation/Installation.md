@@ -65,7 +65,7 @@
 
 <p align=" justify"> 3) <a href="https://www.apachefriends.org/de/index.html" target="_blank">Download</a> and install XAMPP. </p>
 
-* To install simply open the downloaded installer and follow the installation wizard (just click next in all options).
+* To install, simply open the downloaded installer and follow the installation wizard (just click next in all options).
 
 &nbsp;
 
