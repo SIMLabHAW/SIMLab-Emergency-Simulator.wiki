@@ -3,7 +3,7 @@ On this page the simulated pathologies are introduced individually by giving a b
 ***
 
 # Simulated pathologies
-<p align=" justify">The ES provides different pathologies which can be simulated when selected by the trainer. This includes asystole, junctional rhythm, ventricular tachycardia, atrial fibrillation, atrioventricular block (AV block 3), and elevation of the ST segment of the ECG (ST elevation). In order to select and apply one of these simulations, the trainer must open the pathology dropdown menu by clicking the currently displayed signal (default: sinus rhythm) in the upper right and select the regarding pathology. As always, the selection must be confirmed by pressing the blue "OK" button. Regarding the ES training, the immediate treatment of the given pathologies involve high quality CPR and air way management.</p>
+<p align=" justify">The ES provides different pathologies which can be simulated when selected by the trainer. This includes asystole, junctional rhythm, ventricular tachycardia, atrial fibrillation, atrioventricular block (AV block 3), and elevation of the ST segment of the ECG (ST elevation). In order to select and apply one of these simulations, the trainer must open the pathology dropdown menu by clicking the currently displayed signal (default: sinus rhythm) in the upper right and select the regarding pathology. As always, the selection must be confirmed by pressing the blue "OK" button. In addition, COPD can be simulated. Regarding the ES training, the immediate treatment of the given pathologies involve high quality CPR and air way management.</p>
 
 ## Asystole
 <p align=" justify">Asystole is the most serious form of cardiac arrest. Due to the absence of ventricular contractions both electrically and mechanically, the ECG displays no activity. Therefore, Asystole is also referred to as "flat line". This pathology is a lethal heart arrhythmia which requires immediate actions. </p>
@@ -99,6 +99,20 @@ For more information on ST elevation, follow the links below:
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/STElevation.gif" alt="centered image" />
 </p>
+
+## COPD
+<p align=" justify">
+</p>
+
+For more information on ST elevation, follow the links below:
+* [overview of COPD](https://www.mayoclinic.org/diseases-conditions/copd/symptoms-causes/syc-20353679)
+* [COPD explained](https://www.youtube.com/watch?v=T1G9Rl65M-Q)
+
+<p align=" justify"In order to activate the modification of the etCO2 wave according to how it would appear when affected by a COPD, the trainer must switch on the button on the right of the etCO<sub>2</sub> input field as demonstrated below.</p>
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/COPD.gif" alt="centered image" />
+</p>
+
 
 ***
 
