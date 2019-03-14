@@ -98,14 +98,13 @@
 </p>
 
 
-<p align=" justify"> 7) For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
+<p align=" justify"> 7) Now that the ES is up and running the last step is to find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address is necessary for the trainee(s) to connect to the simulation. </p>
 
+### For the trainee's device:
 
-### For the trainee's device :
+<p align=" justify"> Since normally the trainee(s) will connect to the ES from a different device than the trainer's device, the only requirement is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type the following to be directed to the ES login page: </p>
 
-<p align=" justify"> <b> PS: this step is only required if the trainee is using a different device than the trainer.  </b> </p> 
-
-<p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type in <i> server_ip_address/esim. </i> </p>
+> server_ip_address/esim
 
 ***
 
