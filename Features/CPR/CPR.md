@@ -22,6 +22,8 @@ For more information about CPR, simply follow one of the links below:
 
 Related pages: 
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
+* [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/EtCO2)
+* [Pathologies](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies)
 * [Defibrillation](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Defibrillation)
 
 <p style="page-break-after: always;">&nbsp;</p>
