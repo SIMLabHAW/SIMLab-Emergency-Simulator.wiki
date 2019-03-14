@@ -32,6 +32,16 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 > npm install -g github-wikito-converter
 
-<p align=" justify"> 5) 
+<p align=" justify"> 5) Clone the SIMLAB-Emergency-Simulator wiki repository, by typing the following in the command prompt: </p>
+
+> git clone https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator.wiki.git
+
+
+<p align=" justify"> 6) After step 5, a folder named 'SIMLab-Emergency-Simulator.wiki' will have been created in the same directory as shown in the command prompt line.
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/command_prompt.PNG" alt="centered image" /> 
+</p>
+
 
 <p style="page-break-after: always;">&nbsp;</p>
