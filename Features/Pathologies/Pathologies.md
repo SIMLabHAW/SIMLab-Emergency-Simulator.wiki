@@ -108,7 +108,7 @@ For more information on ST elevation, follow the links below:
 * [overview of COPD](https://www.mayoclinic.org/diseases-conditions/copd/symptoms-causes/syc-20353679)
 * [COPD explained](https://www.youtube.com/watch?v=T1G9Rl65M-Q)
 
-<p align=" justify">In order to activate the modification of the etCO<sub>2</sub> wave according to how it would appear when affected by a COPD, the trainer must switch on the button on the right of the etCO<sub>2</sub> input field as demonstrated below.</p>
+<p align=" justify">In order to activate the modification of the etCO<sub>2</sub> wave according to how it would appear when affected by a COPD, the trainer must switch on the button on the right of the etCO<sub>2</sub> input field as demonstrated below. The signal is adapted immediately.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/COPD.gif" alt="centered image" />
@@ -122,3 +122,5 @@ Related pages:
 * [EtCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/EtCO2)
 * [SPO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/SPO2)
 * [CPR and Defibrillation](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR-and-Defibrillation)
+
+<p style="page-break-after: always;">&nbsp;</p>
