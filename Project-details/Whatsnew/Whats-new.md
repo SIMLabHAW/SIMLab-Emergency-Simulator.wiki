@@ -98,7 +98,7 @@ To get an overview of the alarms configuration, click [here](General-Features).
 * AV Block 3
 * ST Elevation
 
-Click [here](Pathologies) to see more about the new and the other pathologies present in the ES.
+Click [here](Pathologies) to see more about the pathologies present in the ES.
 
 ***
 
