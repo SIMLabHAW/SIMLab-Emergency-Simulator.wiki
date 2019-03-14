@@ -10,12 +10,9 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 ## Convert wiki to PDF tutorial
 
-<p align=" justify"> Converting a github wiki to a PDF file is not a trivial process, there are some different ways of doing it, each of them a little bit different than each other and rather complicated at times. However, to facilitate this process for you, we put together a tutorial that exemplifies this procedure in the simplest form we could find. </p> 
-
-<p align=" justify"> <i> Warning: To generate better-looking PDF files, this tutorial shows some tweaks and changes to the wiki files, which are necessary because the tool used has some limitations.  Nevertheless, it is still possible to generate a PDF without doing any tweak or changes mentioned here, but it will look 'less good'. </i> </p>
+<p align=" justify"> Converting a github wiki to a PDF file is not a trivial process, there are different ways of doing it, each a little bit different than each other and rather complicated at times. However, to facilitate this procedure for you, we put together a tutorial that exemplifies this procedure in the simplest form we could find. </p> 
 
 <p align=" justify"> 1) Download <a href="https://git-scm.com/downloads">Git.</a> </p>
-
 
 <p align=" justify"> 2) Install Git </p>
 
