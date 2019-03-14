@@ -35,6 +35,7 @@ For more information on defibrillation, simply follow one of the links below:
 
 ## Trainee view
 <p align=" justify"></p>
+
 ***
 
 Related pages: 
