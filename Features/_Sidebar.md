@@ -15,6 +15,7 @@
 * [EtCO<sub>2</sub>](EtCO2)
 * [Pathologies](Pathologies)
 * [CPR](CPR)
+* [Defibrillation](Defibrillation)
 
 
 

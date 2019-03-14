@@ -26,10 +26,6 @@ Click [here](EtCO2) to get an overview of capnography (waveform of etCO<sub>2</s
 Click [here](Pathologies) to take a look closer look at the simulatable pathologies.
 
 
-## CPR
+## CPR and Defibrillation
 
-Click [here](CPR) to find out more about what the CPR features influence.
-
-## Defibrillation
-
-Click [here](Defibrillation) to find out more about what simulation options are provided regarding defibrillation and how these features influence the given parameters.
+Click [here](CPR-and-Defibrillation) to find out more about what the CPR features influence.
