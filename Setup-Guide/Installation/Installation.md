@@ -45,7 +45,7 @@
 
 ## Installation guide
 
-<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. For the following guide, it is considered that the trainer and trainee are using different devices. </p>
+<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices.  </p>
 
 <p align=" justify"> <b> Steps for trainer's device: </b> </p>
 
