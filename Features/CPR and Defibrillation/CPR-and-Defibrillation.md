@@ -1,4 +1,4 @@
-On this page the simulation of the cardiopulmonary resuscitation (CPR) mode is explained in further detail.
+On this page the simulation of the cardiopulmonary resuscitation (CPR) mode is explained in further detail together with the provided options for defibrillation training.
 
 ***
 
