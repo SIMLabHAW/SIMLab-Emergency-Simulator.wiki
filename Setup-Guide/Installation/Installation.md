@@ -59,8 +59,6 @@
 
 <p align=" justify"> 4) Install XAMPP  </p>
 
-**(here will be a gif)**
-
 <p align=" justify"> 5) After installation, open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
 
 <p align=" justify"> 6) Copy the Emergency Simulator folder 'esim' and paste into the 'htdocs' folder. </p>
