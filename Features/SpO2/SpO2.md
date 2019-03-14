@@ -24,6 +24,8 @@ On this page, the peripheral/pulseoxymetric oxygen saturation (SPO<sub>2</sub>) 
 ***
 
 ## Implementation of the Simulation of SPO<sub>2</sub> 
+Depending on whether being logged on to the Emergency Simulator as trainer or trainee, the provided user-interfaces vary since both of the roles follow different interests when using the software. The specific sets of parameters regarding SPO<sub>2</sub> can be modified or controlled in order to achieve the best experience out of the simulation.
+
 ### Trainer view
 <p align=" justify">The Trainer has several options to adjust the SPO<sub>2</sub> waveform. In order to turn on the simulation of SPO<sub>2</sub> displayed on the trainee's screen, the button to its left must be operated as demonstrated below.</p>
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/SPO2trainer.gif"/>
