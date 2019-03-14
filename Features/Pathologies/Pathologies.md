@@ -86,7 +86,7 @@ For more information on the AV block 3, follow the links below:
 </p>
 
 ## ST Elevation
-<p align=" justify">ST elevation is a pathology whereby the ST segment of an ECG is abnormally high above the baseline. 
+<p align=" justify">ST elevation is a pathology whereby the ST segment of an ECG is abnormally high above the baseline. The causes vary from myocardial infarction to ventricle paced rhythm.
 </p>
 
 For more information on ST elevation, follow the links below:
@@ -101,10 +101,10 @@ For more information on ST elevation, follow the links below:
 </p>
 
 ## COPD
-<p align=" justify">
+<p align=" justify">Chronic pulmonary disease or COPD which complicates the breathing activity. It is a long-term disease which often gets worse over time and is characterised by inflammation and severe limitation of airflow passing through the lungs. 
 </p>
 
-For more information on ST elevation, follow the links below:
+For more information on COPD, follow the links below:
 * [overview of COPD](https://www.mayoclinic.org/diseases-conditions/copd/symptoms-causes/syc-20353679)
 * [COPD explained](https://www.youtube.com/watch?v=T1G9Rl65M-Q)
 
