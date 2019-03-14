@@ -26,9 +26,7 @@ At the bottom of the trainer's view the following toolbar is displayed.
 
 <p align=" justify">The top right box of the bottom toolbar highlighted in red font, indicates the settings of the non-invasive blood pressure (NIBP). The simulation must be turned on by activating the switch on the left hand side of the framed box. The values can be set manually by entering the numbers directly or by using the arrows on the right side of the input field. Once the trainee measures the NIBP, the selected values are displayed in the trainee view accordingly. </p>
 
-
-
-
+<p align=" justify">The bottom right box of the bottom toolbar provides modification options regarding the defibrillation settings: a post-shock pathology can be selected and accompanying parameters can be specified. In addition, the defibrillation energy threshold can be preset as well. More information about the implied simulation options can be found on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR-and_Defibrillation">CPR and Defibrillation</a> page. </p>
 
 ## Trainee view
 <p align=" justify"> At the bottom of the trainee's view a toolbar with several different adjustment options is displayed. The functions of the individual components are explained in the following table respectively. </p>
