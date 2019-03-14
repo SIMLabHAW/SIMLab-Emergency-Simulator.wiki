@@ -74,7 +74,9 @@
 
 <p align=" justify"> 5) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
- **(here will be a gif)**
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/run_xampp.gif" /> 
+</p>
 
 <p align=" justify"> 6) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page.</p> 
 
