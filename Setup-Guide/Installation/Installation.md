@@ -47,7 +47,7 @@
 
 <p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices.  </p>
 
-<p align=" justify"> <b> Steps for trainer's device: </b> </p>
+### For the trainer's device:
 
 <p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code.</p>
 
@@ -101,7 +101,9 @@
 <p align=" justify"> 7) For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
 
-<p align=" justify"> <b> Steps for the trainee's device (only required if the trainee is using a different device than the trainer):  </b> </p> 
+### For the trainee's device :
+
+<p align=" justify"> <b> PS: this step is only required if the trainee is using a different device than the trainer.  </b> </p> 
 
 <p align=" justify"> Since the trainee(s) will connect to the ES from a device different than the trainer's device, the only requirement, as previously stated, is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type in <i> server_ip_address/esim. </i> </p>
 
