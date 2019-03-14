@@ -31,9 +31,10 @@ For more information on defibrillation, simply follow one of the links below:
 * [overview of defibrillation](https://patient.info/doctor/defibrillation-and-cardioversion)
 
 ## Trainer view
+<p align=" justify">When using the ES, the trainer has the option to select the post-shock pathology simulated for the trainee as described on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/General-features">General Features</a> page. If the provided default parameters do not suffice, adaptions can be made manually by clicking the gear wheel next to the post-shock pathology. Thereby, a pop-up menu opens up which provides the option to specify the values individually. In addition, the targeted defibrillation threshold can be adjusted by the trainer in 50 J increments. </p>
 
 ## Trainee view
-
+<p align=" justify"></p>
 ***
 
 Related pages: 
