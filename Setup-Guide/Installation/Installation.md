@@ -55,7 +55,7 @@
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
 </p>
 
-<p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-master' to 'esim'. </p>
+<p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-1.0' to 'esim'. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/rename_esim.gif" /> 
