@@ -102,9 +102,11 @@
 
 ### For the trainee's device:
 
-<p align=" justify"> Since normally the trainee(s) will connect to the ES from a different device than the trainer's device, the only requirement is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type the following to be directed to the ES login page: </p>
+<p align=" justify"> Normally the trainee(s) will connect to the ES from a different device than the trainer's device. Therefore, the only requirement is to know what is the local IP address of the server running the ES. Having this information, open the browser of choice and type <i>server_ip_address/esim</i> to be directed to the ES login page: </p>
 
-> server_ip_address/esim
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in_ip.gif" /> 
+</p>
 
 ***
 
