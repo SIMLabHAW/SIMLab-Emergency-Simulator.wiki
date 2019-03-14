@@ -91,7 +91,7 @@
 
 &nbsp;
 
-<p align=" justify"> 6) Open your browser and type in <i> localhost/esim </i>, you will be in the Emergency Simulator logon page.</p> 
+<p align=" justify"> 6) Open your browser and type in <i> localhost/esim </i>, you will be directed to the Emergency Simulator login page.</p> 
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in.gif" /> 
