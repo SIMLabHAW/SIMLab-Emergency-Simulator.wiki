@@ -74,6 +74,6 @@ For information on the CPR functions, continue reading <a href="https://github.c
 Related pages:
 * [Features](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features)
 * [Pathologies](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies)
-* [CPR](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR)
+* [CPR and Defibrillation](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR-and-Defibrillation)
 
 <p style="page-break-after: always;">&nbsp;</p>
