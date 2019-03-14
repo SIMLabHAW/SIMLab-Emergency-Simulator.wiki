@@ -24,6 +24,12 @@ For more information about CPR, simply follow one of the links below:
 
 # Defibrillation
 
+<p align=" justify">CPR often includes defibrillation as an important step. This is a medical technique which is applied in emergency cases where the patient suffers from life-threatening arrhythmias with no pulse such as ventricular fibrillation and ventricular tachycardia. It is also used in less urgent cases which require the reversion of the heart's rhythm back to a healthy sinus rhythm as for example atrial fibrillation. </p>
+
+For more information on defibrillation, simply follow one of the links below:
+* [defibrillation according to the medical dictionary](https://medical-dictionary.thefreedictionary.com/defibrillation)
+* [overview of defibrillation](https://patient.info/doctor/defibrillation-and-cardioversion)
+
 ## Trainer view
 
 ## Trainee view
