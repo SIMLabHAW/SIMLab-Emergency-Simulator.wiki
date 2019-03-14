@@ -80,8 +80,6 @@
 
 **(here will be a gif)**
 
-<p align=" justify"> <b> PS: if the trainer and trainee are using the same device, the following step is not required. </b> </p>
-
 <p align=" justify"> For the trainee(s) to connect to the ES from a different device, they require the local IP address of the server running the ES (i.e. the local IP address of the trainer's device in this case). To find your local IP address, click <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> </p>
 
 
