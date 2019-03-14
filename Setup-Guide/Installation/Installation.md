@@ -64,6 +64,10 @@
 
 <p align=" justify"> 3) <a href="https://www.apachefriends.org/de/index.html" target="_blank">Download</a> and install XAMPP. </p>
 
+* To install simply open the downloaded file (e.g. xampp-windows-x64-7.3.2-2-VC15-installer) and follow the installation wizard (just click next in all options).
+
+
+
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs). </p>
 
 <p align=" justify"> 5) Copy the Emergency Simulator folder 'esim' (from step 2) and paste into the 'htdocs' folder. </p>
