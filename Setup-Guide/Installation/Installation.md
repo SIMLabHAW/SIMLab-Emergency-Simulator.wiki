@@ -49,7 +49,7 @@
 
 <p align=" justify"> <b> Steps for trainer's device: </b> </p>
 
-<p align=" justify"> 1) Download the <a href="add link" target="_blank">Emergency Simulator</a> code as a .zip file. </p>
+<p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator" target="_blank">Emergency Simulator</a> code as a .zip file. </p>
 
 **(here will be a gif)**
 
