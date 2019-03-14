@@ -45,9 +45,7 @@
 
 ## Installation guide
 
-<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices.  </p>
-
-### For the trainer's device:
+<p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. The procedure in this guide has to be done only in the trainer's device, there is not setup necessary for the trainee (i.e. once the trainer does the setup, the trainee will be able to login). </p>
 
 <p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code.</p>
 
@@ -116,15 +114,7 @@
 </p>
 
 
-<p align=" justify"> 7) Now that the ES is up and running the last step is to find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address is necessary for the trainee(s) to connect to the simulation. </p>
-
-### For the trainee's device:
-
-<p align=" justify"> Normally the trainee(s) will connect to the ES from a different device than the trainer's device. Therefore, the only requirement is to know what is the local IP address of the server running the ES (i.e. the local IP address of the trainer in the example of this tutorial). Having this information, open the browser of choice and type <i>server_ip_address/esim</i> to be directed to the ES login page: </p>
-
-<p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in_ip.gif" /> 
-</p>
+<p align=" justify"> 7) Now that the ES is up and running the last step is to find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address is necessary for the trainee(s) to connect to the simulation from a different device.</p>
 
 ***
 
