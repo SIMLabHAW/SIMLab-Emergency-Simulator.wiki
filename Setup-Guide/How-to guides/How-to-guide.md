@@ -14,7 +14,11 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in_ip.gif" /> 
 </p>
 
-<p align=" justify"> 2) Choose the role trainee, type in your desired user name and log in.
+<p align=" justify"> 2) Choose the role trainee, type in your desired username and log in.
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee_loggin_in.gif" /> 
+</p>
 
 ## How to erase previous login names
 
