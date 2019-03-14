@@ -67,9 +67,21 @@
 
 * For Windows:
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_windows.PNG" /> 
+</p>
+
 * For Linux:
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_linux.PNG" /> 
+</p>
+
 * For Mac:
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_mac.PNG" /> 
+</p>
 
 
 * To install, simply open the downloaded installer and follow the installation wizard (just click next in all options).
