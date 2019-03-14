@@ -14,7 +14,7 @@
 * [Application features](#application-features)
 * [Code adaptations](#code-adaptations)
 * [Testing](#testing)
-* [Wiki documentation](#wiki-documentation)
+* [Wiki documentation](#wikidocumentation)
 * [New ideas](#💡)
 
 
