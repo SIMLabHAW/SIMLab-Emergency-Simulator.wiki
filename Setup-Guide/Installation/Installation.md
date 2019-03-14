@@ -72,6 +72,10 @@
 
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs) and paste the Emergency Simulator folder 'esim' into it. </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/copy_esim.gif" /> 
+</p>
+
 <p align=" justify"> 5) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
 <p align="center">
