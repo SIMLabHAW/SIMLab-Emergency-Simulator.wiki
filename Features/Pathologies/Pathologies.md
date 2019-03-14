@@ -26,7 +26,7 @@ For more information on junctional rhythm, follow the links below:
 * [get an overview of junctional rhythm](https://litfl.com/accelerated-junctional-rhythm-ajr/)
 * [junctional rhythm explained easy and simple](https://www.youtube.com/watch?v=tGYaAsoSvSg)
 
-<p align=" justify">When junctional rhythm is selected in the trainer view of the ES, the heart rate is automatically set to 40 bpm, the SPO<sub>2</sub> value remains at 97 % while EtCO<sub>2</sub> is decreased to 30 mmHg, and the respiration rate is increased to 18. The non-invasive blood pressure (NIBP) is set to 70/30 mmHg. The diagnose involves a missing P wave in the ECG signal. </p>
+<p align=" justify">When junctional rhythm is selected in the trainer view of the ES, the heart rate is automatically set to 40 bpm, the SPO<sub>2</sub> value remains at 97 % while etCO<sub>2</sub> is decreased to 30 mmHg, and the respiration rate is increased to 18. The non-invasive blood pressure (NIBP) is set to 70/30 mmHg. The diagnose involves a missing P wave in the ECG signal. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/JunctionalRythm.gif" alt="centered image" /> 
@@ -40,7 +40,7 @@ For more information on ventricular tachycardia, follow the links below:
 * [an overview of ventricular tachycardia](https://www.mayoclinic.org/diseases-conditions/ventricular-tachycardia/symptoms-causes/syc-20355138)
 * [more information about ventricular tachycardia](https://www.youtube.com/watch?v=8Pe_OoB7vok)
 
-<p align=" justify">When ventricular tachycardia is selected in the trainer view of the ES, the heart rate is automatically increased to 180 bpm, the SPO<sub>2</sub> remains constant at 97%, EtCO<sub>2</sub> is set to 35 mmHg together with an elevated respiration rate of 18. NIBP remains at a healthy value of 120/80 mmHg. The ECG waveform is reduced to broad QRS complexes.</p>
+<p align=" justify">When ventricular tachycardia is selected in the trainer view of the ES, the heart rate is automatically increased to 180 bpm, the SPO<sub>2</sub> remains constant at 97%, etCO<sub>2</sub> is set to 35 mmHg together with an elevated respiration rate of 18. NIBP remains at a healthy value of 120/80 mmHg. The ECG waveform is reduced to broad QRS complexes.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularTachycardia.gif" alt="centered image" /> 
@@ -53,7 +53,7 @@ For more information on ventricular fibrillation, follow the links below:
 * [get an overview of ventricular fibrillation](https://litfl.com/ventricular-fibrillation-vf-ecg-library/)
 * [ventricular fibrillation explained simple and easy](https://www.youtube.com/watch?v=F_I-NTAweE4)
 
-<p align=" justify">When ventricular fibrillation is selected in the trainer view of the ES, the heart rate is automatically set to 250 bpm while the values for SPO<sub>2</sub>, EtCO<sub>2</sub>, and respiration rate are decreased to zero. However, as the algorithm for peak detection is not fully developed at this point, the simulator detects a heart rate in the demonstrated trainee view every here and there. The ECG wave solely consists of hardly identifiable rapid sequential QRS complexes. NIBP indicates no activity and is therefore set to 0/0 mmHg.</p>
+<p align=" justify">When ventricular fibrillation is selected in the trainer view of the ES, the heart rate is automatically set to 250 bpm while the values for SPO<sub>2</sub>, etCO<sub>2</sub>, and respiration rate are decreased to zero. However, as the algorithm for peak detection is not fully developed at this point, the simulator detects a heart rate in the demonstrated trainee view every here and there. The ECG wave solely consists of hardly identifiable rapid sequential QRS complexes. NIBP indicates no activity and is therefore set to 0/0 mmHg.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/VentricularFibrillation.gif" alt="centered image" /> 
@@ -79,7 +79,7 @@ For more information on the AV block 3, follow the links below:
 * [get an overview of atrioventricular blocks](https://ecgwaves.com/atrioventricular-av-block-ecg-blocks/)
 * [heart blocks, anatomy and ECG reading](https://www.youtube.com/watch?v=ZEjmGY6PG0U)
 
-<p align=" justify">When AV block 3 is selected in the trainer view of the ES, the values of the heart beat, SPO<sub>2</sub>, EtCO<sub>2</sub>, and NIBP remain at the same numbers as for the healthy sinus rhythm. Only the respiration rate is increased to 15. Nevertheless, the ECG shows randomly and independently occurring P waves and QRS complexes as cased by a realistic model. The SPO<sub>2</sub> waveform displays slower clocked cycles.</p>
+<p align=" justify">When AV block 3 is selected in the trainer view of the ES, the values of the heart beat, SPO<sub>2</sub>, etCO<sub>2</sub>, and NIBP remain at the same numbers as for the healthy sinus rhythm. Only the respiration rate is increased to 15. Nevertheless, the ECG shows randomly and independently occurring P waves and QRS complexes as cased by a realistic model. The SPO<sub>2</sub> waveform displays slower clocked cycles.</p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/pathologies/AVBlock3.gif" alt="centered image" /> 
