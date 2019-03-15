@@ -26,7 +26,7 @@
 
 ## 📄  &nbsp; <a name="wikidocumentation"></a> Wiki documentation
 
-<p align=" justify"> Have you found inaccurate material or outdated content in this wiki ? Help us improve by sending your considerations to one of the  <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
+<p align=" justify"> Have you found inaccurate material or outdated content in this wiki? Help us improve by sending your considerations to one of the  <a href=" https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki">project leaders</a>. </p>
 
 ## 💡   &nbsp; <a name="new-ideas"></a> New ideas 
 
