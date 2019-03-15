@@ -88,4 +88,10 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 ***
 
+Related pages:
+
+* [Installation](Installation)
+
+* [Documentation](Documentation)
+
 <p style="page-break-after: always;">&nbsp;</p>
