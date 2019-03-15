@@ -11,9 +11,9 @@
 
 ### Content:
 
-* [Item 1](#item-1)
-* [Item 2](#item-2)
-* [Item 3](#item-3)
+* [How to start a session](#how-to-start-a-session)
+* [How to delete usernames from database](#how-to-delete-usernames-from-database)
+
 
 
   
