@@ -16,6 +16,10 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 <p align=" justify"> 2) Choose the trainee role, type in your desired username and log in. You will be awaiting for the trainer to start the session. </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee_loggin_in.gif" /> 
+</p>
+
 <p align=" justify"> 3) To connect more than one trainee in the same session, just repeat step 1 and 2 in another device or another window of the browser. Just remember to use exactly the same username from step 2 in all devices (or in all  browser windows). </p>
 
 ### For the trainer
