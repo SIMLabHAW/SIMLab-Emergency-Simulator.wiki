@@ -48,6 +48,6 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 <p align=" justify"> 9) Once the html document is uploaded to the website, it will convert to PDF. Simply click on it to download the PDF file. </p>
 
-
+<p align=" justify"><b>OBS: To ensure that the 'Home' page of this wiki is included in the PDF an extra home page named 'Home-page' is created. This has to be done because the tool considers the original 'Home' page as not part of the content and ignores it. Therefore, it is crucial to <i>not delete</i>  and always update both 'Home' and 'Home-page' in this wiki.</b></p>
 
 <p style="page-break-after: always;">&nbsp;</p>
