@@ -1,4 +1,4 @@
-<p align=" justify"> Whether you are just starting with the Emergency Simulator and require help for installing the application, or you just have questions regarding the app, this is the right page for you. This page offers links that will get you setup with the ES quickly. </p>
+<p align=" justify"> Whether you are just starting with the Emergency Simulator and require help for installing the application, or you just have questions regarding the app, this is the right page for you. In this page you can find links that will get you quickly setup with the ES. </p>
 
 ***
 
