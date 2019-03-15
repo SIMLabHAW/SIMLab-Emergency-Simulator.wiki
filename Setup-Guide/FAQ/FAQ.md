@@ -18,4 +18,11 @@ This page is solely dedicated to answering questions that may arise during the u
 
 </details close>
 
+<details close>
+<summary>After modifications in the database I still see no changes in the ES UI, what can I do? </summary>
+<br>
+
+<p align=" justify"> A: If you did modifications in the database and you can't see in the UI, try hard reloading the browser - this will force all information to be downloaded again from the database. </p>
+
+</details close>
 <p style="page-break-after: always;">&nbsp;</p>
