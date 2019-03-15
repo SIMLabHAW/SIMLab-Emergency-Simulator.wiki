@@ -4,7 +4,7 @@
 
 ## Installation
 
-Want to get your ES setup quickly and easily ? Click [here](Installation) and find out how to. 
+Want to get your ES setup quickly and easily? Click [here](Installation) and find out how to. 
 
 ## How-to guide
 
