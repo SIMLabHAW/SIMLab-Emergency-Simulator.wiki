@@ -69,7 +69,7 @@ At the bottom of the trainer's view the following toolbar is displayed.
     <td> opens the pop up menu for alarm settings <br><br><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee/alarmsettings.png" align="middle" title="alarm settings" width="300"></td> 
   </tr>
 </table>
-For information on the CPR functions, continue reading <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR">here</a>.
+For information on the CPR functions, continue reading <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/CPR-and-Defibrillation">here</a>.
 
 ***
 
