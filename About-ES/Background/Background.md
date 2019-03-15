@@ -21,9 +21,9 @@ For more info see:
 <p align=" justify"> An often used type of simulation for healthcare application is Virtual Reality (VR). With broad usage, VR can be used in many medical situations, for instance, to assist on treating chronic pain, aiding the fight against memory loss, to simulate enhanced surgeries or to have a better insight about the details of the human body. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" />
+<br><i>Source: Adapted from Arch virtual youtube video (https://www.youtube.com/watch?v=0_2JWdIQlhw)  </i> 
 </p>
-
 
 For more info see:
 
