@@ -7,4 +7,4 @@
 
 ## Features 
 
-<p align=" justify"> Click  <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features">here</a> to find information about the many features present in the Emergency Simulator. Directed more to the end-user, this documentation focuses on the functional side of the UI the theory behind it each feature. </p> 
+<p align=" justify"> Click  <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Features">here</a> to find information about the many features present in the Emergency Simulator. Directed more to the end-user, this documentation focuses on the functional side of the UI and on the theory behind it each feature. </p> 
