@@ -24,7 +24,7 @@ For more information about CPR, simply follow one of the links below:
 
 # Defibrillation
 
-<p align=" justify">CPR often includes defibrillation as an important step. This is a medical technique which is applied in emergency cases where the patient suffers from life-threatening arrhythmias with no pulse such as ventricular fibrillation and ventricular tachycardia. It is also used in less urgent cases which require the reversion of the heart's rhythm back to a healthy sinus rhythm as for example atrial fibrillation. </p>
+<p align=" justify">CPR often includes defibrillation as an important step. This is a medical technique which is applied in emergency cases where the patient suffers from life-threatening arrhythmias with no pulse such as asystole. It is also used in less urgent cases which require the reversion of the heart's rhythm back to a healthy sinus rhythm as for example atrial fibrillation, ventricular fibrillation or -tachycardia. </p>
 
 For more information on defibrillation, simply follow one of the links below:
 * [defibrillation according to the medical dictionary](https://medical-dictionary.thefreedictionary.com/defibrillation)
@@ -34,8 +34,11 @@ For more information on defibrillation, simply follow one of the links below:
 <p align=" justify">When using the ES, the trainer has the option to select the post-shock pathology simulated for the trainee as described on the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/General-features">General Features</a> page. If the provided default parameters do not suffice, adaptions can be made manually by clicking the gear wheel next to the post-shock pathology. Thereby, a pop-up menu opens up which provides the option to specify the values individually. In addition, the targeted defibrillation threshold can be adjusted by the trainer in 50 J increments. </p>
 
 ## Trainee view
-<p align=" justify"></p>
+<p align=" justify">When the trainee identifies a shockable pathology, different settings for the defibrillation mode can be chosen in the therefore provided settings field on the right hand side of the screen. First of all, the applied amount of energy can be set by pushing the minus or plus symbol. Thereby, the modification increases or decreases in 50 J increments respectively. Next, the "CHARGE" must be pressed. This initiates the charging process which is implemented by a window with a charging bar that pops up. During the charging time, controlling any other buttons is inhibited. Then, the thunderbolt key must be activated in order to release the shock. In addition, the trainee has the option to use the "SYNC" mode. When selected, the button lights up in green color. All of the described steps are displayed in the image below.</p>
 
+<img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/Defibrillation.gif"/>
+
+<p align=" justify">Furthermore, the ES provides a pacer simulation. If this mode is simulated, the "PACER" button lights up in green and the pacing pulsing is added to the ECG waveform. The energy can be adjusted in 10 mA increments by using the minus and plus symbols on the right and left of the currently simulated value. Likewise, the frequency in bpm can be modified. </p>
 ***
 
 Related pages: 
