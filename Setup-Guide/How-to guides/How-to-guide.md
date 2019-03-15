@@ -1,4 +1,4 @@
-In this short how-to guides are provided to help during the usage of the Emergency Simulator. Please be aware that it is assumed here that all the installation procedure to getting the ES running has already been done.
+In this page short how-to guides are provided to help during the usage of the Emergency Simulator. Please be aware that it is assumed here that all the installation procedure to getting the ES running has already been done.
 
 ***
 
