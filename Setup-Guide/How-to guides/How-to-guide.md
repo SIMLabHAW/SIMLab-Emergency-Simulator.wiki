@@ -39,7 +39,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 <p align=" justify"> 2) Choose the trainer role, type in your desired username and log in. Then, select the trainee you wish to start the session with.  </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulation_trainee.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_loggin_in.gif" /> 
 </p>
 
 <p align=" justify"> 3) You are now all set to start the simulation. </p>
