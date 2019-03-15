@@ -14,8 +14,7 @@
 * [SpO<sub>2</sub>](SpO2)
 * [EtCO<sub>2</sub>](EtCO2)
 * [Pathologies](Pathologies)
-* [CPR](CPR)
-* [Defibrillation](Defibrillation)
+* [CPR & Defibrillation](CPR-and-Defibrillation)
 
 
 
