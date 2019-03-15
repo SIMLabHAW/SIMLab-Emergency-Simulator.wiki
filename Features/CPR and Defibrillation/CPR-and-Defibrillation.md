@@ -46,5 +46,3 @@ Related pages:
 * [ECG](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ecg)
 * [etCO<sub>2</sub>](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/EtCO2)
 * [Pathologies](https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Pathologies)
-
-<p style="page-break-after: always;">&nbsp;</p>
