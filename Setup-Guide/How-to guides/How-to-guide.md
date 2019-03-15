@@ -22,6 +22,12 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 <p align=" justify"> 3) To connect more than one trainee in the same session, just repeat step 1 and 2 in another device or another window of the browser. Just remember to use exactly the same username from step 2 in all devices (or in all  browser windows). </p>
 
+<p align=" justify"> 4) Once the trainer starts the simulation you will be directed to the trainee view of the Emergency Simulator and everything is ready for the simulation to start. </p>
+
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulation_trainee.gif" /> 
+</p>
+
 ### For the trainer
 
 <p align=" justify"> 1) Open your browser and type in <i> localhost/esim </i>, you will be directed to the Emergency Simulator login page.</p> 
@@ -32,9 +38,15 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 <p align=" justify"> 2) Choose the trainer role, type in your desired username and log in. Then, select the trainee you wish to start the session with.  </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulation_trainee.gif" /> 
+</p>
 
-<p align=" justify"> 3) You are all set to start the simulation. </p>
+<p align=" justify"> 3) You are now all set to start the simulation. </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulating.gif" /> 
+</p>
 
 
 ## How to delete usernames from database
