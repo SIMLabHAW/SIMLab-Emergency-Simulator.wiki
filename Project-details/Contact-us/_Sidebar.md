@@ -11,7 +11,7 @@
 
 ### Content:
 
-* [How to contact us ?](#contact-us)
+* [How to contact us?](#contact-us)
 
 
   
