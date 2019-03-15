@@ -39,6 +39,7 @@ For more information on defibrillation, simply follow one of the links below:
 <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/Defibrillation.gif"/>
 
 <p align=" justify">Furthermore, the ES provides a pacer simulation. If this mode is simulated, the "PACER" button lights up in green and the pacing pulsing is added to the ECG waveform. The energy can be adjusted in 10 mA increments by using the minus and plus symbols on the right and left of the currently simulated value. Likewise, the frequency in bpm can be modified. </p>
+
 ***
 
 Related pages: 
