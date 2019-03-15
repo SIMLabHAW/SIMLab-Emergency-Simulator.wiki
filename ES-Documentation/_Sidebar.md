@@ -12,6 +12,6 @@
 ### Content:
 
 * [Code documentation][code]
-* [Features](Features)
+* [Features documentation](#features-documentation)
 
 [code]: https://githelge.github.io/es_doc/
