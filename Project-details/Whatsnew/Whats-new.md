@@ -76,6 +76,8 @@ To get an overview of the alarms configuration, click [here](General-Features).
 * Show NIBP systolic and diastolic values
 * Average arterial pressure value available
 
+Click [here](General-Features) to get more information about the NIBP.
+
 ## (New) Defibrillator feature
 
 * Show and choose energy level
@@ -94,14 +96,14 @@ Click [here](CPR-and-Defibrillation) to see more about the Defibrillator feature
 * Deliver the rate of the pacing
 * Show ECG peak in front of the QRS complex
 
-Click [here](ECG) to get details about the Pacer feature.
+Click [here](ECG) to understand functionality of the pacer feature.
 
 ## (New) Pathologies
 
 * AV Block 3
 * ST Elevation
 
-Click [here](Pathologies) to see more about the pathologies present in the ES.
+Click [here](Pathologies) and see more about the pathologies present in the ES.
 
 ***
 
