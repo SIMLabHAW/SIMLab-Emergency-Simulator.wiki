@@ -1,4 +1,3 @@
-<p style="page-break-after: always;">&nbsp;</p>
 This page is solely dedicated to answering questions that may arise during the usage of the Emergency Simulator.
 
 ***
