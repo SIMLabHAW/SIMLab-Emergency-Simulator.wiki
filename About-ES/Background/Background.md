@@ -22,7 +22,7 @@ For more info see:
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/simhealthcare2.gif" alt="centered image" />
-<br><i>Source: Adapted from Arch virtual youtube video (https://www.youtube.com/watch?v=0_2JWdIQlhw)  </i> 
+<br><i>Adapted from Arch virtual youtube video (https://www.youtube.com/watch?v=0_2JWdIQlhw). </i> 
 </p>
 
 For more info see:
