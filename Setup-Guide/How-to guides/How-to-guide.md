@@ -57,6 +57,10 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 <p align=" justify"> 1) Open XAMPP and click on Admin on the MySQL module. You will be directed to the phpmyadmin page. </p>
 
+<p align="center">
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/database_mysql2.gif" /> 
+</p>
+
 
 <p align=" justify"> 2) On the phpmyadmin page, click on simlabesdb and click on users. A table with all the used usernames will show up. </p>
 
