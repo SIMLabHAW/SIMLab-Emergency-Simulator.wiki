@@ -30,10 +30,10 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in.gif" /> 
 </p>
 
-<p align=" justify"> 2) Choose the trainer role, type in your desired username and log in. </p>
+<p align=" justify"> 2) Choose the trainer role, type in your desired username and log in. Then, select the trainee you wish to start the session with.  </p>
 
 
-<p align=" justify"> 3) Select the trainee you wish to create the session with. </p>
+<p align=" justify"> 3) You are all set to start the simulation. </p>
 
 
 
