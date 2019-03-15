@@ -10,7 +10,9 @@
 
 For more info see:
 
-* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure](https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
+[link]: (https://www.nursingsimulation.org/article/S1876-1399(17)30357-2/fulltext)
+
+* [The Value of Simulation in Health Care: The Obvious, the Tangential, and the Obscure][link]
 
 * [Simulation in education for health care professionals](https://www.bcmj.org/articles/simulation-education-health-care-professionals)
 
