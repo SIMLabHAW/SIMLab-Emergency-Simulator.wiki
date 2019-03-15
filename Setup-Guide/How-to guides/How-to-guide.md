@@ -92,6 +92,6 @@ Related pages:
 
 * [Installation](Installation)
 
-* [Documentation](Documentation)
+* [Documentation](ES-Documentation)
 
 <p style="page-break-after: always;">&nbsp;</p>
