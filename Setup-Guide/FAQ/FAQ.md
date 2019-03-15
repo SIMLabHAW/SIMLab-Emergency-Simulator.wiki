@@ -53,6 +53,6 @@ This page is solely dedicated to answering questions that may arise during the u
 
 ***
 
-Do you have a question that is not listed here yet ?
+<p align=" justify">  Do you have a question that was not answered in the wiki and is not listed here ? Please <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Contact-us">contact us</a> and we can answer your question. </p>
 
 <p style="page-break-after: always;">&nbsp;</p>
