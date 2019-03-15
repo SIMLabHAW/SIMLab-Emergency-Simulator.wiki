@@ -14,7 +14,7 @@ For more info see:
 
 ## Scant number of similar products
 
-<p align=" justify"> The number of products that have the same functionality and purpose as the Emergency Simulator is not abundant. Furthermore, these products are often times too expensive for purchasing in a small scale, rendering almost inaccessible for most students or small institutions. </p>
+<p align=" justify"> The number of products that have the same functionality and purpose as the Emergency Simulator is not abundant. Furthermore, these products are often times too expensive for purchasing in a small scale, making them almost inaccessible for most students or small institutions. </p>
 
 <p align=" justify">  Moreover, another downside of most simulators in the market is that they are not open-sourced, which makes it even more expensive in the long-run, due to any add-ons or possible features which were not originally included in the software purchase. It is clear that an open-sourced, largely-accessible simulator, suitable for training and learning would be the best scenario, which is what the Emergency Simulator tries to achieve. </p>
 
