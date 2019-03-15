@@ -50,7 +50,7 @@
 <p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code.</p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> <br><i>Source: Github, SIMLabHAW. </i> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
 </p>
 
 &nbsp;
