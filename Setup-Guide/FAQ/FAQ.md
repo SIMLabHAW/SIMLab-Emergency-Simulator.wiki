@@ -34,6 +34,25 @@ This page is solely dedicated to answering questions that may arise during the u
 
 </details close>
 
+<details close>
+<summary>Is there any detailed documentation about the code or features? </summary>
+<br>
 
+<p align=" justify"> A: Yes. In fact, there is a documentation section that provides links that covers all features in the UI, with some medical background and UI functionality as well as a source code documentation of the entire web-app. All this material can be found <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/ES-Documentation">here.</a></p>
+
+</details close>
+
+<details close>
+<summary>Do I require any software programming knowledge to use the ES? </summary>
+<br>
+
+<p align=" justify"> A: No, you do not. The ES usage requires no software programming knowledge or programming skills. All tools and features present on the application are thoroughly explained in this wiki and are easy to use. However, some general medical knowledge regarding vital signs, for example, does help with understanding the meaning of the simulations quicker. To check details about knowledge and other requirements to use the application, click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Purpose">here.</a></p>
+
+</details close>
+
+
+***
+
+Do you have a question that is not listed here yet ?
 
 <p style="page-break-after: always;">&nbsp;</p>
