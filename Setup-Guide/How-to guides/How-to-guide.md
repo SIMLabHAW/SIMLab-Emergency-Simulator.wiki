@@ -61,7 +61,7 @@ PS: For details regarding usability of the trainer features in the ES, please re
 <p align=" justify"> 1) Open XAMPP and click on Admin on the MySQL module. You will be directed to the phpmyadmin page. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/database_mysql2.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/database_mysql2.gif" />
 </p>
 
 
