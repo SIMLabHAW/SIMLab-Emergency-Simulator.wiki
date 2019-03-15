@@ -1,4 +1,4 @@
-<p align=" justify"> Considering different users that may use the ES, this wiki offers two main technical information documents. The documents describe the ES code structure and the UI features and functionality. In this page, you can find the links to the documentation sources.  </p>
+<p align=" justify"> Considering the different ES users, this wiki offers two technical information documents. The documents describe the ES code structure and the UI features and functionality. In this page, you can find the links to the documentation sources.  </p>
 
 ***
 
