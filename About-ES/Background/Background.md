@@ -6,7 +6,7 @@
 
 <p align=" justify">Many areas within healthcare requires one to have intense practical training, as it is one of the jobs that counts the most with human interaction. Many times this interaction may cause harmful situations to arise, which can lessen the possibilites for training. However, through the combination of interactive multimedia environment with the internet, new opportunities to learn complex interconnected topics are as well as to practice skills in a free of harm environment are created, without endangering patients. </p>
  
-<p align=" justify">The possibilities for learning and training provided by the usage of simulations in healthcare are beneficial not only to physicians or care takers, but also for rescuers, firefighters and so on. Therefore, simulations can be done in different platforms, depending on its purpose. </p>
+<p align=" justify">The possibilities for learning and training provided by the usage of simulations in healthcare are beneficial not only to physicians or care takers, but also for rescuers, firefighters and so on. Therefore, simulations can be done in different platforms, depending on their purpose. </p>
 
 For more info see:
 
