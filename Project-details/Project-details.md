@@ -12,5 +12,5 @@
 
 ## Contact us
 
-[Here](Contact-us) you can learn everything about how to contact us.
+[Here](Contact-us) you can learn how to contact us.
 
