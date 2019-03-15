@@ -41,7 +41,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 <p align=" justify"> Whenever a username is used it is stored in the database and be showing for the next log in. As multiple usernames over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
 
-### Deleting from database
+### Database
 
 <p align=" justify"> 1) Open XAMPP and click on Admin on the MySQL module. You will be directed to the phpmyadmin page. </p>
 
@@ -52,7 +52,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 <p align=" justify"> 3) Select all desired usernames to be deleted and press delete. They will be erased from the database. </p>
 
 
-### Deleting from browser
+### Browser
 
 <p align=" justify"> After deleting the usernames from the database, they might still be visible in the ES login box. That is because the browser also stores that information in the cache. To erase the username from the browser, you must clear the cache. This process might vary slightly from browser to browser, below you'll find links on how to do this process for different browsers. </p>
 
