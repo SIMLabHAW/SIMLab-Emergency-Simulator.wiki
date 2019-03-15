@@ -25,4 +25,15 @@ This page is solely dedicated to answering questions that may arise during the u
 <p align=" justify"> A: If you did modifications in the database and you can't see in the UI, try hard reloading the browser - this will force all information to be downloaded again from the database. </p>
 
 </details close>
+
+<details close>
+<summary>I created a username and signed in as trainer. Now I want to use the same username for trainee, can I do that? </summary>
+<br>
+
+<p align=" justify"> A: Yes, you can. Choose the username and select the desired role. If you are changing your role a message will ask if you want to confirm the change, click 'yes', and you're role will be changed to the desired option.</p>
+
+</details close>
+
+
+
 <p style="page-break-after: always;">&nbsp;</p>
