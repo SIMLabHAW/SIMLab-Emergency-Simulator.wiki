@@ -28,7 +28,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulation_trainee.gif" /> 
 </p>
 
-PS: For details regarding usability of the features present in the ES, please refer to [Features](Features).
+PS: For details regarding usability of the trainee features in the ES, please refer to [Features](Features).
 
 ### For the trainer
 
@@ -50,7 +50,7 @@ PS: For details regarding usability of the features present in the ES, please re
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulating.gif" /> 
 </p>
 
-PS: For details regarding usability of the features present in the ES, please refer to [Features](Features).
+PS: For details regarding usability of the trainer features in the ES, please refer to [Features](Features).
 
 ## How to delete usernames from database
 
