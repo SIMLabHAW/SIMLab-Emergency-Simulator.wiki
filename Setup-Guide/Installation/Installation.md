@@ -50,7 +50,7 @@
 <p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code.</p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> <br><i>Source: Github, SIMLabHAW. </i> 
 </p>
 
 &nbsp;
@@ -58,7 +58,7 @@
 <p align=" justify"> 2) Rename the .zip file from 'SIMLab-Emergency-Simulator-1.0' to 'esim'. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/rename_esim2.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/rename_esim2.gif" /> <br><i>Source: Own creation. </i>
 </p>
 
 <p align=" justify"> 3) <a href="https://www.apachefriends.org/download.html" target="_blank">Download</a> and install XAMPP. </p>
@@ -66,19 +66,19 @@
 * For Windows:
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_windows.PNG" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_windows.PNG" /> <br><i>Source: Apache Friends, 2019. </i>
 </p>
 
 * For Linux:
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_linux.PNG" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_linux.PNG" /> <br><i>Source: Apache Friends, 2019. </i>
 </p>
 
 * For Mac:
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_mac.PNG" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_mac.PNG" /> <br><i>Source: Apache Friends, 2019. </i>
 </p>
 
 
@@ -87,14 +87,14 @@
 &nbsp;
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_installation.PNG" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/xampp_installation.PNG" /> <br><i>Source: Apache Friends, 2019. </i>
 </p>
 &nbsp;
 
 <p align=" justify"> 4) Open folder named <i>'htdocs'</i> located inside XAMPP installation folder (probably C:\xampp\htdocs) and paste the Emergency Simulator folder 'esim' into it. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/copy_esim.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/copy_esim.gif" /> <br><i>Source: Own creation. </i>
 </p>
 
 &nbsp;
@@ -102,7 +102,7 @@
 <p align=" justify"> 5) Open XAMPP and run the modules 'Apache' and 'MySQL'. </p>
 
 <p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/run_xampp.gif" /> 
+    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/run_xampp.gif" /> <br><i>Source: Adapated from Apache Friends, 2019. </i> 
 </p>
 
 &nbsp;
