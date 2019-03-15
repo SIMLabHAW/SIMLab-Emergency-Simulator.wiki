@@ -85,7 +85,7 @@ To get an overview of the alarms configuration, click [here](General-Features).
 * Automatic discharge if no shock is given after 30s
 * Synchronized defibrillator with the R peak
 
-Click [here](CPR and Defibrillation) to see more about the Defibrillator feature.
+Click [here](CPR-and-Defibrillation) to see more about the Defibrillator feature.
 
 ## (New) Pacer feature
 
