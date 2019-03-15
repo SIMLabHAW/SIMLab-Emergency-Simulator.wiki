@@ -11,9 +11,12 @@
 
 ### Content:
 
-* [Item 1](#item-1)
-* [Item 2](#item-2)
-* [Item 3](#item-3)
+* [Can I connect to the ES using only one device?](#1)
+* [Do I need internet connection for using the ES?](#2)
+* [After modifications in the database I still see no changes in the ES UI, what can I do?](#3)
+* [I created a username and signed in as trainer. Now I want to use the same username for trainee, can I do that?](#4)
+* [Is there any detailed documentation about the code or features?](#5)
+* [Do I require any software programming knowledge to use the ES?](#6)
 
 
   
