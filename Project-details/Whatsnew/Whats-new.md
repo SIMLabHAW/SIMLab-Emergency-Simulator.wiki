@@ -94,6 +94,7 @@ Click [here](CPR-and-Defibrillation) to see more about the Defibrillator feature
 * Deliver the rate of the pacing
 * Show ECG peak in front of the QRS complex
 
+Click [here](ECG) to get details about the Pacer feature.
 
 ## (New) Pathologies
 
