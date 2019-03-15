@@ -46,7 +46,7 @@ This page is solely dedicated to answering questions that may arise during the u
 <summary>Do I require any software programming knowledge to use the ES? </summary>
 <br>
 
-<p align=" justify"> A: No, you do not. The ES usage requires no software programming knowledge or programming skills. All tools and features present on the application are thoroughly explained in this wiki and are easy to use. However, some general medical knowledge regarding vital signs, for example, does help with understanding the meaning of the simulations quicker. To check details about knowledge and other requirements to use the application, click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Purpose">here.</a></p>
+<p align=" justify"> A: No, you do not. The ES usage requires no software programming knowledge or programming skills. All tools and features present on the application are thoroughly explained in this wiki and are easy to use. However, some general medical knowledge (e.g. about vital signs) does help with understanding the meaning of the simulations quicker. To check details about knowledge and other requirements to use the application, click <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/Purpose">here.</a></p>
 
 </details close>
 
