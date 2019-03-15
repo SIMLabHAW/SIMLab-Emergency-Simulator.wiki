@@ -36,7 +36,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in.gif" /> 
 </p>
 
-<p align=" justify"> 2) Choose the trainer role, type in your desired username and log in. Then, select the trainee you wish to start the session with.  </p>
+<p align=" justify"> 2) Choose the trainer role, type in your desired username and sign in. Then, select the trainee you wish to start the session with.  </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainer_loggin_in.gif" /> 
@@ -51,7 +51,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 ## How to delete usernames from database
 
-<p align=" justify"> Whenever a username is used in the ES, it is stored in the database and will be showing as an option during the next log in. As multiple usernames are used over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
+<p align=" justify"> Whenever a username is used in the ES, it is stored in the database and will be showing as an option during the next signing in procedure. As multiple usernames are used over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
 
 ### Database
 
