@@ -28,6 +28,8 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulation_trainee.gif" /> 
 </p>
 
+PS: For details regarding usability of the features present in the ES, please refer to [Features](Features).
+
 ### For the trainer
 
 <p align=" justify"> 1) Open your browser and type in <i> localhost/esim </i>, you will be directed to the Emergency Simulator login page.</p> 
@@ -48,6 +50,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/start_simulating.gif" /> 
 </p>
 
+PS: For details regarding usability of the features present in the ES, please refer to [Features](Features).
 
 ## How to delete usernames from database
 
@@ -87,8 +90,6 @@ In this short how-to guides are provided to help during the usage of the Emergen
 * Clear cache from [Opera](https://kb.wisc.edu/page.php?id=12381)
 
 ***
-
-For details regarding usability of the features present in the ES, please refer to [Features](Features).
 
 Related pages:
 
