@@ -1,8 +1,3 @@
-<h2 align="center"><img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/construction.jpg" title="construction" width="300" alt="construction"></h2>
-
-***
-
-
 # Emergency Simulator Wiki
 
 <p align=" justify">Welcome to the Emergency Simulator (ES) - the open-source, web-based platform for several simulations in healthcare applications.
