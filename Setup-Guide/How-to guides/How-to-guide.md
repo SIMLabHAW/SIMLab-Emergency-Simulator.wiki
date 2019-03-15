@@ -88,6 +88,8 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 ***
 
+For details regarding usability of the features present in the ES, please refer to [Features](Features).
+
 Related pages:
 
 * [Installation](Installation)
