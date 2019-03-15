@@ -98,5 +98,3 @@ Related pages:
 * [Installation](Installation)
 
 * [Documentation](ES-Documentation)
-
-<p style="page-break-after: always;">&nbsp;</p>
