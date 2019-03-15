@@ -14,7 +14,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in_ip.gif" /> 
 </p>
 
-<p align=" justify"> 2) Choose the trainee role, type in your desired username and log in. You will be awaiting for the trainer to start the session. </p>
+<p align=" justify"> 2) Choose the trainee role, type in your desired username and sign in. You will be awaiting for the trainer to start the session. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/trainee_loggin_in.gif" /> 
