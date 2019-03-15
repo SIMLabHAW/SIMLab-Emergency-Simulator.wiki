@@ -11,6 +11,6 @@
 
 ### Content:
 
-* [Code documentation][#code-documentation]
+* [Code documentation](#code-documentation)
 * [Features documentation](#features-documentation)
 
