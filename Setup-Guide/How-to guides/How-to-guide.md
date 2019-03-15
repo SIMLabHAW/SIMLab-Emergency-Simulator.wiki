@@ -39,7 +39,7 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 ## How to delete usernames from database
 
-<p align=" justify"> Whenever a username is used it is stored in the database and be showing for the next log in. As multiple usernames over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
+<p align=" justify"> Whenever a username is used in the ES, it is stored in the database and will be showing as an option during the next log in. As multiple usernames are used over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
 
 ### Database
 
