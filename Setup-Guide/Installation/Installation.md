@@ -107,7 +107,7 @@
 
 &nbsp;
 
-<p align=" justify"> 6) Now the ES is up and running, however there is one more step, which is find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address will be necessary for the trainee(s) to connect to the simulation from a different device.</p>
+<p align=" justify"> 6) Now the ES is up and running. However, there is one more step and that is, find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address will be necessary for the trainee(s) to connect to the simulation from a different device.</p>
 
 ***
 
