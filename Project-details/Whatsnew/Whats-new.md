@@ -1,4 +1,4 @@
-<p align=" justify"> The current Emergency Simulator has many new features when compared to its previous version of 2018. That being so, this page describes the most relevant modifications and new features of to the ES application.  </p>
+<p align=" justify"> The current Emergency Simulator has many new features when compared to its previous version of 2018. That being so, this page describes the most relevant modifications and new features of the new ES application.  </p>
 
 ***
 
