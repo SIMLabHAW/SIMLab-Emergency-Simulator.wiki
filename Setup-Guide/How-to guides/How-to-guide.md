@@ -37,8 +37,32 @@ In this short how-to guides are provided to help during the usage of the Emergen
 
 
 
-## How to erase previous login names
+## How to delete usernames from database
 
+<p align=" justify"> Whenever a username is used it is stored in the database and be showing for the next log in. As multiple usernames over a period of time, it might be desirable to erase them and start fresh. To do so, you need to clean them from both the database as well as the browser. The following guide teaches you how to do so: </p>
+
+### Deleting from database
+
+<p align=" justify"> 1) Open XAMPP and click on Admin on the MySQL module. You will be directed to the phpmyadmin page. </p>
+
+
+<p align=" justify"> 2) On the phpmyadmin page, click on simlabesdb and click on users. A table with all the used usernames will show up. </p>
+
+
+<p align=" justify"> 3) Select all desired usernames to be deleted and press delete. They will be erased from the database. </p>
+
+
+### Deleting from browser
+
+<p align=" justify"> After deleting the usernames from the database, they might still be visible in the ES login box. That is because the browser also stores that information in the cache. To erase the username from the browser, you must clear the cache. This process might vary slightly from browser to browser, below you'll find links on how to do this process for different browsers. </p>
+
+* Clear cache from [Google Chrome](https://support.google.com/accounts/answer/32050?co=GENIE.Platform%3DDesktop&hl=en)
+
+* Clear cache from [Firefox](https://support.mozilla.org/en-US/kb/how-clear-firefox-cache)
+
+* Clear cache from [Microsoft Edge](https://kb.wisc.edu/page.php?id=54747)
+
+* Clear cache from [Opera](https://kb.wisc.edu/page.php?id=12381)
 
 ***
 
