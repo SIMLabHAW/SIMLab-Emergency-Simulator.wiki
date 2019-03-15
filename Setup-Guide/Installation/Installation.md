@@ -107,14 +107,7 @@
 
 &nbsp;
 
-<p align=" justify"> 6) Open your browser and type in <i> localhost/esim </i>, you will be directed to the Emergency Simulator login page.</p> 
-
-<p align="center">
-    <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/type_in.gif" /> 
-</p>
-
-
-<p align=" justify"> 7) Now that the ES is up and running the last step is to find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address is necessary for the trainee(s) to connect to the simulation from a different device.</p>
+<p align=" justify"> 6) Now the ES is up and running, however there is one more step, which is find your local IP address by clicking <a href="https://www.whatismybrowser.com/detect/what-is-my-local-ip-address" target="_blank">here.</a> Your local IP address will be necessary for the trainee(s) to connect to the simulation from a different device.</p>
 
 ***
 
