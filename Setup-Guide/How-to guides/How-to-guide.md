@@ -89,6 +89,8 @@ PS: For details regarding usability of the trainer features in the ES, please re
 
 * Clear cache from [Opera](https://kb.wisc.edu/page.php?id=12381)
 
+<p align=" justify"> It is also recommended to give a hard-reload in your browser after following the described procedure, ensuring that all information of the page is re-downloaded. To perform a hard reload try press <i>shift + F5</i> or <i>ctrl + F5</i>, depending on which browser you are using. </p>
+
 ***
 
 Related pages:
