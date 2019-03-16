@@ -20,7 +20,7 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/git_install2.gif" alt="centered image" /> 
 </p>
 
-<p align=" justify"> 3) Download <a href="https://nodejs.org/en/download/">Node.js</a> and install it by following the installation wizard. </p> 
+<p align=" justify"> 3) Download the installer of <a href="https://nodejs.org/en/download/">Node.js</a> and install it by following the installation wizard. </p> 
 
 <p align=" justify"> 4) Open command window:</p> 
 
