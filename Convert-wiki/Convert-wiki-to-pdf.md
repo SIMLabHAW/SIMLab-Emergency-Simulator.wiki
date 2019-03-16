@@ -12,7 +12,7 @@ This page provides a tutorial on how to convert this wiki to a PDF format file.
 
 <p align=" justify"> Converting a github wiki to a PDF file is not a simple goal to accomplish. There are different ways of doing it, each one a little bit different and rather complicated at times. However, to facilitate this procedure for you, we put together a tutorial that exemplifies this process in the simplest form we could find. </p> 
 
-<p align=" justify"> 1) Download <a href="https://git-scm.com/downloads">Git.</a> and install it by following the setup wizard. </p>
+<p align=" justify"> 1) Download <a href="https://git-scm.com/downloads">Git</a> and install it by following the setup wizard. </p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/git_install2.gif" alt="centered image" /> 
