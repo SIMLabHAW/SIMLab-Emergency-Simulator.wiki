@@ -47,7 +47,7 @@
 
 <p align=" justify"> This section is going to provide a step-by-step guide for getting the ES running smoothly in your devices. The procedure in this guide has to be done only in the trainer's device, there is not setup necessary for the trainee (i.e. once the trainer does the setup, the trainee will be able to login). </p>
 
-<p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code.<b>Please ensure to always download the latest release.</b></p>
+<p align=" justify"> 1) Download the <a href="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/releases">Emergency Simulator</a> source code. <b>Please ensure to always download the latest release.</b></p>
 
 <p align="center">
     <img src="https://github.com/SIMLabHAW/SIMLab-Emergency-Simulator/wiki/pics/download_esim.gif" /> 
